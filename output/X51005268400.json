@@ -1,0 +1,106 @@
+{
+  "store_name": {
+    "value": "RESTORAN; HASSANBISTRO",
+    "confidence": 0.556
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "N0;2-1-1' JALAN SF(IA PRIMA",
+      "price": "0.00",
+      "confidence": 0.103
+    },
+    {
+      "name": "U;13/0: SET Ii; ` A.AN: 401.70_",
+      "price": "13.00",
+      "confidence": 0.204
+    },
+    {
+      "name": "C1-01707,78;",
+      "price": "1.00",
+      "confidence": 0.363
+    },
+    {
+      "name": "12/28/2017, 40:1132 PH",
+      "price": "12.00",
+      "confidence": 0.049
+    },
+    {
+      "name": "151,00ZR;",
+      "price": "151.00",
+      "confidence": 0.464
+    },
+    {
+      "name": "15;00:",
+      "price": "15.00",
+      "confidence": 0.373
+    },
+    {
+      "name": "03d",
+      "price": "3.00",
+      "confidence": 0.188
+    },
+    {
+      "name": "Exc];; 63.GST:",
+      "price": "63.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "J5;Q",
+      "price": "5.00",
+      "confidence": 0.155
+    },
+    {
+      "name": "GST",
+      "price": "63.00",
+      "confidence": 0.911
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "I5,@",
+      "price": "5.00",
+      "confidence": 0.078
+    },
+    {
+      "name": "Q:00}",
+      "price": "0.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "1S-@",
+      "price": "1.00",
+      "confidence": 0.246
+    },
+    {
+      "name": "2017:",
+      "price": "2017.00",
+      "confidence": 0.404
+    },
+    {
+      "name": "2032 ,|7PM:",
+      "price": "2032.00",
+      "confidence": 0.051
+    }
+  ],
+  "total_amount": {
+    "value": "63.00",
+    "confidence": 0.389
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005268400.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

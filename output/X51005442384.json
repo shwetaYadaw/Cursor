@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": "Npln |",
+    "confidence": 0.178
+  },
+  "date": {
+    "value": "2026-08-13",
+    "confidence": 0.212
+  },
+  "items": [
+    {
+      "name": "UiaimkKi iVTEAI'ATKMHIAL Soj8*",
+      "price": "8.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "1p4i70: :",
+      "price": "1.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "{0rJ8sn}",
+      "price": "0.00",
+      "confidence": 0.01
+    },
+    {
+      "name": ":2Jvm;eco1\",{4+Min Prhdnuua",
+      "price": "2.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "Tro M1i0) Jcho BarJa&",
+      "price": "1.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "0s130J",
+      "price": "0.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "J? 70 \"",
+      "price": "70.00",
+      "confidence": 0.111
+    },
+    {
+      "name": "57_",
+      "price": "57.00",
+      "confidence": 0.879
+    },
+    {
+      "name": "Item",
+      "price": "650.00",
+      "confidence": 0.474
+    },
+    {
+      "name": "Item",
+      "price": "4553.00",
+      "confidence": 0.151
+    },
+    {
+      "name": "TotAjr+",
+      "price": "1021.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "OST (44 Sc.se",
+      "price": "44.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "y#: &",
+      "price": "23.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "3co",
+      "price": "3.00",
+      "confidence": 0.083
+    },
+    {
+      "name": "0A",
+      "price": "0.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "\"XE",
+      "price": "5.00",
+      "confidence": 0.23
+    },
+    {
+      "name": "1M",
+      "price": "1.00",
+      "confidence": 0.836
+    },
+    {
+      "name": "35,",
+      "price": "35.00",
+      "confidence": 0.358
+    },
+    {
+      "name": "FE",
+      "price": "470140405484.00",
+      "confidence": 0.033
+    },
+    {
+      "name": "BA##avomzeeftRA6 IAYA",
+      "price": "6.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "(#eo ncad @10S;;",
+      "price": "10.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "rttca (Cth80 #brChCt",
+      "price": "80.00",
+      "confidence": 0.002
+    }
+  ],
+  "total_amount": {
+    "value": "80.00",
+    "confidence": 0.052
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442384.jpg",
+    "raw_line_count": 42
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

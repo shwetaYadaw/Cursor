@@ -1,0 +1,144 @@
+{
+  "store_name": {
+    "value": "C w KKoo HARDWARE SDN BHD",
+    "confidence": 0.406
+  },
+  "date": {
+    "value": "2026-04-05",
+    "confidence": 0.733
+  },
+  "items": [
+    {
+      "name": "3-",
+      "price": "3.00",
+      "confidence": 0.971
+    },
+    {
+      "name": "(481500-M)",
+      "price": "481500.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "NO.5O",
+      "price": "5.00",
+      "confidence": 0.533
+    },
+    {
+      "name": "JALAN PBS 14/",
+      "price": "14.00",
+      "confidence": 0.781
+    },
+    {
+      "name": "03-",
+      "price": "3.00",
+      "confidence": 0.655
+    },
+    {
+      "name": "03-",
+      "price": "3.00",
+      "confidence": 0.856
+    },
+    {
+      "name": "Item",
+      "price": "549584896.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "CR 1803/",
+      "price": "1803.00",
+      "confidence": 0.723
+    },
+    {
+      "name": "01-03-18 5.23.26 PM",
+      "price": "1.00",
+      "confidence": 0.718
+    },
+    {
+      "name": "01-03-18 5.23.30 PM",
+      "price": "1.00",
+      "confidence": 0.767
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "20.00 SR",
+      "price": "20.00",
+      "confidence": 0.897
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Zo.",
+      "price": "0.00",
+      "confidence": 0.801
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.978
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "21.26",
+      "confidence": 0.51
+    },
+    {
+      "name": "O",
+      "price": "0.00",
+      "confidence": 0.233
+    },
+    {
+      "name": "Item",
+      "price": "21.20",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "21.20",
+      "confidence": 0.944
+    },
+    {
+      "name": "SR @' 6',",
+      "price": "6.00",
+      "confidence": 0.867
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.983
+    }
+  ],
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005365179.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

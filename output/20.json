@@ -1,0 +1,176 @@
+{
+  "store_name": {
+    "value": "DolLaR Tree",
+    "confidence": 0.392
+  },
+  "date": {
+    "value": "2026-04-26",
+    "confidence": 0.386
+  },
+  "items": [
+    {
+      "name": "Storel 1S",
+      "price": "1.00",
+      "confidence": 0.186
+    },
+    {
+      "name": "(SLZ) 9-",
+      "price": "9.00",
+      "confidence": 0.083
+    },
+    {
+      "name": "Item",
+      "price": "1941.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "Ed",
+      "price": "0.00",
+      "confidence": 0.024
+    },
+    {
+      "name": "sulte",
+      "price": "101.00",
+      "confidence": 0.712
+    },
+    {
+      "name": "5252-",
+      "price": "5252.00",
+      "confidence": 0.347
+    },
+    {
+      "name": "RSIPII",
+      "price": "0.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "WsJ (xioc4 IWIKaM",
+      "price": "4.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "colcaie I0i4 Mivis",
+      "price": "0.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "MIN",
+      "price": "3.00",
+      "confidence": 0.041
+    },
+    {
+      "name": "KIm",
+      "price": "5.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "8 sG",
+      "price": "8.00",
+      "confidence": 0.125
+    },
+    {
+      "name": "[",
+      "price": "338.00",
+      "confidence": 0.145
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.152
+    },
+    {
+      "name": "SATD SICI AR WI S",
+      "price": "1.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "SPTD SILT AR? UI SPR",
+      "price": "1.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "03*) 0E4 IQIKZM",
+      "price": "3.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "U3- Oio4 IQIKaS",
+      "price": "3.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "63*) 0i4 IQIKaS",
+      "price": "63.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "03* 0E4 IQIKZM",
+      "price": "3.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "03*) (XE4 IQIKZM",
+      "price": "3.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "43*) (XE4 IQIKZM",
+      "price": "43.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "4BJ) 034 IwiiaM",
+      "price": "4.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.301
+    },
+    {
+      "name": "'m11tdm10207(",
+      "price": "11.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "#Jtiret #Ibt: 513/0;",
+      "price": "513.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "# 4 ct offer retuds_",
+      "price": "4.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "153 W18s €u 014/",
+      "price": "153.00",
+      "confidence": 0.063
+    },
+    {
+      "name": "mnn? Il:",
+      "price": "0.00",
+      "confidence": 0.112
+    }
+  ],
+  "total_amount": {
+    "value": "153.00",
+    "confidence": 0.113
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\20.png",
+    "raw_line_count": 67
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

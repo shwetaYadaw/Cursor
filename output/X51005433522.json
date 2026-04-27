@@ -1,0 +1,91 @@
+{
+  "store_name": {
+    "value": "iJv\"'",
+    "confidence": 0.28
+  },
+  "date": {
+    "value": "2026-04-02",
+    "confidence": 0.241
+  },
+  "items": [
+    {
+      "name": "[2oZo",
+      "price": "2.00",
+      "confidence": 0.041
+    },
+    {
+      "name": "UALADJEMATIZA AC@ @",
+      "price": "1.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "{M314c: J'",
+      "price": "314.00",
+      "confidence": 0.025
+    },
+    {
+      "name": "'0oiiact;v",
+      "price": "0.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "ZC !44dr7' Je",
+      "price": "44.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "87 23'_",
+      "price": "87.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "Co m",
+      "price": "1.00",
+      "confidence": 0.133
+    },
+    {
+      "name": "I1v_",
+      "price": "1.00",
+      "confidence": 0.044
+    },
+    {
+      "name": "#p",
+      "price": "0.00",
+      "confidence": 0.123
+    },
+    {
+      "name": "8s",
+      "price": "8.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "G:; Rintj01:b1nsett",
+      "price": "1.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "7'GST;",
+      "price": "7.00",
+      "confidence": 0.393
+    },
+    {
+      "name": "Lt #1-Foj*\"",
+      "price": "1.00",
+      "confidence": 0.038
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.088
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433522.jpg",
+    "raw_line_count": 29
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

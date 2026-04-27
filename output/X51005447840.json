@@ -1,0 +1,168 @@
+{
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.915
+  },
+  "date": {
+    "value": "2018-03-14",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "BR No.: (124525-H)",
+      "price": "124525.00",
+      "confidence": 0.898
+    },
+    {
+      "name": "NO 19-G819-1819-2 JALAN TASIK UTAMA 4,",
+      "price": "19.00",
+      "confidence": 0.694
+    },
+    {
+      "name": "016-5498846,",
+      "price": "16.00",
+      "confidence": 0.806
+    },
+    {
+      "name": "14/03/2018 5.57:07PM",
+      "price": "14.00",
+      "confidence": 0.895
+    },
+    {
+      "name": "TRN: CR",
+      "price": "8964.00",
+      "confidence": 0.587
+    },
+    {
+      "name": "COUNTER",
+      "price": "3.00",
+      "confidence": 0.818
+    },
+    {
+      "name": "WALL'S TOPTEN CHOCOLATE 73ML",
+      "price": "73.00",
+      "confidence": 0.728
+    },
+    {
+      "name": "~",
+      "price": "1.60",
+      "confidence": 0.464
+    },
+    {
+      "name": "Item",
+      "price": "1.80",
+      "confidence": 0.567
+    },
+    {
+      "name": "Item",
+      "price": "1.60",
+      "confidence": 0.956
+    },
+    {
+      "name": "WALL'S TOPTEN CHOCOLATE 73ML",
+      "price": "73.00",
+      "confidence": 0.85
+    },
+    {
+      "name": "Item",
+      "price": "1.60",
+      "confidence": 0.536
+    },
+    {
+      "name": "Item",
+      "price": "1.60",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.60",
+      "confidence": 1.0
+    },
+    {
+      "name": "MAGNUM ALMOND 9OML",
+      "price": "9.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "Item",
+      "price": "4.50",
+      "confidence": 0.527
+    },
+    {
+      "name": "Item",
+      "price": "4.50",
+      "confidence": 0.558
+    },
+    {
+      "name": "Item",
+      "price": "4.50",
+      "confidence": 0.964
+    },
+    {
+      "name": "Cloud 9 plus 22g",
+      "price": "9.00",
+      "confidence": 0.581
+    },
+    {
+      "name": "Item",
+      "price": "0.50",
+      "confidence": 0.803
+    },
+    {
+      "name": "Item",
+      "price": "0.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "8.20",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "8.20",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "20.20",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "0 %",
+      "price": "0.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "8.20",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.921
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.924
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447840.jpg",
+    "raw_line_count": 61
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

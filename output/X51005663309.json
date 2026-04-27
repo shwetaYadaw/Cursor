@@ -1,0 +1,129 @@
+{
+  "store_name": {
+    "value": "HARDWARE",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0939-04-26",
+    "confidence": 0.53
+  },
+  "items": [
+    {
+      "name": "318 6 301,3'",
+      "price": "318.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "1502865-F",
+      "price": "1502865.00",
+      "confidence": 0.782
+    },
+    {
+      "name": "No . `",
+      "price": "939.00",
+      "confidence": 0.33
+    },
+    {
+      "name": "51200 KUALA LUNPUR _",
+      "price": "51200.00",
+      "confidence": 0.277
+    },
+    {
+      "name": "03-62504769 FAX; 03-",
+      "price": "3.00",
+      "confidence": 0.705
+    },
+    {
+      "name": "GST. NO:",
+      "price": "1117650944.00",
+      "confidence": 0.303
+    },
+    {
+      "name": "C500044964 DATE:' 01/02/",
+      "price": "500044964.00",
+      "confidence": 0.409
+    },
+    {
+      "name": "0.53 _",
+      "price": "0.53",
+      "confidence": 0.345
+    },
+    {
+      "name": "5.30",
+      "price": "5.30",
+      "confidence": 0.786
+    },
+    {
+      "name": "1O",
+      "price": "1.00",
+      "confidence": 0.48
+    },
+    {
+      "name": "Item",
+      "price": "3674.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.242
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "20_",
+      "price": "20.00",
+      "confidence": 0.817
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "28.00",
+      "confidence": 0.988
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "0.30",
+      "confidence": 0.346
+    },
+    {
+      "name": "@ J",
+      "price": "0.00",
+      "confidence": 0.131
+    }
+  ],
+  "total_amount": {
+    "value": "5.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663309.jpg",
+    "raw_line_count": 54
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

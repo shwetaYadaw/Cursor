@@ -1,0 +1,95 @@
+{
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 0.889
+  },
+  "date": {
+    "value": "1100-04-26",
+    "confidence": 0.458
+  },
+  "items": [
+    {
+      "name": "359H17-W",
+      "price": "359.00",
+      "confidence": 0.339
+    },
+    {
+      "name": "TIQ.5: S5,57 & S9, JALAN SACU 14,",
+      "price": "5.00",
+      "confidence": 0.281
+    },
+    {
+      "name": "01100 Joixor BAHRU;",
+      "price": "1100.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "TDJ116710+",
+      "price": "116710.00",
+      "confidence": 0.201
+    },
+    {
+      "name": "25/120018 8;13.39 PH",
+      "price": "25.00",
+      "confidence": 0.403
+    },
+    {
+      "name": "9s569350-+",
+      "price": "9.00",
+      "confidence": 0.255
+    },
+    {
+      "name": "s.C0)",
+      "price": "0.00",
+      "confidence": 0.609
+    },
+    {
+      "name": "Item",
+      "price": "9.00",
+      "confidence": 0.706
+    },
+    {
+      "name": "0,CO",
+      "price": "0.00",
+      "confidence": 0.627
+    },
+    {
+      "name": "9.",
+      "price": "9.00",
+      "confidence": 0.775
+    },
+    {
+      "name": "Item",
+      "price": "9.00",
+      "confidence": 0.96
+    },
+    {
+      "name": "9-",
+      "price": "9.00",
+      "confidence": 0.325
+    },
+    {
+      "name": "0 Putn ; E5704##/",
+      "price": "0.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "til {t Ti. #I8 #ic, rixi",
+      "price": "8.00",
+      "confidence": 0.017
+    }
+  ],
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.067
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469612.jpg",
+    "raw_line_count": 47
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

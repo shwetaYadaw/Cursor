@@ -1,0 +1,146 @@
+{
+  "store_name": {
+    "value": "nozcz",
+    "confidence": 0.152
+  },
+  "date": {
+    "value": "3016-04-26",
+    "confidence": 0.327
+  },
+  "items": [
+    {
+      "name": "Va",
+      "price": "3016.00",
+      "confidence": 0.127
+    },
+    {
+      "name": "Item",
+      "price": "1024.00",
+      "confidence": 0.16
+    },
+    {
+      "name": "Item",
+      "price": "459.00",
+      "confidence": 0.333
+    },
+    {
+      "name": "0804*m81+)o?e7$",
+      "price": "804.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "4011.00",
+      "confidence": 0.316
+    },
+    {
+      "name": "#~rci b rC stet0j",
+      "price": "0.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "131C4.0 } mj\"_",
+      "price": "131.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "7371767uo",
+      "price": "7371767.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "3v",
+      "price": "3.00",
+      "confidence": 0.048
+    },
+    {
+      "name": "52.",
+      "price": "52.00",
+      "confidence": 0.117
+    },
+    {
+      "name": "Mi1f",
+      "price": "1.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "37+",
+      "price": "37.00",
+      "confidence": 0.17
+    },
+    {
+      "name": "G51\"",
+      "price": "51.00",
+      "confidence": 0.148
+    },
+    {
+      "name": "5 JC",
+      "price": "5.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "1t0J*",
+      "price": "1.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "?0 +4M",
+      "price": "0.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "W",
+      "price": "3.00",
+      "confidence": 0.028
+    },
+    {
+      "name": "Item",
+      "price": "854.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "'",
+      "price": "3.00",
+      "confidence": 0.821
+    },
+    {
+      "name": "{",
+      "price": "1.00",
+      "confidence": 0.334
+    },
+    {
+      "name": "(istarg\"3esjseu",
+      "price": "3.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "046#A3R020 60WRS#Yf",
+      "price": "46.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "17 {8u_",
+      "price": "17.00",
+      "confidence": 0.088
+    },
+    {
+      "name": "Ck3o 1h1 ?",
+      "price": "3.00",
+      "confidence": 0.016
+    }
+  ],
+  "total_amount": {
+    "value": "17.00",
+    "confidence": 0.138
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433543.jpg",
+    "raw_line_count": 41
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

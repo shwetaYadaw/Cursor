@@ -1,0 +1,151 @@
+{
+  "store_name": {
+    "value": "liN?IA<A [VTERNATKWIAL SONAHJ",
+    "confidence": 0.139
+  },
+  "date": {
+    "value": "2026-04-02",
+    "confidence": 0.527
+  },
+  "items": [
+    {
+      "name": "Ac2 Uz",
+      "price": "2.00",
+      "confidence": 0.327
+    },
+    {
+      "name": "N#johg*8'",
+      "price": "8.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "0848j8-J}",
+      "price": "848.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "2 Jum ;unos 74/43nmtmnfetprti:",
+      "price": "2.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "435R M1i0) Etta @xkht",
+      "price": "435.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "KtttW{CR:Uc}7*)",
+      "price": "7.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "0Y",
+      "price": "0.00",
+      "confidence": 0.375
+    },
+    {
+      "name": "65  C oi3ci",
+      "price": "65.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "Item",
+      "price": "95.50",
+      "confidence": 0.205
+    },
+    {
+      "name": "08",
+      "price": "8.00",
+      "confidence": 0.058
+    },
+    {
+      "name": "K2;8338C3s7 fuac' Nez: 0 (}",
+      "price": "2.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "$} 9)",
+      "price": "9.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "Teal Arcurt:",
+      "price": "1413.00",
+      "confidence": 0.032
+    },
+    {
+      "name": "041.",
+      "price": "41.00",
+      "confidence": 0.117
+    },
+    {
+      "name": "35;",
+      "price": "35.00",
+      "confidence": 0.735
+    },
+    {
+      "name": "Item",
+      "price": "1140.00",
+      "confidence": 0.359
+    },
+    {
+      "name": "Kra Tclal %0",
+      "price": "0.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "7i%",
+      "price": "7.00",
+      "confidence": 0.554
+    },
+    {
+      "name": "C6t",
+      "price": "6.00",
+      "confidence": 0.092
+    },
+    {
+      "name": "0r & laq",
+      "price": "0.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "372by",
+      "price": "372.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "GSt{E0 118c4s178bt",
+      "price": "0.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "9A6{AtsRcE€PIFIAC JAYA",
+      "price": "9.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "(Pmz helswo 0l GST}",
+      "price": "0.00",
+      "confidence": 0.032
+    },
+    {
+      "name": "FetsooiCo~: 9uti19t<t",
+      "price": "9.00",
+      "confidence": 0.001
+    }
+  ],
+  "total_amount": {
+    "value": "9.00",
+    "confidence": 0.086
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442375.jpg",
+    "raw_line_count": 39
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

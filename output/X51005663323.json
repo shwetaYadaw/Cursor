@@ -1,0 +1,123 @@
+{
+  "store_name": {
+    "value": "KOH",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0939-04-26",
+    "confidence": 0.766
+  },
+  "items": [
+    {
+      "name": "3 1 8,",
+      "price": "3.00",
+      "confidence": 0.171
+    },
+    {
+      "name": "1502665-P",
+      "price": "1502665.00",
+      "confidence": 0.815
+    },
+    {
+      "name": "NO . 939,",
+      "price": "939.00",
+      "confidence": 0.566
+    },
+    {
+      "name": "5120 KUALA ZUMPUR.",
+      "price": "5120.00",
+      "confidence": 0.113
+    },
+    {
+      "name": "TEL:.03-62504769 FAX; 03-",
+      "price": "3.00",
+      "confidence": 0.427
+    },
+    {
+      "name": "GST_No:-001117650944--",
+      "price": "1117650944.00",
+      "confidence": 0.448
+    },
+    {
+      "name": "RECEIPT #: Cs00042153 DATE: 04/12/",
+      "price": "42153.00",
+      "confidence": 0.516
+    },
+    {
+      "name": "Item",
+      "price": "3751.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "848.Q0 S",
+      "price": "848.00",
+      "confidence": 0.45
+    },
+    {
+      "name": "Item",
+      "price": "424.00",
+      "confidence": 0.775
+    },
+    {
+      "name": "SR:EXTENSION: LADDER. 12,",
+      "price": "12.00",
+      "confidence": 0.354
+    },
+    {
+      "name": "X*",
+      "price": "127.00",
+      "confidence": 0.45
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.395
+    },
+    {
+      "name": "48_",
+      "price": "48.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "Item",
+      "price": "348.00",
+      "confidence": 0.597
+    },
+    {
+      "name": "Item",
+      "price": "848.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "800. O",
+      "price": "800.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "48,Q0 _",
+      "price": "48.00",
+      "confidence": 0.644
+    },
+    {
+      "name": "'48 . Q",
+      "price": "48.00",
+      "confidence": 0.541
+    },
+    {
+      "name": "Item",
+      "price": "48.06",
+      "confidence": 0.916
+    }
+  ],
+  "total_amount": {
+    "value": "48.06",
+    "confidence": 0.966
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663323.jpg",
+    "raw_line_count": 49
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

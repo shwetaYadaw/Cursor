@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": "{an(m;#urne Drrett*",
+    "confidence": 0.103
+  },
+  "date": {
+    "value": "2026-04-09",
+    "confidence": 0.382
+  },
+  "items": [
+    {
+      "name": "A0zoY",
+      "price": "0.00",
+      "confidence": 0.182
+    },
+    {
+      "name": "U;:ls(A;Y;ERMATCNALscYs-",
+      "price": "0.00",
+      "confidence": 0.066
+    },
+    {
+      "name": "~#M%",
+      "price": "410.00",
+      "confidence": 0.061
+    },
+    {
+      "name": "Item",
+      "price": "34472684.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "IxJ8'3MT4%cht",
+      "price": "8.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "{031tjmizjzi7?nr",
+      "price": "31.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "Item",
+      "price": "14.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "5r,atirrjF7i;",
+      "price": "5.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "47, 1J",
+      "price": "47.00",
+      "confidence": 0.113
+    },
+    {
+      "name": "S2,'C",
+      "price": "2.00",
+      "confidence": 0.139
+    },
+    {
+      "name": "011)",
+      "price": "11.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "Tillam urt: J! 7)",
+      "price": "7.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "Gst @4*",
+      "price": "4.00",
+      "confidence": 0.243
+    },
+    {
+      "name": "Mre Trid,",
+      "price": "3.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "'JtVo",
+      "price": "3.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "9",
+      "price": "9.00",
+      "confidence": 0.178
+    },
+    {
+      "name": "Item",
+      "price": "23.00",
+      "confidence": 0.058
+    },
+    {
+      "name": "#-0S06t",
+      "price": "0.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "657 FEd Kc0s#",
+      "price": "657.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "Item",
+      "price": "94386.00",
+      "confidence": 0.062
+    },
+    {
+      "name": "J6 Injfolot\"6r",
+      "price": "6.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "Fomokom3umrsr",
+      "price": "3.00",
+      "confidence": 0.004
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.086
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433538.jpg",
+    "raw_line_count": 43
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

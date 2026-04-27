@@ -1,0 +1,135 @@
+{
+  "store_name": {
+    "value": "#Ko_",
+    "confidence": 0.263
+  },
+  "date": {
+    "value": "2037-07-26",
+    "confidence": 0.514
+  },
+  "items": [
+    {
+      "name": "Comipany Reg No  : 0u1055194X",
+      "price": "0.00",
+      "confidence": 0.351
+    },
+    {
+      "name": "TNo 37,'DALANMANIS 7_",
+      "price": "37.00",
+      "confidence": 0.314
+    },
+    {
+      "name": "56100 CHERAS, KUALA LUMPUR",
+      "price": "56100.00",
+      "confidence": 0.531
+    },
+    {
+      "name": "+603-9130",
+      "price": "603.00",
+      "confidence": 0.788
+    },
+    {
+      "name": "GSTRog :",
+      "price": "1125220352.00",
+      "confidence": 0.761
+    },
+    {
+      "name": "66549:",
+      "price": "66549.00",
+      "confidence": 0.886
+    },
+    {
+      "name": "'0501r2017 447351 PM",
+      "price": "501.00",
+      "confidence": 0.274
+    },
+    {
+      "name": "C2 =",
+      "price": "2.00",
+      "confidence": 0.746
+    },
+    {
+      "name": "5 PVC MALLPLUG:",
+      "price": "5.00",
+      "confidence": 0.555
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.533
+    },
+    {
+      "name": "5 Typo:",
+      "price": "5.00",
+      "confidence": 0.622
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "4,O",
+      "price": "4.00",
+      "confidence": 0.228
+    },
+    {
+      "name": "0.0d",
+      "price": "0.00",
+      "confidence": 0.218
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.755
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.916
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.655
+    },
+    {
+      "name": "4.",
+      "price": "4.00",
+      "confidence": 0.917
+    },
+    {
+      "name": "Item",
+      "price": "0.28",
+      "confidence": 0.777
+    },
+    {
+      "name": "5.00:",
+      "price": "5.00",
+      "confidence": 0.263
+    },
+    {
+      "name": "Item",
+      "price": "4.72",
+      "confidence": 0.847
+    },
+    {
+      "name": "Item",
+      "price": "0.28",
+      "confidence": 0.991
+    }
+  ],
+  "total_amount": {
+    "value": "4.72",
+    "confidence": 0.897
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568890.jpg",
+    "raw_line_count": 52
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

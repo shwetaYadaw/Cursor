@@ -1,0 +1,161 @@
+{
+  "store_name": {
+    "value": "stetlof fer",
+    "confidence": 0.342
+  },
+  "date": {
+    "value": "2026-04-20",
+    "confidence": 0.323
+  },
+  "items": [
+    {
+      "name": "J",
+      "price": "0.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "20E",
+      "price": "20.00",
+      "confidence": 0.123
+    },
+    {
+      "name": "6ods",
+      "price": "6.00",
+      "confidence": 0.025
+    },
+    {
+      "name": "3Ar",
+      "price": "3.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "0Czo",
+      "price": "0.00",
+      "confidence": 0.024
+    },
+    {
+      "name": "1k;",
+      "price": "1.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "4Zzs",
+      "price": "4.00",
+      "confidence": 0.057
+    },
+    {
+      "name": "08l",
+      "price": "8.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "Item",
+      "price": "626.00",
+      "confidence": 0.596
+    },
+    {
+      "name": "Ha8R8\"",
+      "price": "8.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "601 \"",
+      "price": "601.00",
+      "confidence": 0.641
+    },
+    {
+      "name": "Item",
+      "price": "3570.00",
+      "confidence": 0.94
+    },
+    {
+      "name": "4;",
+      "price": "4.00",
+      "confidence": 0.126
+    },
+    {
+      "name": "@",
+      "price": "7.00",
+      "confidence": 0.121
+    },
+    {
+      "name": "7uLK",
+      "price": "7.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "L",
+      "price": "3712.00",
+      "confidence": 0.174
+    },
+    {
+      "name": "43 s1otw3t",
+      "price": "43.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "20:63:",
+      "price": "20.00",
+      "confidence": 0.418
+    },
+    {
+      "name": "01/22n",
+      "price": "1.00",
+      "confidence": 0.325
+    },
+    {
+      "name": "0.0'",
+      "price": "0.00",
+      "confidence": 0.8
+    },
+    {
+      "name": "1e0}",
+      "price": "1.00",
+      "confidence": 0.231
+    },
+    {
+      "name": "Faru5s",
+      "price": "5.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "\"58,F",
+      "price": "58.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "Item",
+      "price": "140.00",
+      "confidence": 0.212
+    },
+    {
+      "name": "snith lolit' 8p",
+      "price": "8.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "7?a.",
+      "price": "7.00",
+      "confidence": 0.072
+    },
+    {
+      "name": "L3 ;;\"sir",
+      "price": "3.00",
+      "confidence": 0.135
+    }
+  ],
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.053
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\15.jpg",
+    "raw_line_count": 51
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

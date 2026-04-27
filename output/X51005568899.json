@@ -1,0 +1,170 @@
+{
+  "store_name": {
+    "value": "MR .",
+    "confidence": 0.627
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 0.784
+  },
+  "items": [
+    {
+      "name": ":704427-T",
+      "price": "704427.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "LoT   1851-A",
+      "price": "1851.00",
+      "confidence": 0.351
+    },
+    {
+      "name": "1851-B",
+      "price": "1851.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "JaLAN KPB 6 ,",
+      "price": "6.00",
+      "confidence": 0.584
+    },
+    {
+      "name": "43300  SERI KEMBANGAN_",
+      "price": "43300.00",
+      "confidence": 0.599
+    },
+    {
+      "name": ":001092886528 )",
+      "price": "1092886528.00",
+      "confidence": 0.652
+    },
+    {
+      "name": "Item",
+      "price": "53.00",
+      "confidence": 0.251
+    },
+    {
+      "name": "CloTH PEG E-",
+      "price": "140.00",
+      "confidence": 0.42
+    },
+    {
+      "name": "#",
+      "price": "8.00",
+      "confidence": 0.487
+    },
+    {
+      "name": "WA",
+      "price": "36.00",
+      "confidence": 0.187
+    },
+    {
+      "name": "6/",
+      "price": "6.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "95551.12901406:",
+      "price": "95551.12",
+      "confidence": 0.448
+    },
+    {
+      "name": "5, 90 -",
+      "price": "5.00",
+      "confidence": 0.793
+    },
+    {
+      "name": "5,,",
+      "price": "5.00",
+      "confidence": 0.523
+    },
+    {
+      "name": "1, X-",
+      "price": "1.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": ":",
+      "price": "1.00",
+      "confidence": 0.507
+    },
+    {
+      "name": "GST@6%",
+      "price": "6.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "RM",
+      "price": "5.90",
+      "confidence": 0.582
+    },
+    {
+      "name": "RM 5,",
+      "price": "5.00",
+      "confidence": 0.456
+    },
+    {
+      "name": "'GST  S@6X",
+      "price": "6.00",
+      "confidence": 0.389
+    },
+    {
+      "name": "5 ,",
+      "price": "5.00",
+      "confidence": 0.364
+    },
+    {
+      "name": "0 ,",
+      "price": "0.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "44",
+      "price": "44.00",
+      "confidence": 0.063
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.206
+    },
+    {
+      "name": "18-10-",
+      "price": "18.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "15:16 SHO",
+      "price": "15.00",
+      "confidence": 0.557
+    },
+    {
+      "name": "Zto",
+      "price": "9.00",
+      "confidence": 0.571
+    },
+    {
+      "name": "T3 R000OO",
+      "price": "3.00",
+      "confidence": 0.199
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568899.jpg",
+    "raw_line_count": 61
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "store_name": {
+    "value": "THAI DELICIOUs RESTAURANT",
+    "confidence": 0.748
+  },
+  "date": {
+    "value": "2004-02-22",
+    "confidence": 0.515
+  },
+  "items": [
+    {
+      "name": "NO.22 JALAN PUJERI 2/4,",
+      "price": "22.00",
+      "confidence": 0.315
+    },
+    {
+      "name": "'47100 PUCHONG  SELANGOR",
+      "price": "47100.00",
+      "confidence": 0.453
+    },
+    {
+      "name": "03-8051",
+      "price": "3.00",
+      "confidence": 0.692
+    },
+    {
+      "name": "01.36870,",
+      "price": "1.36",
+      "confidence": 0.227
+    },
+    {
+      "name": "02/02/2017.7.",
+      "price": "2.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "A",
+      "price": "3.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "'",
+      "price": "123.00",
+      "confidence": 0.835
+    },
+    {
+      "name": "'@6SBRAISED",
+      "price": "6.00",
+      "confidence": 0.45
+    },
+    {
+      "name": "20.00;",
+      "price": "20.00",
+      "confidence": 0.808
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.691
+    },
+    {
+      "name": "20.",
+      "price": "20.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "U8 IMiIln",
+      "price": "8.00",
+      "confidence": 0.025
+    },
+    {
+      "name": "32 PHRANAKON'",
+      "price": "32.00",
+      "confidence": 0.923
+    },
+    {
+      "name": "Item",
+      "price": "28.00",
+      "confidence": 0.924
+    },
+    {
+      "name": "28,00,",
+      "price": "28.00",
+      "confidence": 0.752
+    },
+    {
+      "name": "SQUID !ilnIris",
+      "price": "4.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "S1GARLIC FRIED",
+      "price": "1.00",
+      "confidence": 0.723
+    },
+    {
+      "name": "713.",
+      "price": "713.00",
+      "confidence": 0.403
+    },
+    {
+      "name": "'",
+      "price": "13.00",
+      "confidence": 0.855
+    },
+    {
+      "name": "84 THAI'STYLE",
+      "price": "84.00",
+      "confidence": 0.886
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.826
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.714
+    },
+    {
+      "name": "I+3o PLAINRICE",
+      "price": "3.00",
+      "confidence": 0.702
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.80",
+      "confidence": 0.848
+    },
+    {
+      "name": "Item",
+      "price": "7.20",
+      "confidence": 0.868
+    },
+    {
+      "name": "113.COCONUT",
+      "price": "113.00",
+      "confidence": 0.898
+    },
+    {
+      "name": "Item",
+      "price": "6.50",
+      "confidence": 0.909
+    },
+    {
+      "name": "Item",
+      "price": "6.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "'446DISTILLED",
+      "price": "446.00",
+      "confidence": 0.643
+    },
+    {
+      "name": "0.60.",
+      "price": "0.60",
+      "confidence": 0.926
+    },
+    {
+      "name": "Item",
+      "price": "0.60",
+      "confidence": 0.988
+    },
+    {
+      "name": "106E COLD",
+      "price": "106.00",
+      "confidence": 0.455
+    },
+    {
+      "name": "Item",
+      "price": "2.50",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2.50",
+      "confidence": 0.904
+    },
+    {
+      "name": "Item",
+      "price": "92.80",
+      "confidence": 0.919
+    },
+    {
+      "name": "Item",
+      "price": "92.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "100.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "7.20'",
+      "price": "7.20",
+      "confidence": 0.921
+    },
+    {
+      "name": "Item",
+      "price": "23.20",
+      "confidence": 0.677
+    }
+  ],
+  "total_amount": {
+    "value": "100.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568829.jpg",
+    "raw_line_count": 69
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

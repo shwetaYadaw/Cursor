@@ -1,0 +1,159 @@
+{
+  "store_name": {
+    "value": "AEon Co_",
+    "confidence": 0.561
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "126926-H)",
+      "price": "126926.00",
+      "confidence": 0.647
+    },
+    {
+      "name": "3RD FLR,",
+      "price": "3.00",
+      "confidence": 0.855
+    },
+    {
+      "name": "55100  KUALA   LUMUR",
+      "price": "55100.00",
+      "confidence": 0.592
+    },
+    {
+      "name": "0020 |",
+      "price": "20.00",
+      "confidence": 0.952
+    },
+    {
+      "name": "2200 HRS",
+      "price": "2200.00",
+      "confidence": 0.594
+    },
+    {
+      "name": "MON-SUN: 1000 HRS",
+      "price": "1000.00",
+      "confidence": 0.577
+    },
+    {
+      "name": "Item",
+      "price": "17130307913.00",
+      "confidence": 0.579
+    },
+    {
+      "name": "6 , 65SR",
+      "price": "6.00",
+      "confidence": 0.83
+    },
+    {
+      "name": "000Q(",
+      "price": "0.00",
+      "confidence": 0.3
+    },
+    {
+      "name": "5, 6USR",
+      "price": "5.00",
+      "confidence": 0.85
+    },
+    {
+      "name": "Ix 00Oo01",
+      "price": "0.00",
+      "confidence": 0.347
+    },
+    {
+      "name": "CIF REGULAR",
+      "price": "50.00",
+      "confidence": 0.755
+    },
+    {
+      "name": "Item",
+      "price": "12.25",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "12.25",
+      "confidence": 0.68
+    },
+    {
+      "name": "Item",
+      "price": "12.35",
+      "confidence": 0.816
+    },
+    {
+      "name": "50 . OO",
+      "price": "50.00",
+      "confidence": 0.508
+    },
+    {
+      "name": "Item",
+      "price": "37.75",
+      "confidence": 0.77
+    },
+    {
+      "name": "Item Cjilnit",
+      "price": "2.00",
+      "confidence": 0.454
+    },
+    {
+      "name": "Irvcice Wo: 2048{3|",
+      "price": "2048.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "4 6Y",
+      "price": "4.00",
+      "confidence": 0.17
+    },
+    {
+      "name": "Item",
+      "price": "11.55",
+      "confidence": 0.588
+    },
+    {
+      "name": "0 .",
+      "price": "0.00",
+      "confidence": 0.622
+    },
+    {
+      "name": "Item",
+      "price": "11.55",
+      "confidence": 0.563
+    },
+    {
+      "name": "Item",
+      "price": "0.70",
+      "confidence": 0.97
+    },
+    {
+      "name": "3009  (O6  0(6Q",
+      "price": "3009.00",
+      "confidence": 0.211
+    },
+    {
+      "name": "14/03/20 I8 12:",
+      "price": "14.00",
+      "confidence": 0.716
+    },
+    {
+      "name": "0284846 AHIRUL",
+      "price": "284846.00",
+      "confidence": 0.758
+    }
+  ],
+  "total_amount": {
+    "value": "284846.00",
+    "confidence": 0.808
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605287.jpg",
+    "raw_line_count": 48
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

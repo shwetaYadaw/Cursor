@@ -1,0 +1,169 @@
+{
+  "store_name": {
+    "value": "TEQ HEN,STATIDNER ESedbke",
+    "confidence": 0.258
+  },
+  "date": {
+    "value": "2053-04-26",
+    "confidence": 0.778
+  },
+  "items": [
+    {
+      "name": "'(001,451*637:M)",
+      "price": "1.45",
+      "confidence": 0.529
+    },
+    {
+      "name": "JAIAN DESAR;45600: BAT _",
+      "price": "45600.00",
+      "confidence": 0.474
+    },
+    {
+      "name": "53;",
+      "price": "53.00",
+      "confidence": 0.578
+    },
+    {
+      "name": "9-",
+      "price": "9.00",
+      "confidence": 0.313
+    },
+    {
+      "name": "TEL : 03-3271.",
+      "price": "3.00",
+      "confidence": 0.325
+    },
+    {
+      "name": "03:",
+      "price": "3.00",
+      "confidence": 0.883
+    },
+    {
+      "name": "GST No::000682913856:",
+      "price": "682913856.00",
+      "confidence": 0.326
+    },
+    {
+      "name": "CS1801126874,",
+      "price": "1801126874.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "1810.1/2018;",
+      "price": "1810.00",
+      "confidence": 0.738
+    },
+    {
+      "name": "3,.",
+      "price": "3.00",
+      "confidence": 0.309
+    },
+    {
+      "name": "Item",
+      "price": "5.69",
+      "confidence": 0.658
+    },
+    {
+      "name": "Item",
+      "price": "9557068000035.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "3,30#",
+      "price": "3.30",
+      "confidence": 0.402
+    },
+    {
+      "name": "~JIANYU STELL RULER 30CM THIcK\"",
+      "price": "30.00",
+      "confidence": 0.278
+    },
+    {
+      "name": "O:",
+      "price": "0.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "1.",
+      "price": "1.33",
+      "confidence": 0.359
+    },
+    {
+      "name": "Item",
+      "price": "130.00",
+      "confidence": 0.867
+    },
+    {
+      "name": "Item",
+      "price": "4.60",
+      "confidence": 0.945
+    },
+    {
+      "name": "'",
+      "price": "4.60",
+      "confidence": 0.646
+    },
+    {
+      "name": "Item",
+      "price": "0.28",
+      "confidence": 0.988
+    },
+    {
+      "name": "Item",
+      "price": "0.02",
+      "confidence": 0.994
+    },
+    {
+      "name": "Item",
+      "price": "4.90",
+      "confidence": 0.835
+    },
+    {
+      "name": "Item",
+      "price": "4.90",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.951
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.929
+    },
+    {
+      "name": "44:60,",
+      "price": "44.00",
+      "confidence": 0.148
+    },
+    {
+      "name": "0.28/",
+      "price": "0.28",
+      "confidence": 0.445
+    },
+    {
+      "name": "'",
+      "price": "0.28",
+      "confidence": 0.892
+    },
+    {
+      "name": "Item",
+      "price": "4.60",
+      "confidence": 0.997
+    }
+  ],
+  "total_amount": {
+    "value": "4.60",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361883.jpg",
+    "raw_line_count": 68
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

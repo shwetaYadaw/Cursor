@@ -1,0 +1,76 @@
+{
+  "store_name": {
+    "value": "Fes[#LrA)t",
+    "confidence": 0.134
+  },
+  "date": {
+    "value": "2026-04-05",
+    "confidence": 0.215
+  },
+  "items": [
+    {
+      "name": "SiV &",
+      "price": "5.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "\"3-113.4 IBPmHIF; SLLTAN",
+      "price": "3.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "8930) Jhh9R.shj",
+      "price": "8930.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "PXP: 09-",
+      "price": "9.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "c16-",
+      "price": "16.00",
+      "confidence": 0.617
+    },
+    {
+      "name": "@/cinole 24!:",
+      "price": "24.00",
+      "confidence": 0.226
+    },
+    {
+      "name": "(jC03;/2S) ii541E?",
+      "price": "3.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "#i.",
+      "price": "5.00",
+      "confidence": 0.324
+    },
+    {
+      "name": "Item",
+      "price": "13.86",
+      "confidence": 0.24
+    },
+    {
+      "name": "170.0o",
+      "price": "170.00",
+      "confidence": 0.52
+    }
+  ],
+  "total_amount": {
+    "value": "170.00",
+    "confidence": 0.57
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442341.jpg",
+    "raw_line_count": 18
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

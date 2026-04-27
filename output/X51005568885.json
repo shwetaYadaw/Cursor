@@ -1,0 +1,161 @@
+{
+  "store_name": {
+    "value": "EveRGREEN LighT SDN BHD",
+    "confidence": 0.416
+  },
+  "date": {
+    "value": "2026-07-11",
+    "confidence": 0.284
+  },
+  "items": [
+    {
+      "name": "(677859-L}",
+      "price": "677859.00",
+      "confidence": 0.376
+    },
+    {
+      "name": "Nc;l;d JALANPUTERI 7X11;",
+      "price": "7.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "4710PLckoNc, BELANGOR",
+      "price": "4710.00",
+      "confidence": 0.187
+    },
+    {
+      "name": "TELFAX; 03-",
+      "price": "3.00",
+      "confidence": 0.461
+    },
+    {
+      "name": "No,id cBT:000389353477 }",
+      "price": "389353477.00",
+      "confidence": 0.239
+    },
+    {
+      "name": "No;: {39f",
+      "price": "39.00",
+      "confidence": 0.223
+    },
+    {
+      "name": "#0j-d1,",
+      "price": "0.00",
+      "confidence": 0.376
+    },
+    {
+      "name": "10/",
+      "price": "10.00",
+      "confidence": 0.623
+    },
+    {
+      "name": "Item",
+      "price": "1602.00",
+      "confidence": 0.371
+    },
+    {
+      "name": "B.COD",
+      "price": "2.00",
+      "confidence": 0.156
+    },
+    {
+      "name": "1,",
+      "price": "1.15",
+      "confidence": 0.24
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 0.399
+    },
+    {
+      "name": "13.1,",
+      "price": "13.00",
+      "confidence": 0.735
+    },
+    {
+      "name": "52.84}",
+      "price": "52.84",
+      "confidence": 0.37
+    },
+    {
+      "name": "SU8-WTAL'",
+      "price": "8.00",
+      "confidence": 0.388
+    },
+    {
+      "name": "Item",
+      "price": "57.84",
+      "confidence": 0.419
+    },
+    {
+      "name": "3,",
+      "price": "3.00",
+      "confidence": 0.945
+    },
+    {
+      "name": "56.",
+      "price": "56.00",
+      "confidence": 0.801
+    },
+    {
+      "name": ".0.0f\"",
+      "price": "0.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "Item",
+      "price": "56.00",
+      "confidence": 0.733
+    },
+    {
+      "name": "E",
+      "price": "6.00",
+      "confidence": 0.283
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.078
+    },
+    {
+      "name": "Toxpble Antt C8T Anit",
+      "price": "8.00",
+      "confidence": 0.539
+    },
+    {
+      "name": "c",
+      "price": "87.00",
+      "confidence": 0.191
+    },
+    {
+      "name": "sSRiej-6%",
+      "price": "6.00",
+      "confidence": 0.175
+    },
+    {
+      "name": "52.&",
+      "price": "52.00",
+      "confidence": 0.414
+    },
+    {
+      "name": "3.",
+      "price": "3.00",
+      "confidence": 0.877
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.388
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568885.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

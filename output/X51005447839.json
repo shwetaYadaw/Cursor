@@ -1,0 +1,148 @@
+{
+  "store_name": {
+    "value": "RESTAURANT",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-13",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "002693074-K",
+      "price": "2693074.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "13,",
+      "price": "13.00",
+      "confidence": 0.958
+    },
+    {
+      "name": "Item",
+      "price": "57000.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "9820.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "POS No:",
+      "price": "1.00",
+      "confidence": 0.926
+    },
+    {
+      "name": "9/3/2018 20:54:",
+      "price": "9.00",
+      "confidence": 0.95
+    },
+    {
+      "name": "Item",
+      "price": "16.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "disc (3)",
+      "price": "3.00",
+      "confidence": 0.416
+    },
+    {
+      "name": "35.",
+      "price": "35.00",
+      "confidence": 0.982
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.621
+    },
+    {
+      "name": "16.",
+      "price": "16.00",
+      "confidence": 0.895
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.943
+    },
+    {
+      "name": "10.",
+      "price": "10.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.593
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.984
+    },
+    {
+      "name": "Item",
+      "price": "1.50",
+      "confidence": 0.785
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "RM 65.",
+      "price": "65.00",
+      "confidence": 0.58
+    },
+    {
+      "name": "RM 0.",
+      "price": "0.00",
+      "confidence": 0.796
+    },
+    {
+      "name": "RM s",
+      "price": "5.20",
+      "confidence": 0.242
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.91
+    },
+    {
+      "name": "Item",
+      "price": "65.20",
+      "confidence": 0.999
+    },
+    {
+      "name": "##r6+=",
+      "price": "6.00",
+      "confidence": 0.023
+    }
+  ],
+  "total_amount": {
+    "value": "65.20",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447839.jpg",
+    "raw_line_count": 69
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

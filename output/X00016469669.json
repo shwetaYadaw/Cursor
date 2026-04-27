@@ -1,0 +1,105 @@
+{
+  "store_name": {
+    "value": "chay",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0284-03-02",
+    "confidence": 0.405
+  },
+  "items": [
+    {
+      "name": "Ho.284,JALANI HAAHIOHI 3/2,",
+      "price": "284.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "81100 XAIOK BAHRUXHIOK",
+      "price": "81100.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "07.JSS",
+      "price": "7.00",
+      "confidence": 0.573
+    },
+    {
+      "name": "\"C3SF Eif",
+      "price": "3.00",
+      "confidence": 0.149
+    },
+    {
+      "name": "\"0j-14j",
+      "price": "0.00",
+      "confidence": 0.184
+    },
+    {
+      "name": "'09j01/2019 8.01.11PM-",
+      "price": "9.00",
+      "confidence": 0.287
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.87
+    },
+    {
+      "name": "Item",
+      "price": "15.50",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "31.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "3i.oo",
+      "price": "3.00",
+      "confidence": 0.384
+    },
+    {
+      "name": "T",
+      "price": "1.00",
+      "confidence": 0.378
+    },
+    {
+      "name": "Item",
+      "price": "70.00",
+      "confidence": 0.911
+    },
+    {
+      "name": "Item",
+      "price": "406.00",
+      "confidence": 0.038
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "3/.",
+      "price": "3.00",
+      "confidence": 0.613
+    },
+    {
+      "name": "^6 Plcase Come Again\"nt",
+      "price": "6.00",
+      "confidence": 0.052
+    }
+  ],
+  "total_amount": {
+    "value": "406.00",
+    "confidence": 0.088
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469669.jpg",
+    "raw_line_count": 40
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

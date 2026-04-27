@@ -1,0 +1,189 @@
+{
+  "store_name": {
+    "value": "Shell",
+    "confidence": 0.639
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "180 0 4",
+      "price": "180.00",
+      "confidence": 0.887
+    },
+    {
+      "name": "No: 002643276-#",
+      "price": "2643276.00",
+      "confidence": 0.562
+    },
+    {
+      "name": "Eonpz88s\"",
+      "price": "88.00",
+      "confidence": 0.14
+    },
+    {
+      "name": "53300 Kl",
+      "price": "53300.00",
+      "confidence": 0.624
+    },
+    {
+      "name": "Site'",
+      "price": "1066.00",
+      "confidence": 0.612
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "Item",
+      "price": "40212008.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "00 |0 9010",
+      "price": "0.00",
+      "confidence": 0.618
+    },
+    {
+      "name": "7>,>>",
+      "price": "7.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "<2ct<4<",
+      "price": "2.00",
+      "confidence": 0.016
+    },
+    {
+      "name": "Item",
+      "price": "60000053668.00",
+      "confidence": 0.919
+    },
+    {
+      "name": "35. 10 |itre Punp",
+      "price": "35.00",
+      "confidence": 0.523
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.401
+    },
+    {
+      "name": "Item",
+      "price": "97.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "86_",
+      "price": "86.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "Item",
+      "price": "450.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "86_",
+      "price": "86.00",
+      "confidence": 0.973
+    },
+    {
+      "name": "Item",
+      "price": "88.00",
+      "confidence": 0.887
+    },
+    {
+      "name": "86 .",
+      "price": "86.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "6. 00j CST",
+      "price": "6.00",
+      "confidence": 0.378
+    },
+    {
+      "name": "Item",
+      "price": "87.00",
+      "confidence": 0.927
+    },
+    {
+      "name": "86 .",
+      "price": "86.00",
+      "confidence": 0.702
+    },
+    {
+      "name": "189283866f",
+      "price": "189283866.00",
+      "confidence": 0.171
+    },
+    {
+      "name": "Item",
+      "price": "60188401.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "35.00",
+      "confidence": 0.936
+    },
+    {
+      "name": "18/03/",
+      "price": "18.00",
+      "confidence": 0.729
+    },
+    {
+      "name": "15:17",
+      "price": "15.00",
+      "confidence": 0.699
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "POn",
+      "price": "95.00",
+      "confidence": 0.38
+    },
+    {
+      "name": "8syeg) Ree}",
+      "price": "8.00",
+      "confidence": 0.119
+    },
+    {
+      "name": "Item",
+      "price": "2014.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "2014.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005306399.jpg",
+    "raw_line_count": 74
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

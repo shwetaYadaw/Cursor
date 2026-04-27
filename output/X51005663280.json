@@ -1,0 +1,210 @@
+{
+  "store_name": {
+    "value": "chili",
+    "confidence": 0.876
+  },
+  "date": {
+    "value": "2026-04-12",
+    "confidence": 0.404
+  },
+  "items": [
+    {
+      "name": "12c",
+      "price": "12.00",
+      "confidence": 0.204
+    },
+    {
+      "name": "2568647P)",
+      "price": "2568647.00",
+      "confidence": 0.729
+    },
+    {
+      "name": "Tel;03-2i641400:",
+      "price": "3.00",
+      "confidence": 0.407
+    },
+    {
+      "name": "GST ID;",
+      "price": "10421043201.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "GST: ID;",
+      "price": "1042104320.00",
+      "confidence": 0.339
+    },
+    {
+      "name": "23 Anis;",
+      "price": "23.00",
+      "confidence": 0.482
+    },
+    {
+      "name": "CHILIS",
+      "price": "3.00",
+      "confidence": 0.879
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Gst",
+      "price": "4.00",
+      "confidence": 0.778
+    },
+    {
+      "name": "Chk",
+      "price": "1080323.00",
+      "confidence": 0.675
+    },
+    {
+      "name": "3Q Dec  17;",
+      "price": "3.00",
+      "confidence": 0.083
+    },
+    {
+      "name": "TBL",
+      "price": "64.00",
+      "confidence": 0.184
+    },
+    {
+      "name": "3h/",
+      "price": "3.00",
+      "confidence": 0.75
+    },
+    {
+      "name": "42395+",
+      "price": "42395.00",
+      "confidence": 0.185
+    },
+    {
+      "name": "Item",
+      "price": "9585.00",
+      "confidence": 0.353
+    },
+    {
+      "name": "Item",
+      "price": "16.00",
+      "confidence": 0.648
+    },
+    {
+      "name": "29.95,S",
+      "price": "29.95",
+      "confidence": 0.405
+    },
+    {
+      "name": "27.",
+      "price": "27.95",
+      "confidence": 0.32
+    },
+    {
+      "name": "'",
+      "price": "87.80",
+      "confidence": 0.587
+    },
+    {
+      "name": "Item",
+      "price": "8.78",
+      "confidence": 0.785
+    },
+    {
+      "name": "Item",
+      "price": "45.81",
+      "confidence": 0.651
+    },
+    {
+      "name": "GST:,@",
+      "price": "6.00",
+      "confidence": 0.485
+    },
+    {
+      "name": "Item",
+      "price": "102.39",
+      "confidence": 0.902
+    },
+    {
+      "name": "0.Qi:",
+      "price": "0.00",
+      "confidence": 0.404
+    },
+    {
+      "name": "4Q",
+      "price": "4.00",
+      "confidence": 0.477
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.71
+    },
+    {
+      "name": "'(oa;4o:",
+      "price": "4.00",
+      "confidence": 0.104
+    },
+    {
+      "name": "CHILI 5 VoUcHer FOR; RMI;0QQ",
+      "price": "5.00",
+      "confidence": 0.087
+    },
+    {
+      "name": "'CODE;50f;",
+      "price": "50.00",
+      "confidence": 0.376
+    },
+    {
+      "name": "the next; ;4'",
+      "price": "4.00",
+      "confidence": 0.444
+    },
+    {
+      "name": "be\"18.0r",
+      "price": "18.00",
+      "confidence": 0.213
+    },
+    {
+      "name": "Aiount (RM)GST(Ri",
+      "price": "4.00",
+      "confidence": 0.623
+    },
+    {
+      "name": "5:81-",
+      "price": "5.00",
+      "confidence": 0.399
+    },
+    {
+      "name": "s-GST; @67.",
+      "price": "67.96",
+      "confidence": 0.223
+    },
+    {
+      "name": "06: :",
+      "price": "6.00",
+      "confidence": 0.453
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.246
+    },
+    {
+      "name": "Z-GSt @",
+      "price": "30.00",
+      "confidence": 0.083
+    }
+  ],
+  "total_amount": {
+    "value": "67.96",
+    "confidence": 0.273
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663280.jpg",
+    "raw_line_count": 75
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

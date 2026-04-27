@@ -1,0 +1,125 @@
+{
+  "store_name": {
+    "value": "POPULAR",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "113825-W )",
+      "price": "113825.00",
+      "confidence": 0.357
+    },
+    {
+      "name": "001492992000 )",
+      "price": "1492992000.00",
+      "confidence": 0.665
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "7/18B,",
+      "price": "7.00",
+      "confidence": 0.526
+    },
+    {
+      "name": "Item",
+      "price": "56000.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "03-9201 6281/",
+      "price": "3.00",
+      "confidence": 0.913
+    },
+    {
+      "name": "14/03/",
+      "price": "14.00",
+      "confidence": 0.866
+    },
+    {
+      "name": "12:",
+      "price": "12.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "40081037.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "90243.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "7.",
+      "price": "7.00",
+      "confidence": 0.738
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "95.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "-10.",
+      "price": "10.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "2.",
+      "price": "2.00",
+      "confidence": 0.938
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.347
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.877
+    },
+    {
+      "name": "7.",
+      "price": "7.00",
+      "confidence": 0.893
+    },
+    {
+      "name": "0 .",
+      "price": "0.00",
+      "confidence": 0.601
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.985
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605332.jpg",
+    "raw_line_count": 89
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

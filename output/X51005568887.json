@@ -1,0 +1,151 @@
+{
+  "store_name": {
+    "value": "HON KWA KARDWARE TRADING",
+    "confidence": 0.65
+  },
+  "date": {
+    "value": "2037-07-26",
+    "confidence": 0.598
+  },
+  "items": [
+    {
+      "name": "0010551,94X",
+      "price": "10551.94",
+      "confidence": 0.444
+    },
+    {
+      "name": "Na,37, JALAN MANIS 7,,TAMAN CEGAR ,",
+      "price": "37.00",
+      "confidence": 0.398
+    },
+    {
+      "name": "'56100 CHERAS; KUALA LUMPUR.",
+      "price": "56100.00",
+      "confidence": 0.64
+    },
+    {
+      "name": "1603-9130",
+      "price": "1603.00",
+      "confidence": 0.521
+    },
+    {
+      "name": "00t",
+      "price": "0.00",
+      "confidence": 0.689
+    },
+    {
+      "name": "Item",
+      "price": "73688.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "2010422017 11;01:30 AM",
+      "price": "2010422017.00",
+      "confidence": 0.248
+    },
+    {
+      "name": "C2 _",
+      "price": "2.00",
+      "confidence": 0.85
+    },
+    {
+      "name": "1,2 374\" ALUMNIUM ROD.",
+      "price": "1.00",
+      "confidence": 0.544
+    },
+    {
+      "name": "7.30 SR",
+      "price": "7.30",
+      "confidence": 0.768
+    },
+    {
+      "name": "0*",
+      "price": "0.00",
+      "confidence": 0.274
+    },
+    {
+      "name": "67'",
+      "price": "67.00",
+      "confidence": 0.24
+    },
+    {
+      "name": "@0Q",
+      "price": "0.00",
+      "confidence": 0.209
+    },
+    {
+      "name": "F2,ye:",
+      "price": "2.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "Item",
+      "price": "7.20",
+      "confidence": 0.432
+    },
+    {
+      "name": "'0.O0:",
+      "price": "0.00",
+      "confidence": 0.284
+    },
+    {
+      "name": ".",
+      "price": "20.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "Item",
+      "price": "7.20",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "679.00",
+      "confidence": 0.705
+    },
+    {
+      "name": "Item",
+      "price": "41.00",
+      "confidence": 0.986
+    },
+    {
+      "name": "Item",
+      "price": "7.20",
+      "confidence": 0.61
+    },
+    {
+      "name": "Item",
+      "price": "6.79",
+      "confidence": 0.62
+    },
+    {
+      "name": "Item",
+      "price": "41.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "T",
+      "price": "20.00",
+      "confidence": 0.623
+    },
+    {
+      "name": "ZZAZAZalA",
+      "price": "3.00",
+      "confidence": 0.002
+    }
+  ],
+  "total_amount": {
+    "value": "41.00",
+    "confidence": 0.624
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568887.jpg",
+    "raw_line_count": 56
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

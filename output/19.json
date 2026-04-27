@@ -1,0 +1,206 @@
+{
+  "store_name": {
+    "value": "Gtvo",
+    "confidence": 0.419
+  },
+  "date": {
+    "value": "2043-04-26",
+    "confidence": 0.532
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "43.00",
+      "confidence": 0.332
+    },
+    {
+      "name": "9f59s0hntfc+;",
+      "price": "9.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "Thank yaul 10 /: 7aRNJI SX",
+      "price": "10.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "Walmartki2i",
+      "price": "2.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "6,,83-676-",
+      "price": "6.00",
+      "confidence": 0.21
+    },
+    {
+      "name": "#rhbR1EJ;Xi",
+      "price": "1.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "7052 SinE",
+      "price": "7052.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "60 €",
+      "price": "60.00",
+      "confidence": 0.219
+    },
+    {
+      "name": "FL:",
+      "price": "328982.00",
+      "confidence": 0.098
+    },
+    {
+      "name": "SRILCOCG9 R2\" 45120759056,76-TRR 024225,",
+      "price": "9.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "CRILL Cow .",
+      "price": "474788795027.00",
+      "confidence": 0.092
+    },
+    {
+      "name": "14,9:X",
+      "price": "14.00",
+      "confidence": 0.24
+    },
+    {
+      "name": "Qemxdniue' 076920nn84_",
+      "price": "76920.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "612.",
+      "price": "612.00",
+      "confidence": 0.182
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.176
+    },
+    {
+      "name": "SERAER onudona @iEcn12.88 H",
+      "price": "12.88",
+      "confidence": 0.001
+    },
+    {
+      "name": "Tooo0VE0y",
+      "price": "0.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "71744.00",
+      "confidence": 0.319
+    },
+    {
+      "name": "2.S1\" J6'",
+      "price": "2.00",
+      "confidence": 0.25
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.65
+    },
+    {
+      "name": ".",
+      "price": "8.00",
+      "confidence": 0.112
+    },
+    {
+      "name": "0i34_",
+      "price": "0.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "Toi",
+      "price": "4.00",
+      "confidence": 0.062
+    },
+    {
+      "name": "SMPPIKG Cird T",
+      "price": "6.00",
+      "confidence": 0.166
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "a2 8904E:",
+      "price": "2.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "'0:0w\"i",
+      "price": "0.00",
+      "confidence": 0.165
+    },
+    {
+      "name": "4qucs  #5.05, 7i2:1#",
+      "price": "4.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "Ed' 05i '* \"TJ:I_",
+      "price": "5.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "Item",
+      "price": "157.29",
+      "confidence": 0.747
+    },
+    {
+      "name": "35.05\"",
+      "price": "35.05",
+      "confidence": 0.773
+    },
+    {
+      "name": "41.24N H'",
+      "price": "41.24",
+      "confidence": 0.084
+    },
+    {
+      "name": "ICk6949-6652-6559,8007.",
+      "price": "6949.00",
+      "confidence": 0.039
+    },
+    {
+      "name": "10/16/",
+      "price": "10.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "1.",
+      "price": "1.22",
+      "confidence": 0.211
+    },
+    {
+      "name": "24i%",
+      "price": "24.00",
+      "confidence": 0.066
+    }
+  ],
+  "total_amount": {
+    "value": "24.00",
+    "confidence": 0.116
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\19.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

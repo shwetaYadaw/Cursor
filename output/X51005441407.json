@@ -1,0 +1,203 @@
+{
+  "store_name": {
+    "value": "Geoventure",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2032-04-26",
+    "confidence": 0.769
+  },
+  "items": [
+    {
+      "name": "965857-A",
+      "price": "965857.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "Item",
+      "price": "32.00",
+      "confidence": 0.569
+    },
+    {
+      "name": "Item",
+      "price": "101.00",
+      "confidence": 0.604
+    },
+    {
+      "name": "38 .",
+      "price": "38.00",
+      "confidence": 0.548
+    },
+    {
+      "name": "Ja [0!_Kunar",
+      "price": "0.00",
+      "confidence": 0.222
+    },
+    {
+      "name": "471770\"Putchong;~Sc",
+      "price": "471770.00",
+      "confidence": 0.588
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "8079",
+      "price": "8079.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "Item",
+      "price": "136577024.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "Item",
+      "price": "7745055.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.535
+    },
+    {
+      "name": "Item",
+      "price": "581355.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "20S",
+      "price": "20.00",
+      "confidence": 0.889
+    },
+    {
+      "name": "5/3/",
+      "price": "5.00",
+      "confidence": 0.589
+    },
+    {
+      "name": "22 :",
+      "price": "22.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "C",
+      "price": "38.00",
+      "confidence": 0.741
+    },
+    {
+      "name": "55.",
+      "price": "55.00",
+      "confidence": 0.505
+    },
+    {
+      "name": "GTGO",
+      "price": "2.00",
+      "confidence": 0.954
+    },
+    {
+      "name": "0+",
+      "price": "0.00",
+      "confidence": 0.615
+    },
+    {
+      "name": "58.",
+      "price": "58.00",
+      "confidence": 0.832
+    },
+    {
+      "name": "GST 6*)",
+      "price": "6.00",
+      "confidence": 0.519
+    },
+    {
+      "name": "RH $.",
+      "price": "83.00",
+      "confidence": 0.551
+    },
+    {
+      "name": "RM 64,",
+      "price": "64.00",
+      "confidence": 0.501
+    },
+    {
+      "name": "61)",
+      "price": "61.00",
+      "confidence": 0.393
+    },
+    {
+      "name": "RM 0.",
+      "price": "0.00",
+      "confidence": 0.532
+    },
+    {
+      "name": "64.",
+      "price": "64.00",
+      "confidence": 0.928
+    },
+    {
+      "name": "100.",
+      "price": "100.00",
+      "confidence": 0.856
+    },
+    {
+      "name": "35.",
+      "price": "35.00",
+      "confidence": 0.798
+    },
+    {
+      "name": "0o",
+      "price": "0.00",
+      "confidence": 0.526
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "3_",
+      "price": "3.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "60_",
+      "price": "60.00",
+      "confidence": 0.964
+    },
+    {
+      "name": "Item",
+      "price": "63.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.654
+    }
+  ],
+  "total_amount": {
+    "value": "63.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005441407.jpg",
+    "raw_line_count": 94
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

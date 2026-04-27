@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "TIREE",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2001-02-01",
+    "confidence": 0.618
+  },
+  "items": [
+    {
+      "name": "109_",
+      "price": "109.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "SS2 1/1A ,",
+      "price": "2.00",
+      "confidence": 0.418
+    },
+    {
+      "name": "GST",
+      "price": "10.00",
+      "confidence": 0.397
+    },
+    {
+      "name": "Item",
+      "price": "1661886454.00",
+      "confidence": 0.51
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "12916.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "BIZDATE:   12/03/",
+      "price": "12.00",
+      "confidence": 0.427
+    },
+    {
+      "name": "12/03/2018  10;25.49 PM",
+      "price": "12.00",
+      "confidence": 0.587
+    },
+    {
+      "name": "HK GUINESS  12 GLASSES",
+      "price": "12.00",
+      "confidence": 0.413
+    },
+    {
+      "name": "150 .",
+      "price": "150.00",
+      "confidence": 0.746
+    },
+    {
+      "name": "HH TIGER  12 GLASSES",
+      "price": "12.00",
+      "confidence": 0.384
+    },
+    {
+      "name": "Item",
+      "price": "145.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "295.",
+      "price": "295.00",
+      "confidence": 0.414
+    },
+    {
+      "name": "SERVICE CHARGE 1OX",
+      "price": "1.00",
+      "confidence": 0.652
+    },
+    {
+      "name": "29 ,",
+      "price": "29.00",
+      "confidence": 0.745
+    },
+    {
+      "name": "GST 6X",
+      "price": "6.00",
+      "confidence": 0.689
+    },
+    {
+      "name": "19.",
+      "price": "19.00",
+      "confidence": 0.847
+    },
+    {
+      "name": "~",
+      "price": "0.02",
+      "confidence": 0.922
+    },
+    {
+      "name": "Item",
+      "price": "343.95",
+      "confidence": 0.92
+    },
+    {
+      "name": "Item",
+      "price": "295.00",
+      "confidence": 0.857
+    },
+    {
+      "name": "Item",
+      "price": "324.50",
+      "confidence": 0.994
+    },
+    {
+      "name": "7p",
+      "price": "7.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "Age: 1 .",
+      "price": "1.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "1,J",
+      "price": "1.00",
+      "confidence": 0.318
+    }
+  ],
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.106
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005441401.jpg",
+    "raw_line_count": 50
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

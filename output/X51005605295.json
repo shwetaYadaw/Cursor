@@ -1,0 +1,159 @@
+{
+  "store_name": {
+    "value": "Ho .",
+    "confidence": 0.994
+  },
+  "date": {
+    "value": "2066-04-26",
+    "confidence": 0.307
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "66.00",
+      "confidence": 0.107
+    },
+    {
+      "name": "[coN54VZ",
+      "price": "54.00",
+      "confidence": 0.102
+    },
+    {
+      "name": "[COksAvE CaSu & CARRY (fc) 5/3 (930311-V)",
+      "price": "5.00",
+      "confidence": 0.11
+    },
+    {
+      "name": "Lat GU1, KL Festiva) City,",
+      "price": "1.00",
+      "confidence": 0.43
+    },
+    {
+      "name": "67 JIn Ibu Kota Tna Danau Kota , KL",
+      "price": "67.00",
+      "confidence": 0.563
+    },
+    {
+      "name": "(603) 4148",
+      "price": "603.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "22/03/",
+      "price": "22.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "IO:",
+      "price": "17.00",
+      "confidence": 0.155
+    },
+    {
+      "name": "RG:",
+      "price": "4.00",
+      "confidence": 0.565
+    },
+    {
+      "name": "TX;",
+      "price": "24382.00",
+      "confidence": 0.613
+    },
+    {
+      "name": "Item",
+      "price": "1919221760.00",
+      "confidence": 0.951
+    },
+    {
+      "name": "220318/10049/",
+      "price": "220318.00",
+      "confidence": 0.605
+    },
+    {
+      "name": "Item",
+      "price": "9555501403092.00",
+      "confidence": 0.964
+    },
+    {
+      "name": "Item",
+      "price": "4.20",
+      "confidence": 0.716
+    },
+    {
+      "name": "Item",
+      "price": "9555501400367.00",
+      "confidence": 0.838
+    },
+    {
+      "name": "=0;",
+      "price": "0.00",
+      "confidence": 0.106
+    },
+    {
+      "name": "535-",
+      "price": "535.00",
+      "confidence": 0.736
+    },
+    {
+      "name": "Item",
+      "price": "6.20",
+      "confidence": 0.328
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.823
+    },
+    {
+      "name": "ITENS PuRchASeD:",
+      "price": "2.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.317
+    },
+    {
+      "name": "Item",
+      "price": "65.00",
+      "confidence": 0.477
+    },
+    {
+      "name": "Item",
+      "price": "4.86",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "0.29",
+      "confidence": 0.997
+    },
+    {
+      "name": "St:10049 Rg:4 Ch;1010 Tr:",
+      "price": "10049.00",
+      "confidence": 0.801
+    },
+    {
+      "name": "10;",
+      "price": "10.00",
+      "confidence": 0.834
+    },
+    {
+      "name": "22/03/",
+      "price": "22.00",
+      "confidence": 0.994
+    }
+  ],
+  "total_amount": {
+    "value": "10049.00",
+    "confidence": 0.851
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605295.jpg",
+    "raw_line_count": 49
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "store_name": {
+    "value": "TRADER JOE'S",
+    "confidence": 0.721
+  },
+  "date": {
+    "value": "0201-04-26",
+    "confidence": 0.551
+  },
+  "items": [
+    {
+      "name": "201 GrecnviIle Ave",
+      "price": "201.00",
+      "confidence": 0.351
+    },
+    {
+      "name": "Item",
+      "price": "75205.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Da 1 las",
+      "price": "1.00",
+      "confidence": 0.405
+    },
+    {
+      "name": "7i59) 334-",
+      "price": "7.00",
+      "confidence": 0.278
+    },
+    {
+      "name": "Store {403-",
+      "price": "403.00",
+      "confidence": 0.493
+    },
+    {
+      "name": "OPen &;CoAH To 9:0h DAILY",
+      "price": "9.00",
+      "confidence": 0.108
+    },
+    {
+      "name": ".",
+      "price": "29.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "Item",
+      "price": "99.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "59.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "jCLAToES CRuSrED N2 Snit",
+      "price": "2.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "{CAtcEs +o4e i Sit  BASIL",
+      "price": "4.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "oscoded alEne44,lite t",
+      "price": "44.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "WRGnic er05N",
+      "price": "5.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.575
+    },
+    {
+      "name": "Bea1S GARBAQ",
+      "price": "1.00",
+      "confidence": 0.189
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "RREE65 5126G",
+      "price": "65.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "Item",
+      "price": "0.49",
+      "confidence": 0.691
+    },
+    {
+      "name": "2",
+      "price": "2.00",
+      "confidence": 0.48
+    },
+    {
+      "name": "Item",
+      "price": "87.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "29/E",
+      "price": "29.00",
+      "confidence": 0.794
+    },
+    {
+      "name": "0 0.",
+      "price": "0.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "3E",
+      "price": "3.00",
+      "confidence": 0.661
+    },
+    {
+      "name": "Item",
+      "price": "2.49",
+      "confidence": 0.68
+    },
+    {
+      "name": "Item",
+      "price": "63.00",
+      "confidence": 0.935
+    },
+    {
+      "name": "Item",
+      "price": "0.69",
+      "confidence": 0.583
+    },
+    {
+      "name": "2",
+      "price": "2.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "Item",
+      "price": "69.00",
+      "confidence": 0.925
+    },
+    {
+      "name": "Item",
+      "price": "69.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "4I68\"ni33F",
+      "price": "4.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "2314   12:34PX  0403",
+      "price": "2314.00",
+      "confidence": 0.076
+    },
+    {
+      "name": "{8e78 =",
+      "price": "8.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "5088IMG",
+      "price": "5088.00",
+      "confidence": 0.014
+    }
+  ],
+  "total_amount": {
+    "value": "5088.00",
+    "confidence": 0.064
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\1.jpg",
+    "raw_line_count": 60
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

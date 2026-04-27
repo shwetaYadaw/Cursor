@@ -1,0 +1,131 @@
+{
+  "store_name": {
+    "value": "Elecaigal",
+    "confidence": 0.319
+  },
+  "date": {
+    "value": "2026-04-02",
+    "confidence": 0.249
+  },
+  "items": [
+    {
+      "name": "KOME IHASIE2 AROWNARE &",
+      "price": "2.00",
+      "confidence": 0.049
+    },
+    {
+      "name": "'No,1aG s 1156,JALAN EETA GEMBILANG:",
+      "price": "1.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "40170 BAna6 SETA AiAM;",
+      "price": "40170.00",
+      "confidence": 0.161
+    },
+    {
+      "name": "Company Reg No. SA037ti6St ?",
+      "price": "37.00",
+      "confidence": 0.109
+    },
+    {
+      "name": "GST Reg No. .001637St 1168,",
+      "price": "1637.00",
+      "confidence": 0.158
+    },
+    {
+      "name": "'CS,",
+      "price": "67832.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "22612220171403:",
+      "price": "22612220171403.00",
+      "confidence": 0.348
+    },
+    {
+      "name": "Z4mnarz MONE:TAPE;",
+      "price": "4.00",
+      "confidence": 0.149
+    },
+    {
+      "name": "15,90,",
+      "price": "15.90",
+      "confidence": 0.324
+    },
+    {
+      "name": "'t.o0;",
+      "price": "0.00",
+      "confidence": 0.206
+    },
+    {
+      "name": "Item",
+      "price": "15.90",
+      "confidence": 0.583
+    },
+    {
+      "name": "15.90:",
+      "price": "15.90",
+      "confidence": 0.962
+    },
+    {
+      "name": "{5.00,",
+      "price": "5.00",
+      "confidence": 0.172
+    },
+    {
+      "name": "15,90:",
+      "price": "15.90",
+      "confidence": 0.586
+    },
+    {
+      "name": "Item",
+      "price": "16.90",
+      "confidence": 0.861
+    },
+    {
+      "name": "j0,00-",
+      "price": "0.00",
+      "confidence": 0.154
+    },
+    {
+      "name": "#",
+      "price": "103.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.775
+    },
+    {
+      "name": "0,",
+      "price": "0.00",
+      "confidence": 0.745
+    },
+    {
+      "name": "'16,0p;",
+      "price": "16.00",
+      "confidence": 0.261
+    },
+    {
+      "name": "7 DAYSWTI+ ORIGINAL ReceiRT To",
+      "price": "7.00",
+      "confidence": 0.155
+    }
+  ],
+  "total_amount": {
+    "value": "16.00",
+    "confidence": 0.311
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005268262.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

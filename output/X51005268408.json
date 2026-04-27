@@ -1,0 +1,161 @@
+{
+  "store_name": {
+    "value": "JALAH  AkGsa=",
+    "confidence": 0.141
+  },
+  "date": {
+    "value": "0284-04-26",
+    "confidence": 0.616
+  },
+  "items": [
+    {
+      "name": "88.SPEEO:MASV  S/E.{513537:Y)",
+      "price": "88.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "Item",
+      "price": "284.00",
+      "confidence": 0.416
+    },
+    {
+      "name": "41450 Kleuc; SeLANGoFi:;",
+      "price": "41450.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "1413.SETIA ALAS",
+      "price": "1413.00",
+      "confidence": 0.334
+    },
+    {
+      "name": "'",
+      "price": "181747712.00",
+      "confidence": 0.374
+    },
+    {
+      "name": "6S7/ ID; HO",
+      "price": "6.00",
+      "confidence": 0.147
+    },
+    {
+      "name": "10222/",
+      "price": "10222.00",
+      "confidence": 0.239
+    },
+    {
+      "name": "20-11-",
+      "price": "20.00",
+      "confidence": 0.214
+    },
+    {
+      "name": "Item",
+      "price": "56233.00",
+      "confidence": 0.393
+    },
+    {
+      "name": "03;Z2F8f -",
+      "price": "3.00",
+      "confidence": 0.137
+    },
+    {
+      "name": "Faf17,9@",
+      "price": "17.00",
+      "confidence": 0.096
+    },
+    {
+      "name": "2973,PEdIASURE: COmLete",
+      "price": "2973.00",
+      "confidence": 0.059
+    },
+    {
+      "name": "Rii3y. 96 -",
+      "price": "3.00",
+      "confidence": 0.104
+    },
+    {
+      "name": "Q39 #Tio ZG;",
+      "price": "39.00",
+      "confidence": 0.209
+    },
+    {
+      "name": "R/y.40:",
+      "price": "40.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "2709 ZiHC HEjig; Jat",
+      "price": "2709.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "Rtis: 89:",
+      "price": "89.00",
+      "confidence": 0.422
+    },
+    {
+      "name": "2897 DISNEV 0511? WIDE Eck",
+      "price": "2897.00",
+      "confidence": 0.122
+    },
+    {
+      "name": "Ris:",
+      "price": "59.00",
+      "confidence": 0.265
+    },
+    {
+      "name": "4385,JohsoS Fis; 5.21WL: EC",
+      "price": "4385.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "Item",
+      "price": "162.73",
+      "confidence": 0.473
+    },
+    {
+      "name": ";",
+      "price": "2.00",
+      "confidence": 0.94
+    },
+    {
+      "name": "Item",
+      "price": "169.30",
+      "confidence": 0.143
+    },
+    {
+      "name": "2uc.(0,",
+      "price": "2.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "'",
+      "price": "30.20",
+      "confidence": 0.391
+    },
+    {
+      "name": "160; 17:",
+      "price": "160.00",
+      "confidence": 0.121
+    },
+    {
+      "name": "Picase: cope: a92502:",
+      "price": "92502.00",
+      "confidence": 0.051
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005268408.jpg",
+    "raw_line_count": 47
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

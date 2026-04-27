@@ -1,0 +1,231 @@
+{
+  "store_name": {
+    "value": "YoNG TAT HARDIARE TRADING",
+    "confidence": 0.514
+  },
+  "date": {
+    "value": "2026-04-14",
+    "confidence": 0.219
+  },
+  "items": [
+    {
+      "name": "0x",
+      "price": "0.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "0j2i;+e;C}",
+      "price": "0.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "IR RAY4Y:C",
+      "price": "4.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "Item",
+      "price": "80.00",
+      "confidence": 0.092
+    },
+    {
+      "name": "0'{ GPAS;R C\"OAic;",
+      "price": "0.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "7470nne",
+      "price": "7470.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "12:603-",
+      "price": "12.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "Item",
+      "price": "11572349078.00",
+      "confidence": 0.234
+    },
+    {
+      "name": "C5iE\"",
+      "price": "5.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.083
+    },
+    {
+      "name": "0X",
+      "price": "0.00",
+      "confidence": 0.19
+    },
+    {
+      "name": "#0:",
+      "price": "0.00",
+      "confidence": 0.413
+    },
+    {
+      "name": "5*",
+      "price": "5.00",
+      "confidence": 0.535
+    },
+    {
+      "name": "49R",
+      "price": "49.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "{",
+      "price": "970.00",
+      "confidence": 0.355
+    },
+    {
+      "name": "C",
+      "price": "81.00",
+      "confidence": 0.385
+    },
+    {
+      "name": "ep10 \"",
+      "price": "10.00",
+      "confidence": 0.098
+    },
+    {
+      "name": "X",
+      "price": "9.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "{0 ))",
+      "price": "0.00",
+      "confidence": 0.352
+    },
+    {
+      "name": "CC !",
+      "price": "11.00",
+      "confidence": 0.152
+    },
+    {
+      "name": "'6e,@i",
+      "price": "6.00",
+      "confidence": 0.158
+    },
+    {
+      "name": "139\"\" aGrn",
+      "price": "139.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "S",
+      "price": "2.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "{36Jc;",
+      "price": "36.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "(69'S",
+      "price": "69.00",
+      "confidence": 0.043
+    },
+    {
+      "name": "J",
+      "price": "30.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "38n",
+      "price": "38.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "Item",
+      "price": "671.00",
+      "confidence": 0.209
+    },
+    {
+      "name": ";~3c",
+      "price": "3.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "Item",
+      "price": "362.00",
+      "confidence": 0.125
+    },
+    {
+      "name": "760-",
+      "price": "760.00",
+      "confidence": 0.121
+    },
+    {
+      "name": "#0 m",
+      "price": "0.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "Ta:lS; S9.va ilne*usivn of GST}",
+      "price": "9.00",
+      "confidence": 0.105
+    },
+    {
+      "name": "121.D",
+      "price": "121.00",
+      "confidence": 0.396
+    },
+    {
+      "name": "Item",
+      "price": "0.49",
+      "confidence": 0.62
+    },
+    {
+      "name": "14iok",
+      "price": "14.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "3 \"J",
+      "price": "3.00",
+      "confidence": 0.206
+    },
+    {
+      "name": "Item",
+      "price": "5.71",
+      "confidence": 0.968
+    },
+    {
+      "name": "'",
+      "price": "95.17",
+      "confidence": 0.278
+    },
+    {
+      "name": "{04i _",
+      "price": "4.00",
+      "confidence": 0.093
+    },
+    {
+      "name": "SCIM 4Jn; Kicrie#VAKbw",
+      "price": "4.00",
+      "confidence": 0.003
+    }
+  ],
+  "total_amount": {
+    "value": "95.17",
+    "confidence": 0.328
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442344.jpg",
+    "raw_line_count": 63
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

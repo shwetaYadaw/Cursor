@@ -1,0 +1,108 @@
+{
+  "store_name": {
+    "value": "PASARAYA BORONG PiNTAR",
+    "confidence": 0.967
+  },
+  "date": {
+    "value": "2018-03-14",
+    "confidence": 0.82
+  },
+  "items": [
+    {
+      "name": "BR No,: (124525-H)",
+      "price": "124525.00",
+      "confidence": 0.898
+    },
+    {
+      "name": "NO-1g-G& 19-1819-2 JALAN TASIK UTAMA 4;",
+      "price": "1.00",
+      "confidence": 0.444
+    },
+    {
+      "name": "016-5498845,",
+      "price": "16.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "14/03/2018 4.08.34PM",
+      "price": "14.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "TRN: CR",
+      "price": "8955.00",
+      "confidence": 0.773
+    },
+    {
+      "name": "COUNTER 3,",
+      "price": "3.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "0.90'",
+      "price": "0.90",
+      "confidence": 0.559
+    },
+    {
+      "name": "Item",
+      "price": "0.90",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.90",
+      "confidence": 0.796
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "Item",
+      "price": "0.90",
+      "confidence": 0.978
+    },
+    {
+      "name": "Item",
+      "price": "0.90",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "Item",
+      "price": "4.10",
+      "confidence": 0.969
+    },
+    {
+      "name": "ZRL = 0 %",
+      "price": "0.00",
+      "confidence": 0.712
+    },
+    {
+      "name": "Item",
+      "price": "90.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "0.00,",
+      "price": "0.00",
+      "confidence": 0.654
+    }
+  ],
+  "total_amount": {
+    "value": "0.00",
+    "confidence": 0.702
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447842.jpg",
+    "raw_line_count": 44
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

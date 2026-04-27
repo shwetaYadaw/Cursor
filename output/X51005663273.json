@@ -1,0 +1,155 @@
+{
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN:KEE",
+    "confidence": 0.66
+  },
+  "date": {
+    "value": "2026-03-18",
+    "confidence": 0.523
+  },
+  "items": [
+    {
+      "name": "3",
+      "price": "3.00",
+      "confidence": 0.323
+    },
+    {
+      "name": "1z",
+      "price": "1.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "'(81.109A=",
+      "price": "81.10",
+      "confidence": 0.693
+    },
+    {
+      "name": "No290; JALANAIR PANAS,",
+      "price": "290.00",
+      "confidence": 0.398
+    },
+    {
+      "name": "53200,KUALA LUMPUR:",
+      "price": "53200.00",
+      "confidence": 0.78
+    },
+    {
+      "name": "TEL: 03+40210276: _",
+      "price": "3.00",
+      "confidence": 0.48
+    },
+    {
+      "name": "GST ID : 000750673920=",
+      "price": "750673920.00",
+      "confidence": 0.557
+    },
+    {
+      "name": "Date: , 04/12r",
+      "price": "4.00",
+      "confidence": 0.317
+    },
+    {
+      "name": "{CSOO0.11983:",
+      "price": "0.11",
+      "confidence": 0.598
+    },
+    {
+      "name": "16*",
+      "price": "16.00",
+      "confidence": 0.733
+    },
+    {
+      "name": "Item",
+      "price": "47.70",
+      "confidence": 0.457
+    },
+    {
+      "name": "Item",
+      "price": "6.90",
+      "confidence": 0.58
+    },
+    {
+      "name": "Item",
+      "price": "478.00",
+      "confidence": 0.452
+    },
+    {
+      "name": "Z6kG SiKACREAM 88.",
+      "price": "6.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "'",
+      "price": "46.80",
+      "confidence": 0.413
+    },
+    {
+      "name": "O.0o",
+      "price": "0.00",
+      "confidence": 0.158
+    },
+    {
+      "name": "~2:",
+      "price": "2.00",
+      "confidence": 0.671
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.593
+    },
+    {
+      "name": "Item",
+      "price": "4770.00",
+      "confidence": 0.926
+    },
+    {
+      "name": "47e",
+      "price": "47.00",
+      "confidence": 0.477
+    },
+    {
+      "name": "'O.00;",
+      "price": "0.00",
+      "confidence": 0.622
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.908
+    },
+    {
+      "name": "45:00'",
+      "price": "45.00",
+      "confidence": 0.425
+    },
+    {
+      "name": "2.70}",
+      "price": "2.70",
+      "confidence": 0.451
+    },
+    {
+      "name": "Item",
+      "price": "2.70",
+      "confidence": 0.858
+    },
+    {
+      "name": "'46.00_",
+      "price": "46.00",
+      "confidence": 0.761
+    }
+  ],
+  "total_amount": {
+    "value": "46.00",
+    "confidence": 0.811
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663273.jpg",
+    "raw_line_count": 58
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": "Hozos?",
+    "confidence": 0.235
+  },
+  "date": {
+    "value": "2006-08-14",
+    "confidence": 0.246
+  },
+  "items": [
+    {
+      "name": "14Urf8i6 #-",
+      "price": "14.00",
+      "confidence": 0.046
+    },
+    {
+      "name": "12 >",
+      "price": "12.00",
+      "confidence": 0.093
+    },
+    {
+      "name": "{",
+      "price": "41.00",
+      "confidence": 0.405
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.052
+    },
+    {
+      "name": "T4Ito=",
+      "price": "4.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "7ra",
+      "price": "7.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "5mi:  iJ-6-",
+      "price": "5.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "147J",
+      "price": "147.00",
+      "confidence": 0.281
+    },
+    {
+      "name": "0tt:",
+      "price": "0.00",
+      "confidence": 0.081
+    },
+    {
+      "name": "'o0 Trldl 52)",
+      "price": "0.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.933
+    },
+    {
+      "name": "825_",
+      "price": "825.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "1)",
+      "price": "1.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "#0<",
+      "price": "0.00",
+      "confidence": 0.264
+    },
+    {
+      "name": "87*",
+      "price": "87.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "4004u",
+      "price": "4004.00",
+      "confidence": 0.032
+    },
+    {
+      "name": "@AR#Asiefntn At",
+      "price": "4.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "0nnt3u6odg77}",
+      "price": "0.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "0in6p:!",
+      "price": "0.00",
+      "confidence": 0.038
+    },
+    {
+      "name": "3otcTelrn Jfcnferttr#L/",
+      "price": "3.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "{4Ir3orlan917n7Csg",
+      "price": "4.00",
+      "confidence": 0.0
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.053
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433541.jpg",
+    "raw_line_count": 41
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

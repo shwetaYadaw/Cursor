@@ -1,0 +1,225 @@
+{
+  "store_name": {
+    "value": "'LIGHROOM: GALLERY SDN BHD:",
+    "confidence": 0.558
+  },
+  "date": {
+    "value": "2026-04-28",
+    "confidence": 0.353
+  },
+  "items": [
+    {
+      "name": "No:28; JAzAN ASTANA;IG",
+      "price": "28.00",
+      "confidence": 0.153
+    },
+    {
+      "name": "BASVDAR BUKIT RAtA;\"",
+      "price": "44050.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "(40728257-",
+      "price": "40728257.00",
+      "confidence": 0.315
+    },
+    {
+      "name": "00o",
+      "price": "0.00",
+      "confidence": 0.572
+    },
+    {
+      "name": "'4395'",
+      "price": "4395.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "Tel:03-386204395.Fax;03-3362; =",
+      "price": "3.00",
+      "confidence": 0.163
+    },
+    {
+      "name": "ECN002N;",
+      "price": "2.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "20/14/",
+      "price": "20.00",
+      "confidence": 0.525
+    },
+    {
+      "name": "20/11/2017 03355;07' PM;",
+      "price": "20.00",
+      "confidence": 0.242
+    },
+    {
+      "name": "300-Eqoog-",
+      "price": "300.00",
+      "confidence": 0.468
+    },
+    {
+      "name": "12-6369400:",
+      "price": "12.00",
+      "confidence": 0.431
+    },
+    {
+      "name": "ESIVARAN:",
+      "price": "0.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "RERER: Lcs031S8:",
+      "price": "31.00",
+      "confidence": 0.347
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Yt51775 .",
+      "price": "51775.00",
+      "confidence": 0.097
+    },
+    {
+      "name": "1059 i8w SQ:Wn: BK:; Sui  .LED: LTGHT",
+      "price": "1059.00",
+      "confidence": 0.033
+    },
+    {
+      "name": "'1059: SQUARE. BLACK; TRAME",
+      "price": "1059.00",
+      "confidence": 0.198
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "18;77 :WI",
+      "price": "18.00",
+      "confidence": 0.254
+    },
+    {
+      "name": "2425).=Rit:",
+      "price": "2425.00",
+      "confidence": 0.284
+    },
+    {
+      "name": "137,",
+      "price": "137.00",
+      "confidence": 0.314
+    },
+    {
+      "name": "Sub. 1,/ +al",
+      "price": "1.00",
+      "confidence": 0.316
+    },
+    {
+      "name": "Item",
+      "price": "3755.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "{0=",
+      "price": "0.00",
+      "confidence": 0.192
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.969
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "25:",
+      "price": "25.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "Item",
+      "price": "39.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "80.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "39*80;",
+      "price": "39.00",
+      "confidence": 0.564
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.879
+    },
+    {
+      "name": "closia Bill;; 20/11/20i7,,03:55*56-Pi;",
+      "price": "20.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "BANK\" ACC' MBB; 51284,4851",
+      "price": "51284.48",
+      "confidence": 0.136
+    },
+    {
+      "name": "BANK' ACC 'MBB: '56264732",
+      "price": "56264732.00",
+      "confidence": 0.2
+    },
+    {
+      "name": "BANK ACC AMBANK .888: 100; 128.",
+      "price": "888.00",
+      "confidence": 0.09
+    },
+    {
+      "name": "SR:@ .6%",
+      "price": "6.00",
+      "confidence": 0.379
+    },
+    {
+      "name": "37;",
+      "price": "37.00",
+      "confidence": 0.891
+    },
+    {
+      "name": "2.25.",
+      "price": "2.25",
+      "confidence": 0.414
+    },
+    {
+      "name": "{030.",
+      "price": "30.00",
+      "confidence": 0.114
+    }
+  ],
+  "total_amount": {
+    "value": "37.00",
+    "confidence": 0.941
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005301667.jpg",
+    "raw_line_count": 84
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

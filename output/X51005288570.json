@@ -1,0 +1,125 @@
+{
+  "store_name": {
+    "value": "SECURE",
+    "confidence": 0.955
+  },
+  "date": {
+    "value": "2026-04-08",
+    "confidence": 0.525
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "3180301.00",
+      "confidence": 0.97
+    },
+    {
+      "name": "CORPORAT ION S/",
+      "price": "8.00",
+      "confidence": 0.325
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "Item",
+      "price": "51200.00",
+      "confidence": 0.943
+    },
+    {
+      "name": "GSTNo . 410(29665280U)",
+      "price": "410.00",
+      "confidence": 0.274
+    },
+    {
+      "name": "130088",
+      "price": "130088.00",
+      "confidence": 0.548
+    },
+    {
+      "name": "C",
+      "price": "13.00",
+      "confidence": 0.403
+    },
+    {
+      "name": "KO 13 [",
+      "price": "13.00",
+      "confidence": 0.607
+    },
+    {
+      "name": "14:",
+      "price": "14.00",
+      "confidence": 0.507
+    },
+    {
+      "name": "23.03_",
+      "price": "23.03",
+      "confidence": 0.948
+    },
+    {
+      "name": "Item",
+      "price": "18.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "15:",
+      "price": "15.00",
+      "confidence": 0.911
+    },
+    {
+      "name": "23 . 03 ,",
+      "price": "23.00",
+      "confidence": 0.445
+    },
+    {
+      "name": "[I : (U: 2x",
+      "price": "2.00",
+      "confidence": 0.293
+    },
+    {
+      "name": "Park i1g Fee",
+      "price": "1.00",
+      "confidence": 0.639
+    },
+    {
+      "name": "Item",
+      "price": "0.94",
+      "confidence": 0.676
+    },
+    {
+      "name": "0 .",
+      "price": "0.00",
+      "confidence": 0.319
+    },
+    {
+      "name": "Rr",
+      "price": "1.00",
+      "confidence": 0.235
+    },
+    {
+      "name": "1 .",
+      "price": "1.00",
+      "confidence": 0.702
+    },
+    {
+      "name": "6*",
+      "price": "6.00",
+      "confidence": 0.884
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005288570.jpg",
+    "raw_line_count": 54
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

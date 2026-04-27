@@ -1,0 +1,130 @@
+{
+  "store_name": {
+    "value": "Tr,WlSWRC Ecc?keg",
+    "confidence": 0.103
+  },
+  "date": {
+    "value": "2026-04-28",
+    "confidence": 0.305
+  },
+  "items": [
+    {
+      "name": "4oz{",
+      "price": "4.00",
+      "confidence": 0.105
+    },
+    {
+      "name": "'8MJ",
+      "price": "8.00",
+      "confidence": 0.328
+    },
+    {
+      "name": "\"t9aJs4721mpeeeu _Wg",
+      "price": "9.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "70.j 4-7 ;6 W",
+      "price": "70.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "3ei",
+      "price": "3.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "MKJix DIDCC X",
+      "price": "0.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "Ji #c",
+      "price": "1.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "t9w;",
+      "price": "9.00",
+      "confidence": 0.145
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.992
+    },
+    {
+      "name": ";",
+      "price": "1.00",
+      "confidence": 0.104
+    },
+    {
+      "name": "Item",
+      "price": "84.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "Item",
+      "price": "37.00",
+      "confidence": 0.88
+    },
+    {
+      "name": "'8cr6;",
+      "price": "8.00",
+      "confidence": 0.276
+    },
+    {
+      "name": "Caw;cm# 4140,",
+      "price": "4140.00",
+      "confidence": 0.03
+    },
+    {
+      "name": "1isa",
+      "price": "1.00",
+      "confidence": 0.033
+    },
+    {
+      "name": "O322)",
+      "price": "322.00",
+      "confidence": 0.24
+    },
+    {
+      "name": "7,G",
+      "price": "7.00",
+      "confidence": 0.237
+    },
+    {
+      "name": "Cini' %n3:in!",
+      "price": "3.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "0\"C",
+      "price": "0.00",
+      "confidence": 0.037
+    },
+    {
+      "name": "Item",
+      "price": "43.00",
+      "confidence": 0.662
+    },
+    {
+      "name": "Item",
+      "price": "77.00",
+      "confidence": 0.78
+    }
+  ],
+  "total_amount": {
+    "value": "77.00",
+    "confidence": 0.83
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442397.jpg",
+    "raw_line_count": 39
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

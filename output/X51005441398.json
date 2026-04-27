@@ -1,0 +1,184 @@
+{
+  "store_name": {
+    "value": "BREWERY",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-05",
+    "confidence": 0.722
+  },
+  "items": [
+    {
+      "name": "by Castle Blue S/",
+      "price": "5.00",
+      "confidence": 0.522
+    },
+    {
+      "name": "(1035683-T )",
+      "price": "1035683.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "Item",
+      "price": "2103547363.00",
+      "confidence": 0.367
+    },
+    {
+      "name": "Avtivo Plaza Lot @-F-1l, Block B",
+      "price": "1.00",
+      "confidence": 0.413
+    },
+    {
+      "name": "Nol . Jalan PJU 9/1,0'sara Avevue",
+      "price": "9.00",
+      "confidence": 0.525
+    },
+    {
+      "name": "0'sara_",
+      "price": "0.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "Item",
+      "price": "52006.00",
+      "confidence": 0.982
+    },
+    {
+      "name": "TEL; +603-",
+      "price": "603.00",
+      "confidence": 0.412
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.573
+    },
+    {
+      "name": "Table Ho: D",
+      "price": "6.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "Item",
+      "price": "14649.00",
+      "confidence": 0.383
+    },
+    {
+      "name": "30/03/2018 #",
+      "price": "30.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "S:13 PM",
+      "price": "13.00",
+      "confidence": 0.344
+    },
+    {
+      "name": "30/13/",
+      "price": "30.00",
+      "confidence": 0.599
+    },
+    {
+      "name": "11:48 PM",
+      "price": "11.00",
+      "confidence": 0.501
+    },
+    {
+      "name": "41$ Dine",
+      "price": "41.00",
+      "confidence": 0.249
+    },
+    {
+      "name": "In",
+      "price": "400.00",
+      "confidence": 0.093
+    },
+    {
+      "name": "2 Bucket",
+      "price": "2.00",
+      "confidence": 0.938
+    },
+    {
+      "name": "95.09 SR",
+      "price": "95.09",
+      "confidence": 0.586
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "22.09 SR",
+      "price": "22.09",
+      "confidence": 0.643
+    },
+    {
+      "name": "12.00 SR",
+      "price": "12.00",
+      "confidence": 0.378
+    },
+    {
+      "name": "50,00 SR",
+      "price": "50.00",
+      "confidence": 0.823
+    },
+    {
+      "name": "Item",
+      "price": "179.09",
+      "confidence": 0.626
+    },
+    {
+      "name": "{",
+      "price": "0.74",
+      "confidence": 0.656
+    },
+    {
+      "name": "0}",
+      "price": "0.00",
+      "confidence": 0.827
+    },
+    {
+      "name": "Item",
+      "price": "489.75",
+      "confidence": 0.603
+    },
+    {
+      "name": "40 30/03/2018 } f:01 PM",
+      "price": "40.00",
+      "confidence": 0.125
+    },
+    {
+      "name": "Item",
+      "price": "84.00",
+      "confidence": 0.13
+    },
+    {
+      "name": "SR: GST @5};",
+      "price": "5.00",
+      "confidence": 0.219
+    },
+    {
+      "name": "Item",
+      "price": "179.03",
+      "confidence": 0.53
+    },
+    {
+      "name": "Item",
+      "price": "16.74",
+      "confidence": 0.989
+    }
+  ],
+  "total_amount": {
+    "value": "179.03",
+    "confidence": 0.58
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005441398.jpg",
+    "raw_line_count": 70
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

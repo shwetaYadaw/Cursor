@@ -1,0 +1,220 @@
+{
+  "store_name": {
+    "value": "Nandos;",
+    "confidence": 0.617
+  },
+  "date": {
+    "value": "2026-04-01",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "1 Mont Kiara",
+      "price": "1.00",
+      "confidence": 0.981
+    },
+    {
+      "name": "Unit G-13,",
+      "price": "13.00",
+      "confidence": 0.583
+    },
+    {
+      "name": "Ground Floor , No,",
+      "price": "1.00",
+      "confidence": 0.803
+    },
+    {
+      "name": "50480 Kua Ia Lumpur",
+      "price": "50480.00",
+      "confidence": 0.496
+    },
+    {
+      "name": "Te] : 1300-88-6555 Fax: 603-6203",
+      "price": "1300.00",
+      "confidence": 0.727
+    },
+    {
+      "name": "GST#ID;",
+      "price": "97492992.00",
+      "confidence": 0.726
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "76 SYAFIQ",
+      "price": "76.00",
+      "confidence": 0.986
+    },
+    {
+      "name": "Chk",
+      "price": "8660.00",
+      "confidence": 0.853
+    },
+    {
+      "name": "28 Mar 18 18:32;",
+      "price": "28.00",
+      "confidence": 0.614
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "4.00 $",
+      "price": "4.00",
+      "confidence": 0.454
+    },
+    {
+      "name": "1/4 ChictIsd-T",
+      "price": "1.00",
+      "confidence": 0.947
+    },
+    {
+      "name": "71,60 $",
+      "price": "71.60",
+      "confidence": 0.635
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.189
+    },
+    {
+      "name": "M4-H",
+      "price": "4.00",
+      "confidence": 0.535
+    },
+    {
+      "name": "CharGriI1 Veg(R)-TC",
+      "price": "1.00",
+      "confidence": 0.716
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "1/4 Chictlsd-T @",
+      "price": "1.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "53,70 $",
+      "price": "53.70",
+      "confidence": 0.809
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "1/4-M",
+      "price": "1.00",
+      "confidence": 0.847
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "129.30",
+      "confidence": 0.741
+    },
+    {
+      "name": "Item",
+      "price": "129.30",
+      "confidence": 0.916
+    },
+    {
+      "name": "GST @",
+      "price": "6.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "Item",
+      "price": "7.30",
+      "confidence": 0.973
+    },
+    {
+      "name": "www ,howwasit4you-my .net",
+      "price": "4.00",
+      "confidence": 0.41
+    },
+    {
+      "name": "Qea] for' you & 10 friends",
+      "price": "10.00",
+      "confidence": 0.625
+    },
+    {
+      "name": "Survey Code:MALO",
+      "price": "25.00",
+      "confidence": 0.903
+    },
+    {
+      "name": "T8C_apply.",
+      "price": "8.00",
+      "confidence": 0.487
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "food is best consumed Within 2 hours",
+      "price": "2.00",
+      "confidence": 0.697
+    },
+    {
+      "name": "S-GST@6%:",
+      "price": "6.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "122 .",
+      "price": "122.00",
+      "confidence": 0.482
+    },
+    {
+      "name": "7 .",
+      "price": "7.00",
+      "confidence": 0.707
+    },
+    {
+      "name": "Z-GST 80% :",
+      "price": "80.00",
+      "confidence": 0.272
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.921
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.907
+    }
+  ],
+  "total_amount": {
+    "value": "122.00",
+    "confidence": 0.532
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005444037.jpg",
+    "raw_line_count": 72
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

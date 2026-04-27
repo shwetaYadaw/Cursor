@@ -1,0 +1,160 @@
+{
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-08",
+    "confidence": 0.285
+  },
+  "items": [
+    {
+      "name": "8 HCKE MecO",
+      "price": "8.00",
+      "confidence": 0.085
+    },
+    {
+      "name": "27,JALAH DEDAP 13;",
+      "price": "27.00",
+      "confidence": 0.568
+    },
+    {
+      "name": "TanG4 JOhCR JAYA,",
+      "price": "4.00",
+      "confidence": 0.245
+    },
+    {
+      "name": "81103 JQKOR BAHRU,JoKC? .",
+      "price": "81103.00",
+      "confidence": 0.122
+    },
+    {
+      "name": "Fax:07-",
+      "price": "7.00",
+      "confidence": 0.791
+    },
+    {
+      "name": "Tel:07-",
+      "price": "7.00",
+      "confidence": 0.326
+    },
+    {
+      "name": "19/10/",
+      "price": "19.00",
+      "confidence": 0.678
+    },
+    {
+      "name": "20:43.59 HOI",
+      "price": "20.00",
+      "confidence": 0.263
+    },
+    {
+      "name": "Lacations?:",
+      "price": "5.00",
+      "confidence": 0.485
+    },
+    {
+      "name": "(CSz",
+      "price": "1.00",
+      "confidence": 0.12
+    },
+    {
+      "name": "Me: mo2s",
+      "price": "2.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "Item",
+      "price": "50190035279.00",
+      "confidence": 0.543
+    },
+    {
+      "name": "Roja lo:",
+      "price": "1.00",
+      "confidence": 0.168
+    },
+    {
+      "name": "10.C",
+      "price": "10.00",
+      "confidence": 0.671
+    },
+    {
+      "name": "f",
+      "price": "0.00",
+      "confidence": 0.189
+    },
+    {
+      "name": "Item",
+      "price": "93238.00",
+      "confidence": 0.568
+    },
+    {
+      "name": "ss.f",
+      "price": "0.00",
+      "confidence": 0.134
+    },
+    {
+      "name": "Item",
+      "price": "55.90",
+      "confidence": 0.653
+    },
+    {
+      "name": "Item",
+      "price": "62483.00",
+      "confidence": 0.696
+    },
+    {
+      "name": "10 . O",
+      "price": "10.00",
+      "confidence": 0.339
+    },
+    {
+      "name": "~",
+      "price": "5.59",
+      "confidence": 0.586
+    },
+    {
+      "name": "Item",
+      "price": "40.31",
+      "confidence": 0.23
+    },
+    {
+      "name": "~0.0f",
+      "price": "0.00",
+      "confidence": 0.402
+    },
+    {
+      "name": "ROLWDING 09}",
+      "price": "9.00",
+      "confidence": 0.442
+    },
+    {
+      "name": "Item",
+      "price": "60.30",
+      "confidence": 0.872
+    },
+    {
+      "name": "79,J",
+      "price": "79.00",
+      "confidence": 0.721
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.179
+    }
+  ],
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.229
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469619.jpg",
+    "raw_line_count": 52
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

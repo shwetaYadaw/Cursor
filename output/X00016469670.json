@@ -1,0 +1,130 @@
+{
+  "store_name": {
+    "value": "tan chay Yee",
+    "confidence": 0.786
+  },
+  "date": {
+    "value": "2026-04-04",
+    "confidence": 0.468
+  },
+  "items": [
+    {
+      "name": "Copy *",
+      "price": "4.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "ROC MO: 5j8358-M",
+      "price": "5.00",
+      "confidence": 0.18
+    },
+    {
+      "name": "No2 & 4,JALAN BAYU 4,",
+      "price": "2.00",
+      "confidence": 0.299
+    },
+    {
+      "name": "81750 MASAI, Johor",
+      "price": "81750.00",
+      "confidence": 0.743
+    },
+    {
+      "name": "Te:07-3088 2210 Far:07.308",
+      "price": "7.00",
+      "confidence": 0.149
+    },
+    {
+      "name": "PEGIV-",
+      "price": "1030765.00",
+      "confidence": 0.787
+    },
+    {
+      "name": "15/01/2019 11:05.6 AM",
+      "price": "15.00",
+      "confidence": 0.307
+    },
+    {
+      "name": "Item",
+      "price": "3103111.00",
+      "confidence": 0.257
+    },
+    {
+      "name": "Item",
+      "price": "193.00",
+      "confidence": 0.866
+    },
+    {
+      "name": "193.00 SR",
+      "price": "193.00",
+      "confidence": 0.473
+    },
+    {
+      "name": "KIMGS SAFE7Y StO:S KWD",
+      "price": "7.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "Troi Exiuae 3s",
+      "price": "3.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "Item",
+      "price": "193.03",
+      "confidence": 0.589
+    },
+    {
+      "name": "Tota GST +69;",
+      "price": "69.00",
+      "confidence": 0.31
+    },
+    {
+      "name": "O.o",
+      "price": "1.00",
+      "confidence": 0.409
+    },
+    {
+      "name": "Item",
+      "price": "193.01",
+      "confidence": 0.346
+    },
+    {
+      "name": "0;",
+      "price": "0.00",
+      "confidence": 0.323
+    },
+    {
+      "name": "Item",
+      "price": "193.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "19200.00",
+      "confidence": 0.836
+    },
+    {
+      "name": "Xxon0p08d4J",
+      "price": "0.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "'9J.c",
+      "price": "9.00",
+      "confidence": 0.637
+    }
+  ],
+  "total_amount": {
+    "value": "9.00",
+    "confidence": 0.687
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469670.jpg",
+    "raw_line_count": 49
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

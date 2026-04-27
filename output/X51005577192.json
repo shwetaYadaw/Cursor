@@ -1,0 +1,123 @@
+{
+  "store_name": {
+    "value": "FY",
+    "confidence": 0.834
+  },
+  "date": {
+    "value": "2042-04-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "002065464-X",
+      "price": "2065464.00",
+      "confidence": 0.676
+    },
+    {
+      "name": "JALAK FBS 14/11_",
+      "price": "14.00",
+      "confidence": 0.514
+    },
+    {
+      "name": "Item",
+      "price": "42.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "43300 SERI",
+      "price": "43300.00",
+      "confidence": 0.545
+    },
+    {
+      "name": "TEL: 03-82433143 FAX: 03-",
+      "price": "3.00",
+      "confidence": 0.623
+    },
+    {
+      "name": "Item",
+      "price": "1663156224.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "RECEIPT #: CSOQ031180 @ATE: 04/12/",
+      "price": "31180.00",
+      "confidence": 0.449
+    },
+    {
+      "name": "TIME: 15.",
+      "price": "15.14",
+      "confidence": 0.332
+    },
+    {
+      "name": "Item",
+      "price": "12089.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Item",
+      "price": "3.50",
+      "confidence": 0.489
+    },
+    {
+      "name": "7.Q",
+      "price": "7.00",
+      "confidence": 0.701
+    },
+    {
+      "name": "SR:TAPE OPP 48mmx8oY' CLEAR(B.PY)-ECS",
+      "price": "48.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "0_",
+      "price": "0.00",
+      "confidence": 0.534
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.907
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.282
+    },
+    {
+      "name": "Item",
+      "price": "5.60",
+      "confidence": 0.897
+    },
+    {
+      "name": "Item",
+      "price": "0.40",
+      "confidence": 0.923
+    },
+    {
+      "name": "Item",
+      "price": "0.40",
+      "confidence": 0.684
+    }
+  ],
+  "total_amount": {
+    "value": "0.40",
+    "confidence": 0.734
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005577192.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

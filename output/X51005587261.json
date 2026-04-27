@@ -1,0 +1,145 @@
+{
+  "store_name": {
+    "value": "'CHOP: YEW: LiAN;",
+    "confidence": 0.54
+  },
+  "date": {
+    "value": "2026-04-27",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "0Q020101-",
+      "price": "0.00",
+      "confidence": 0.351
+    },
+    {
+      "name": "LOT PT 5121_",
+      "price": "5121.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "Item",
+      "price": "27.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Jo010:, Shah Aiam;, ` Salangor:",
+      "price": "10.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "{1164:",
+      "price": "1164.00",
+      "confidence": 0.333
+    },
+    {
+      "name": "Telephone + 03-51911239:",
+      "price": "3.00",
+      "confidence": 0.3
+    },
+    {
+      "name": "Item",
+      "price": "840966144.00",
+      "confidence": 0.859
+    },
+    {
+      "name": "Pre: auth code;A01Aic",
+      "price": "1.00",
+      "confidence": 0.407
+    },
+    {
+      "name": "i",
+      "price": "490249339.00",
+      "confidence": 0.802
+    },
+    {
+      "name": "14,54 Vitre",
+      "price": "14.54",
+      "confidence": 0.328
+    },
+    {
+      "name": "V-Power",
+      "price": "97.00",
+      "confidence": 0.345
+    },
+    {
+      "name": "30;",
+      "price": "30.00",
+      "confidence": 0.743
+    },
+    {
+      "name": "2+",
+      "price": "2.00",
+      "confidence": 0.495
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 0.83
+    },
+    {
+      "name": "6,008: GST;",
+      "price": "6.00",
+      "confidence": 0.299
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "70;",
+      "price": "70.00",
+      "confidence": 0.849
+    },
+    {
+      "name": "30;00;",
+      "price": "30.00",
+      "confidence": 0.795
+    },
+    {
+      "name": "6018840117325593'",
+      "price": "6018840117325593.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "9ato3n",
+      "price": "9.00",
+      "confidence": 0.209
+    },
+    {
+      "name": "J4.08: 17542' 01 89940_",
+      "price": "4.08",
+      "confidence": 0.095
+    },
+    {
+      "name": "160'",
+      "price": "160.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "8;Petro); RoNg5 given cellef:",
+      "price": "8.00",
+      "confidence": 0.123
+    },
+    {
+      "name": "inder: . Sectfon 56(3}(1): GST Act",
+      "price": "56.00",
+      "confidence": 0.238
+    }
+  ],
+  "total_amount": {
+    "value": "160.00",
+    "confidence": 0.624
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005587261.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

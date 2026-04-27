@@ -1,0 +1,139 @@
+{
+  "store_name": {
+    "value": "LIm SENG THO HARDWARE TRADING",
+    "confidence": 0.89
+  },
+  "date": {
+    "value": "2026-04-07",
+    "confidence": 0.688
+  },
+  "items": [
+    {
+      "name": "2 !8 12.",
+      "price": "2.00",
+      "confidence": 0.699
+    },
+    {
+      "name": "No 7 . Simpang Off Batu Village.",
+      "price": "7.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "Jalan Ipoh Batu 5, 51200 Kuala Lumpur",
+      "price": "5.00",
+      "confidence": 0.552
+    },
+    {
+      "name": "03-6258",
+      "price": "3.00",
+      "confidence": 0.934
+    },
+    {
+      "name": "03-6258",
+      "price": "3.00",
+      "confidence": 0.719
+    },
+    {
+      "name": "Compariy Reg No : (002231061-T)",
+      "price": "2231061.00",
+      "confidence": 0.321
+    },
+    {
+      "name": "GST Reg No .",
+      "price": "1269075968.00",
+      "confidence": 0.777
+    },
+    {
+      "name": "CS",
+      "price": "23304.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "29/12/2017",
+      "price": "29.00",
+      "confidence": 0.525
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.761
+    },
+    {
+      "name": "6.0C",
+      "price": "6.00",
+      "confidence": 0.896
+    },
+    {
+      "name": "0; GST",
+      "price": "0.00",
+      "confidence": 0.957
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.912
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.777
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.192
+    },
+    {
+      "name": "Item",
+      "price": "6.66",
+      "confidence": 0.963
+    },
+    {
+      "name": "Item",
+      "price": "0.34",
+      "confidence": 0.698
+    },
+    {
+      "name": "Item",
+      "price": "0.34",
+      "confidence": 0.315
+    },
+    {
+      "name": "Item",
+      "price": "4041.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.22
+    }
+  ],
+  "total_amount": {
+    "value": "3.00",
+    "confidence": 0.887
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663317.jpg",
+    "raw_line_count": 47
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "store_name": {
+    "value": "YONG TAT HARDWARE TRADING",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0103-04-26",
+    "confidence": 0.254
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "103.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.192
+    },
+    {
+      "name": "07S47-Di",
+      "price": "7.00",
+      "confidence": 0.028
+    },
+    {
+      "name": "82#ARSG\"jn",
+      "price": "82.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "{E2;72\"",
+      "price": "2.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "FAY;c7-iuji",
+      "price": "7.00",
+      "confidence": 0.033
+    },
+    {
+      "name": "3C-eZOms e",
+      "price": "3.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "7,77-",
+      "price": "7.77",
+      "confidence": 0.046
+    },
+    {
+      "name": "1ic",
+      "price": "1.00",
+      "confidence": 0.087
+    },
+    {
+      "name": "Item",
+      "price": "7407.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "{",
+      "price": "243.00",
+      "confidence": 0.175
+    },
+    {
+      "name": "8idnjo iot .",
+      "price": "8.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "(351/",
+      "price": "351.00",
+      "confidence": 0.14
+    },
+    {
+      "name": "8Ptio",
+      "price": "8.00",
+      "confidence": 0.161
+    },
+    {
+      "name": "8 Atkr",
+      "price": "8.00",
+      "confidence": 0.085
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.282
+    },
+    {
+      "name": "203:",
+      "price": "203.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "S3a;",
+      "price": "3.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "T~",
+      "price": "0.00",
+      "confidence": 0.115
+    },
+    {
+      "name": "a08m",
+      "price": "8.00",
+      "confidence": 0.145
+    },
+    {
+      "name": "4i4f",
+      "price": "4.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "Item",
+      "price": "24.00",
+      "confidence": 0.417
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.273
+    },
+    {
+      "name": "1c4ersEr;Ld\"scs:;",
+      "price": "1.00",
+      "confidence": 0.026
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.48
+    },
+    {
+      "name": "7edi'",
+      "price": "7.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "Item",
+      "price": "33.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "96jzw",
+      "price": "96.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "Tela; Salpe (Wclwlva 0GST)",
+      "price": "0.00",
+      "confidence": 0.169
+    },
+    {
+      "name": "32",
+      "price": "32.00",
+      "confidence": 0.202
+    },
+    {
+      "name": "I#Z",
+      "price": "0.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "Item",
+      "price": "3370.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "144Coy",
+      "price": "144.00",
+      "confidence": 0.267
+    },
+    {
+      "name": "e2Rii",
+      "price": "2.00",
+      "confidence": 0.234
+    },
+    {
+      "name": "87.5.",
+      "price": "87.00",
+      "confidence": 0.344
+    },
+    {
+      "name": "4#P",
+      "price": "4.00",
+      "confidence": 0.453
+    },
+    {
+      "name": "Item",
+      "price": "7.92",
+      "confidence": 0.324
+    }
+  ],
+  "total_amount": {
+    "value": "87.00",
+    "confidence": 0.394
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442343.jpg",
+    "raw_line_count": 66
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

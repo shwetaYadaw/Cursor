@@ -1,0 +1,211 @@
+{
+  "store_name": {
+    "value": "@eguce",
+    "confidence": 0.412
+  },
+  "date": {
+    "value": "0629-04-26",
+    "confidence": 0.56
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "629.00",
+      "confidence": 0.36
+    },
+    {
+      "name": "16375 N; Voshln9to3, St _",
+      "price": "16375.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "Thon;on; cO",
+      "price": "8023.00",
+      "confidence": 0.263
+    },
+    {
+      "name": "2x Kenbrg919 G352583rEaST",
+      "price": "2.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "23.99 €",
+      "price": "23.99",
+      "confidence": 0.608
+    },
+    {
+      "name": "673919 FF BS",
+      "price": "673919.00",
+      "confidence": 0.86
+    },
+    {
+      "name": "6.49 E",
+      "price": "6.49",
+      "confidence": 0.499
+    },
+    {
+      "name": "633561 KS DICCD",
+      "price": "633561.00",
+      "confidence": 0.289
+    },
+    {
+      "name": "2.97 €",
+      "price": "2.97",
+      "confidence": 0.762
+    },
+    {
+      "name": "567596 JCXORGSALSA",
+      "price": "567596.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "Item",
+      "price": "4.29",
+      "confidence": 0.998
+    },
+    {
+      "name": "12.87 €",
+      "price": "12.87",
+      "confidence": 0.566
+    },
+    {
+      "name": "878137 18CT EGGS",
+      "price": "878137.00",
+      "confidence": 0.211
+    },
+    {
+      "name": "6.29 E",
+      "price": "6.29",
+      "confidence": 0.661
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.572
+    },
+    {
+      "name": "7o53 CRAAE TOKATO",
+      "price": "7.00",
+      "confidence": 0.186
+    },
+    {
+      "name": "6.49 A",
+      "price": "6.49",
+      "confidence": 0.928
+    },
+    {
+      "name": "404609 ECO KeLf Pry",
+      "price": "404609.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "Item",
+      "price": "18.47",
+      "confidence": 1.0
+    },
+    {
+      "name": "55992 GRND TUNEY",
+      "price": "55992.00",
+      "confidence": 0.537
+    },
+    {
+      "name": "Item",
+      "price": "3.59",
+      "confidence": 0.959
+    },
+    {
+      "name": "263423 OICD CNICH",
+      "price": "263423.00",
+      "confidence": 0.113
+    },
+    {
+      "name": "4.45 E",
+      "price": "4.45",
+      "confidence": 0.484
+    },
+    {
+      "name": "22101 KONT jCX",
+      "price": "22101.00",
+      "confidence": 0.074
+    },
+    {
+      "name": "Item",
+      "price": "85.61",
+      "confidence": 0.979
+    },
+    {
+      "name": "Item",
+      "price": "3.52",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "89.13",
+      "confidence": 0.845
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.4
+    },
+    {
+      "name": "Item",
+      "price": "55.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "2.97",
+      "confidence": 0.864
+    },
+    {
+      "name": "Item",
+      "price": "3.52",
+      "confidence": 1.0
+    },
+    {
+      "name": "ToTL NILBRR 0 IteS SOLD",
+      "price": "0.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "Strtrele 15;60-629 $.172 !",
+      "price": "15.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "Gr; 14 Neac: FEPFER",
+      "price": "14.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "A98in",
+      "price": "98.00",
+      "confidence": 0.385
+    },
+    {
+      "name": "Pic8o",
+      "price": "8.00",
+      "confidence": 0.152
+    },
+    {
+      "name": "Inse:629 Tra:4 Trn:172 @P;1s",
+      "price": "629.00",
+      "confidence": 0.344
+    }
+  ],
+  "total_amount": {
+    "value": "629.00",
+    "confidence": 0.394
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\8.jpg",
+    "raw_line_count": 54
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "store_name": {
+    "value": "Tct",
+    "confidence": 0.695
+  },
+  "date": {
+    "value": "3117-04-26",
+    "confidence": 0.328
+  },
+  "items": [
+    {
+      "name": "A03117,",
+      "price": "3117.00",
+      "confidence": 0.128
+    },
+    {
+      "name": "UMxXakKA | EERNAZC  AL 5DN 0kj",
+      "price": "5.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "2Nx 9J18 1*",
+      "price": "2.00",
+      "confidence": 0.043
+    },
+    {
+      "name": "(247988[)",
+      "price": "247988.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "1 \"juTwfri?*Kmom?etd te",
+      "price": "1.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "Ch)IC)2",
+      "price": "2.00",
+      "confidence": 0.082
+    },
+    {
+      "name": "67r",
+      "price": "67.00",
+      "confidence": 0.078
+    },
+    {
+      "name": "07 21pndn5.",
+      "price": "7.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "Item",
+      "price": "17.13",
+      "confidence": 0.512
+    },
+    {
+      "name": "Item",
+      "price": "5120.00",
+      "confidence": 0.102
+    },
+    {
+      "name": "S2 [nicaanysi #dMVc;m*t",
+      "price": "2.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "36 %",
+      "price": "36.00",
+      "confidence": 0.182
+    },
+    {
+      "name": "80",
+      "price": "80.00",
+      "confidence": 0.202
+    },
+    {
+      "name": "7cld Attlri,923#",
+      "price": "7.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "GST 0en'J",
+      "price": "0.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "NrTcid }2.0C",
+      "price": "2.00",
+      "confidence": 0.088
+    },
+    {
+      "name": "Item",
+      "price": "32.00",
+      "confidence": 0.546
+    },
+    {
+      "name": "14}}",
+      "price": "14.00",
+      "confidence": 0.248
+    },
+    {
+      "name": "80t",
+      "price": "80.00",
+      "confidence": 0.123
+    },
+    {
+      "name": "1J}",
+      "price": "1.00",
+      "confidence": 0.449
+    },
+    {
+      "name": "GST RE0 [1008 1fSs6+~",
+      "price": "0.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "D#RNXAsj RC{#F-TFnAS #ay",
+      "price": "4.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "(Picc_~1mk0105;}`",
+      "price": "1.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "Ike mdfarcL076,thon4'",
+      "price": "76.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "8tot(79intap K",
+      "price": "8.00",
+      "confidence": 0.004
+    }
+  ],
+  "total_amount": {
+    "value": "76.00",
+    "confidence": 0.059
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442376.jpg",
+    "raw_line_count": 41
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "store_name": {
+    "value": "[a; Ej FrJM R",
+    "confidence": 0.106
+  },
+  "date": {
+    "value": "2026-04-04",
+    "confidence": 0.217
+  },
+  "items": [
+    {
+      "name": "Av93c",
+      "price": "93.00",
+      "confidence": 0.039
+    },
+    {
+      "name": "23, (t(",
+      "price": "23.00",
+      "confidence": 0.105
+    },
+    {
+      "name": "20R&XG Jp# #WU",
+      "price": "20.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "irx4 YWlp!",
+      "price": "4.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "J3M,",
+      "price": "3.00",
+      "confidence": 0.121
+    },
+    {
+      "name": "229}",
+      "price": "229.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "3,",
+      "price": "3.00",
+      "confidence": 0.458
+    },
+    {
+      "name": "i-*0+r7Sij",
+      "price": "0.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "0E",
+      "price": "0.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "4031=",
+      "price": "4031.00",
+      "confidence": 0.151
+    },
+    {
+      "name": "\"",
+      "price": "2.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "Item",
+      "price": "28.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "jci",
+      "price": "61.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "ielal-%her # Kc? (",
+      "price": "31.00",
+      "confidence": 0.038
+    },
+    {
+      "name": "0ug: A;t",
+      "price": "0.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "t1 Ge_",
+      "price": "1.00",
+      "confidence": 0.108
+    },
+    {
+      "name": "%1338*403ZXS;",
+      "price": "1338.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "#6xIi;",
+      "price": "6.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "Item",
+      "price": "3484.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "7,F",
+      "price": "7.00",
+      "confidence": 0.287
+    },
+    {
+      "name": "6#",
+      "price": "6.00",
+      "confidence": 0.13
+    },
+    {
+      "name": "7.",
+      "price": "7.00",
+      "confidence": 0.206
+    },
+    {
+      "name": "JX Qe (1.c4c",
+      "price": "1.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "#ECY RSwh",
+      "price": "414.00",
+      "confidence": 0.025
+    },
+    {
+      "name": "1v1+M}#4 i2150}",
+      "price": "1.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "134+ !W FCR &L9 FEENGE",
+      "price": "134.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "MES CA",
+      "price": "405.00",
+      "confidence": 0.032
+    }
+  ],
+  "total_amount": {
+    "value": "414.00",
+    "confidence": 0.075
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433494.jpg",
+    "raw_line_count": 40
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

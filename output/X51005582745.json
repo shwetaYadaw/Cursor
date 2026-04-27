@@ -1,0 +1,160 @@
+{
+  "store_name": {
+    "value": "BHD",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-02",
+    "confidence": 0.67
+  },
+  "items": [
+    {
+      "name": "950345-T",
+      "price": "950345.00",
+      "confidence": 0.762
+    },
+    {
+      "name": "ND.19, PT",
+      "price": "19.00",
+      "confidence": 0.508
+    },
+    {
+      "name": "JalAN JAMBU MELAKA 2,",
+      "price": "2.00",
+      "confidence": 0.47
+    },
+    {
+      "name": "TEL: +603-6242 8078 FAX: +603-6242",
+      "price": "603.00",
+      "confidence": 0.611
+    },
+    {
+      "name": "CST No:",
+      "price": "2098102272.00",
+      "confidence": 0.525
+    },
+    {
+      "name": "RECEIPT #: C500090733 IATE: 04/12/",
+      "price": "500090733.00",
+      "confidence": 0.703
+    },
+    {
+      "name": "TIME: 09+58:",
+      "price": "9.00",
+      "confidence": 0.592
+    },
+    {
+      "name": "CLSTELS7Q",
+      "price": "7.00",
+      "confidence": 0.482
+    },
+    {
+      "name": "Item",
+      "price": "141.51",
+      "confidence": 0.981
+    },
+    {
+      "name": "Item",
+      "price": "141.51",
+      "confidence": 1.0
+    },
+    {
+      "name": "SRHSTEL670 HEATGUN 2000W \"STANLEY\"",
+      "price": "670.00",
+      "confidence": 0.135
+    },
+    {
+      "name": "SN:",
+      "price": "31274.00",
+      "confidence": 0.557
+    },
+    {
+      "name": "Item",
+      "price": "141.51",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.642
+    },
+    {
+      "name": "Item",
+      "price": "8.49",
+      "confidence": 0.675
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.976
+    },
+    {
+      "name": "&",
+      "price": "88.00",
+      "confidence": 0.076
+    },
+    {
+      "name": "Item",
+      "price": "150.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "O",
+      "price": "0.00",
+      "confidence": 0.156
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "Item",
+      "price": "150.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.969
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Ge6t",
+      "price": "6.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "8.49",
+      "confidence": 0.972
+    },
+    {
+      "name": "}",
+      "price": "41.51",
+      "confidence": 0.623
+    },
+    {
+      "name": "Item",
+      "price": "8.49",
+      "confidence": 0.953
+    }
+  ],
+  "total_amount": {
+    "value": "67.00",
+    "confidence": 0.542
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005582745.jpg",
+    "raw_line_count": 62
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

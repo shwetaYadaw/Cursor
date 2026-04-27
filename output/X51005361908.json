@@ -1,0 +1,166 @@
+{
+  "store_name": {
+    "value": "TeQ HENG",
+    "confidence": 0.291
+  },
+  "date": {
+    "value": "2026-04-13",
+    "confidence": 0.449
+  },
+  "items": [
+    {
+      "name": "(001451637-M)",
+      "price": "1451637.00",
+      "confidence": 0.68
+    },
+    {
+      "name": "Bzd",
+      "price": "13.00",
+      "confidence": 0.249
+    },
+    {
+      "name": "no 53; JAI",
+      "price": "53.00",
+      "confidence": 0.34
+    },
+    {
+      "name": "VANESAR; 45600 BATANG",
+      "price": "45600.00",
+      "confidence": 0.311
+    },
+    {
+      "name": "03-327|",
+      "price": "3.00",
+      "confidence": 0.54
+    },
+    {
+      "name": "GST No; ;",
+      "price": "689913866.00",
+      "confidence": 0.422
+    },
+    {
+      "name": "CS1803/",
+      "price": "1803.00",
+      "confidence": 0.982
+    },
+    {
+      "name": "15/03/",
+      "price": "15.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "Item",
+      "price": "4974052801334.00",
+      "confidence": 0.672
+    },
+    {
+      "name": "'",
+      "price": "48.00",
+      "confidence": 0.935
+    },
+    {
+      "name": "Item",
+      "price": "2.70",
+      "confidence": 0.902
+    },
+    {
+      "name": "7",
+      "price": "7.00",
+      "confidence": 0.988
+    },
+    {
+      "name": "120.00 =",
+      "price": "120.00",
+      "confidence": 0.982
+    },
+    {
+      "name": "ARTLiNE",
+      "price": "70.00",
+      "confidence": 0.623
+    },
+    {
+      "name": "Item",
+      "price": "48.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "120",
+      "price": "120.00",
+      "confidence": 0.803
+    },
+    {
+      "name": "Item",
+      "price": "120.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Item",
+      "price": "7.20",
+      "confidence": 0.922
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "Item",
+      "price": "127.20",
+      "confidence": 0.614
+    },
+    {
+      "name": "Item",
+      "price": "127.20",
+      "confidence": 0.73
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "TA4' cOdi:",
+      "price": "4.00",
+      "confidence": 0.049
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.524
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "20'",
+      "price": "20.00",
+      "confidence": 0.64
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361908.jpg",
+    "raw_line_count": 65
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

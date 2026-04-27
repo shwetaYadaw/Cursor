@@ -1,0 +1,166 @@
+{
+  "store_name": {
+    "value": "extejyeT_@okpwexe",
+    "confidence": 0.133
+  },
+  "date": {
+    "value": "2036-03-03",
+    "confidence": 0.21
+  },
+  "items": [
+    {
+      "name": "En3e3RRi",
+      "price": "3.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "S61, (S6817.",
+      "price": "61.00",
+      "confidence": 0.041
+    },
+    {
+      "name": "17-0, JRHELTIA InAH;",
+      "price": "17.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "40470 shah ALAl",
+      "price": "40470.00",
+      "confidence": 0.21
+    },
+    {
+      "name": "DEL;",
+      "price": "12.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "'Lus te",
+      "price": "8.00",
+      "confidence": 0.102
+    },
+    {
+      "name": "Fex",
+      "price": "3.00",
+      "confidence": 0.192
+    },
+    {
+      "name": "Item",
+      "price": "33621608.00",
+      "confidence": 0.605
+    },
+    {
+      "name": "\"6ST MOe;",
+      "price": "6.00",
+      "confidence": 0.119
+    },
+    {
+      "name": "RECEIRISQa CSPOz93921\" QAiL;45/06/",
+      "price": "93921.00",
+      "confidence": 0.026
+    },
+    {
+      "name": "AFIO",
+      "price": "2.00",
+      "confidence": 0.31
+    },
+    {
+      "name": "45;28;",
+      "price": "45.00",
+      "confidence": 0.354
+    },
+    {
+      "name": "13508;",
+      "price": "13508.00",
+      "confidence": 0.095
+    },
+    {
+      "name": "2000 {",
+      "price": "2000.00",
+      "confidence": 0.392
+    },
+    {
+      "name": "20\" 7136k6 X SooH1j'",
+      "price": "20.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "BIG: SIREDCH; FLLI: 232:",
+      "price": "232.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.458
+    },
+    {
+      "name": "0zu0:",
+      "price": "0.00",
+      "confidence": 0.288
+    },
+    {
+      "name": "0.00-",
+      "price": "0.00",
+      "confidence": 0.259
+    },
+    {
+      "name": "Item",
+      "price": "88.00",
+      "confidence": 0.972
+    },
+    {
+      "name": "ER7GE",
+      "price": "7.00",
+      "confidence": 0.109
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.761
+    },
+    {
+      "name": "f9*/AMT",
+      "price": "9.00",
+      "confidence": 0.493
+    },
+    {
+      "name": "Item",
+      "price": "14316.00",
+      "confidence": 0.307
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "385.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "0.85_",
+      "price": "0.85",
+      "confidence": 0.492
+    },
+    {
+      "name": "BECHNNCE GTHI 4 QEK RSOH ARANENCION:",
+      "price": "4.00",
+      "confidence": 0.003
+    }
+  ],
+  "total_amount": {
+    "value": "67.00",
+    "confidence": 0.336
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005268200.jpg",
+    "raw_line_count": 61
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

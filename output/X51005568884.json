@@ -1,0 +1,144 @@
+{
+  "store_name": {
+    "value": "SDN BHD",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": ":704427-T",
+      "price": "704427.00",
+      "confidence": 0.899
+    },
+    {
+      "name": "1851-A & 1851-B,",
+      "price": "1851.00",
+      "confidence": 0.707
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "'",
+      "price": "43300.00",
+      "confidence": 0.968
+    },
+    {
+      "name": ":001092886528 )",
+      "price": "1092886528.00",
+      "confidence": 0.698
+    },
+    {
+      "name": "BATTERY . LRO3-4B  KAA",
+      "price": "3.00",
+      "confidence": 0.311
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Xci",
+      "price": "2.00",
+      "confidence": 0.733
+    },
+    {
+      "name": "12/144:",
+      "price": "12.00",
+      "confidence": 0.687
+    },
+    {
+      "name": "Item",
+      "price": "3.90",
+      "confidence": 0.979
+    },
+    {
+      "name": "Item",
+      "price": "9021937.00",
+      "confidence": 0.896
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "3 ,",
+      "price": "3.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "RM",
+      "price": "3.90",
+      "confidence": 0.711
+    },
+    {
+      "name": "RM",
+      "price": "4.00",
+      "confidence": 0.518
+    },
+    {
+      "name": "RM",
+      "price": "0.10",
+      "confidence": 0.397
+    },
+    {
+      "name": "GST' S@6%",
+      "price": "6.00",
+      "confidence": 0.238
+    },
+    {
+      "name": "3,68:",
+      "price": "3.68",
+      "confidence": 0.654
+    },
+    {
+      "name": "Item",
+      "price": "0.22",
+      "confidence": 0.522
+    },
+    {
+      "name": "24-11-",
+      "price": "24.00",
+      "confidence": 0.665
+    },
+    {
+      "name": "T2 'Ro00011248.",
+      "price": "2.00",
+      "confidence": 0.443
+    },
+    {
+      "name": "SHO",
+      "price": "1.00",
+      "confidence": 0.683
+    },
+    {
+      "name": "13;",
+      "price": "13.00",
+      "confidence": 0.86
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.313
+    }
+  ],
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.363
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568884.jpg",
+    "raw_line_count": 60
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

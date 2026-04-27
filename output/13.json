@@ -1,0 +1,155 @@
+{
+  "store_name": {
+    "value": "Walmart",
+    "confidence": 0.876
+  },
+  "date": {
+    "value": "2026-04-01",
+    "confidence": 0.288
+  },
+  "items": [
+    {
+      "name": "'1 [swntbacw",
+      "price": "1.00",
+      "confidence": 0.088
+    },
+    {
+      "name": "Item",
+      "price": "13.00",
+      "confidence": 0.485
+    },
+    {
+      "name": "Item",
+      "price": "22.00",
+      "confidence": 0.437
+    },
+    {
+      "name": "Item",
+      "price": "362.00",
+      "confidence": 0.73
+    },
+    {
+      "name": "X1I4 $ IntSt",
+      "price": "1.00",
+      "confidence": 0.265
+    },
+    {
+      "name": "S-\"",
+      "price": "60.00",
+      "confidence": 0.221
+    },
+    {
+      "name": "lloin tPr Nim ICi 49 [kt_Ovje?",
+      "price": "49.00",
+      "confidence": 0.016
+    },
+    {
+      "name": "cict CN",
+      "price": "41.00",
+      "confidence": 0.225
+    },
+    {
+      "name": "0js) Ext J1Jj]",
+      "price": "0.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "M.0;",
+      "price": "0.00",
+      "confidence": 0.19
+    },
+    {
+      "name": "Item",
+      "price": "18.00",
+      "confidence": 0.173
+    },
+    {
+      "name": "'C.(",
+      "price": "0.00",
+      "confidence": 0.295
+    },
+    {
+      "name": "10+(",
+      "price": "10.00",
+      "confidence": 0.751
+    },
+    {
+      "name": "4m CNx NCI IVATId",
+      "price": "4.00",
+      "confidence": 0.052
+    },
+    {
+      "name": "satl 01315,5701179}",
+      "price": "1315.57",
+      "confidence": 0.009
+    },
+    {
+      "name": "N1I}_",
+      "price": "1.00",
+      "confidence": 0.109
+    },
+    {
+      "name": "Item",
+      "price": "16.00",
+      "confidence": 0.43
+    },
+    {
+      "name": "M}",
+      "price": "0.00",
+      "confidence": 0.103
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.362
+    },
+    {
+      "name": "19:12:",
+      "price": "19.00",
+      "confidence": 0.175
+    },
+    {
+      "name": "ic?'lG 5c}' 0z3I",
+      "price": "5.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "~JJJ I",
+      "price": "90.00",
+      "confidence": 0.382
+    },
+    {
+      "name": "#.5v",
+      "price": "5.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "[X/[4/[",
+      "price": "4.00",
+      "confidence": 0.128
+    },
+    {
+      "name": "Yaler1 P",
+      "price": "1.00",
+      "confidence": 0.372
+    },
+    {
+      "name": "Siu 6-rtcotul)-0 Yj\"",
+      "price": "6.00",
+      "confidence": 0.054
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.104
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\13.jpg",
+    "raw_line_count": 49
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

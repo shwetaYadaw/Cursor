@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "LiM SENG THO HARDWARE TRADING",
+    "confidence": 0.745
+  },
+  "date": {
+    "value": "2026-04-07",
+    "confidence": 0.645
+  },
+  "items": [
+    {
+      "name": "318 0 >v |3'",
+      "price": "318.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "No 7 , Simpang Off Batu Vllage.",
+      "price": "7.00",
+      "confidence": 0.445
+    },
+    {
+      "name": "Jalan Ipoh Batu 5. 51200 Kuala Lumpur",
+      "price": "5.00",
+      "confidence": 0.902
+    },
+    {
+      "name": "Tel & Fax No : 03-6258",
+      "price": "3.00",
+      "confidence": 0.575
+    },
+    {
+      "name": "03-6258",
+      "price": "3.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "Company Reg No :(002231061-T}",
+      "price": "2231061.00",
+      "confidence": 0.891
+    },
+    {
+      "name": "GST Reg No. .",
+      "price": "1269075968.00",
+      "confidence": 0.545
+    },
+    {
+      "name": "CS",
+      "price": "24388.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "1re Qic &",
+      "price": "1.00",
+      "confidence": 0.07
+    },
+    {
+      "name": "09/02/2018",
+      "price": "9.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "12.00 NOS",
+      "price": "12.00",
+      "confidence": 0.764
+    },
+    {
+      "name": "Item",
+      "price": "0.70",
+      "confidence": 0.98
+    },
+    {
+      "name": "8",
+      "price": "8.00",
+      "confidence": 0.403
+    },
+    {
+      "name": "Item",
+      "price": "8.40",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "8.40",
+      "confidence": 0.917
+    },
+    {
+      "name": "Item",
+      "price": "8.40",
+      "confidence": 1.0
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.471
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "3.048_",
+      "price": "3.04",
+      "confidence": 0.129
+    },
+    {
+      "name": "5%",
+      "price": "5.00",
+      "confidence": 0.511
+    },
+    {
+      "name": "Item",
+      "price": "7.92",
+      "confidence": 0.905
+    },
+    {
+      "name": "^444^",
+      "price": "444.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "4400^4am",
+      "price": "4400.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "Item",
+      "price": "40.00",
+      "confidence": 0.443
+    },
+    {
+      "name": "4a",
+      "price": "4.00",
+      "confidence": 0.018
+    }
+  ],
+  "total_amount": {
+    "value": "4400.00",
+    "confidence": 0.056
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663310.jpg",
+    "raw_line_count": 49
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "store_name": {
+    "value": "WAL MART\"'",
+    "confidence": 0.443
+  },
+  "date": {
+    "value": "2026-04-24",
+    "confidence": 0.975
+  },
+  "items": [
+    {
+      "name": "OPEN 24 HOLRS",
+      "price": "24.00",
+      "confidence": 0.775
+    },
+    {
+      "name": "Item",
+      "price": "986.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1783.00",
+      "confidence": 0.776
+    },
+    {
+      "name": "Item",
+      "price": "515.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "ST# 5748 OPh 00000158 TEH 14 TRH.",
+      "price": "5748.00",
+      "confidence": 0.201
+    },
+    {
+      "name": "OOoDO04011KF",
+      "price": "4011.00",
+      "confidence": 0.163
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.981
+    },
+    {
+      "name": "Item",
+      "price": "49.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "8128003641.00",
+      "confidence": 0.429
+    },
+    {
+      "name": "FRAP41 1b",
+      "price": "41.00",
+      "confidence": 0.292
+    },
+    {
+      "name": "g.2 N",
+      "price": "2.00",
+      "confidence": 0.525
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.108
+    },
+    {
+      "name": ":",
+      "price": "43298.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "C15679,8348.,6485,7828.",
+      "price": "15679.83",
+      "confidence": 0.114
+    },
+    {
+      "name": "084449137255,54C3;",
+      "price": "84449137255.54",
+      "confidence": 0.006
+    }
+  ],
+  "total_amount": {
+    "value": "84449137255.54",
+    "confidence": 0.056
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\0.jpg",
+    "raw_line_count": 38
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 0.971
+  },
+  "date": {
+    "value": "2018-01-30",
+    "confidence": 0.535
+  },
+  "items": [
+    {
+      "name": "BR No.; (124525-H)",
+      "price": "124525.00",
+      "confidence": 0.611
+    },
+    {
+      "name": "No 1g-G819-1819-2 JALAN TASIK UTAMA 4,",
+      "price": "1.00",
+      "confidence": 0.291
+    },
+    {
+      "name": "016-5498845,",
+      "price": "16.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "30/01/2018 14:",
+      "price": "30.00",
+      "confidence": 0.335
+    },
+    {
+      "name": "TRN: CROO",
+      "price": "2815.00",
+      "confidence": 0.822
+    },
+    {
+      "name": "COIJNTER",
+      "price": "3.00",
+      "confidence": 0.642
+    },
+    {
+      "name": "REVIVE S00ML",
+      "price": "0.00",
+      "confidence": 0.544
+    },
+    {
+      "name": "Item",
+      "price": "1.70",
+      "confidence": 0.578
+    },
+    {
+      "name": "Item",
+      "price": "1.70",
+      "confidence": 0.569
+    },
+    {
+      "name": "Item",
+      "price": "1.70",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.70",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.70",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "100.00",
+      "confidence": 0.807
+    },
+    {
+      "name": "Item",
+      "price": "98.30",
+      "confidence": 1.0
+    },
+    {
+      "name": "0 %",
+      "price": "0.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "1.70",
+      "confidence": 0.744
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.463
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.79
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447851.jpg",
+    "raw_line_count": 44
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

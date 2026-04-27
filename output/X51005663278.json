@@ -1,0 +1,166 @@
+{
+  "store_name": {
+    "value": "IKANO: HANDEL SDNEBiud;",
+    "confidence": 0.458
+  },
+  "date": {
+    "value": "2001-08-05",
+    "confidence": 0.259
+  },
+  "items": [
+    {
+      "name": "8 i5,.",
+      "price": "8.00",
+      "confidence": 0.059
+    },
+    {
+      "name": "(1074617K):",
+      "price": "1074617.00",
+      "confidence": 0.65
+    },
+    {
+      "name": "Noz24; JaIan' Cochrane",
+      "price": "24.00",
+      "confidence": 0.237
+    },
+    {
+      "name": "55100:KUALA: LUHPUR '",
+      "price": "55100.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "0001,",
+      "price": "1.15",
+      "confidence": 0.431
+    },
+    {
+      "name": ".00000001,7,1.000395667:",
+      "price": "1.00",
+      "confidence": 0.179
+    },
+    {
+      "name": "Qate; 28/02/",
+      "price": "28.00",
+      "confidence": 0.398
+    },
+    {
+      "name": "Item",
+      "price": "713.00",
+      "confidence": 0.901
+    },
+    {
+      "name": "95651:",
+      "price": "95651.00",
+      "confidence": 0.485
+    },
+    {
+      "name": "414394663;",
+      "price": "414394663.00",
+      "confidence": 0.217
+    },
+    {
+      "name": "22.50; SR;",
+      "price": "22.50",
+      "confidence": 0.762
+    },
+    {
+      "name": "910347623; A jmond Cak",
+      "price": "910347623.00",
+      "confidence": 0.427
+    },
+    {
+      "name": "36;00 SR",
+      "price": "36.00",
+      "confidence": 0.523
+    },
+    {
+      "name": "'999900245:IKEA; Retac",
+      "price": "999900245.00",
+      "confidence": 0.219
+    },
+    {
+      "name": "35939937000-TKEAsDrink;",
+      "price": "35939937000.00",
+      "confidence": 0.167
+    },
+    {
+      "name": "'O0: SR",
+      "price": "0.00",
+      "confidence": 0.721
+    },
+    {
+      "name": "999900701, (ark; 'Cliocoiate: 7oX",
+      "price": "999900701.00",
+      "confidence": 0.044
+    },
+    {
+      "name": "13,80;",
+      "price": "13.80",
+      "confidence": 0.927
+    },
+    {
+      "name": "2 pc % 6,90:",
+      "price": "2.00",
+      "confidence": 0.196
+    },
+    {
+      "name": "Item",
+      "price": "73.30",
+      "confidence": 0.945
+    },
+    {
+      "name": "Tota) QH IncTudiig GSTS6x",
+      "price": "6.00",
+      "confidence": 0.08
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.598
+    },
+    {
+      "name": "Item",
+      "price": "73.30",
+      "confidence": 0.793
+    },
+    {
+      "name": "73;30}",
+      "price": "73.00",
+      "confidence": 0.608
+    },
+    {
+      "name": "4lb;",
+      "price": "4.00",
+      "confidence": 0.691
+    },
+    {
+      "name": "73.30.",
+      "price": "73.30",
+      "confidence": 0.471
+    },
+    {
+      "name": "69; '",
+      "price": "69.00",
+      "confidence": 0.636
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "69.00",
+    "confidence": 0.686
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663278.jpg",
+    "raw_line_count": 51
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

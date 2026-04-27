@@ -1,0 +1,161 @@
+{
+  "store_name": {
+    "value": "Jin",
+    "confidence": 0.363
+  },
+  "date": {
+    "value": "0327-04-26",
+    "confidence": 0.433
+  },
+  "items": [
+    {
+      "name": "Ia 327-",
+      "price": "327.00",
+      "confidence": 0.233
+    },
+    {
+      "name": "~AXMEEAMAToXRLS",
+      "price": "0.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "8iUm 7C)f;",
+      "price": "8.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "1nJtt L;;",
+      "price": "1.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "D1oj",
+      "price": "1.00",
+      "confidence": 0.048
+    },
+    {
+      "name": "Krt 7f",
+      "price": "7.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "\"t7tn ednon.inm;",
+      "price": "7.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "{2ao",
+      "price": "2.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "02;js,iw ;c+jc",
+      "price": "2.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "52 /pfc.R",
+      "price": "52.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "9;,",
+      "price": "9.00",
+      "confidence": 0.283
+    },
+    {
+      "name": "3rassygen&",
+      "price": "3.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "64.00",
+      "confidence": 0.511
+    },
+    {
+      "name": "0J&c",
+      "price": "0.00",
+      "confidence": 0.349
+    },
+    {
+      "name": "to Iznu 907C",
+      "price": "907.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "Item",
+      "price": "18.00",
+      "confidence": 0.361
+    },
+    {
+      "name": "4n;",
+      "price": "4.00",
+      "confidence": 0.042
+    },
+    {
+      "name": "14 7}",
+      "price": "14.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "24 }",
+      "price": "24.00",
+      "confidence": 0.096
+    },
+    {
+      "name": "C0x",
+      "price": "0.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "35\"",
+      "price": "35.00",
+      "confidence": 0.046
+    },
+    {
+      "name": "716#C AAeh",
+      "price": "716.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "843'ANJRc{i E is #AYA",
+      "price": "843.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "627}",
+      "price": "627.00",
+      "confidence": 0.2
+    },
+    {
+      "name": "696Co7tAc1)_",
+      "price": "696.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "01s.F03tin0u;",
+      "price": "1.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "{MPns(o7 eMt:trsst",
+      "price": "7.00",
+      "confidence": 0.0
+    }
+  ],
+  "total_amount": {
+    "value": "696.00",
+    "confidence": 0.056
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433514.jpg",
+    "raw_line_count": 42
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

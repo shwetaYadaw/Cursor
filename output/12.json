@@ -1,0 +1,111 @@
+{
+  "store_name": {
+    "value": "WAL#MART",
+    "confidence": 0.512
+  },
+  "date": {
+    "value": "2026-04-04",
+    "confidence": 0.303
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.103
+    },
+    {
+      "name": "Kara3e",
+      "price": "3.00",
+      "confidence": 0.049
+    },
+    {
+      "name": "Item",
+      "price": "536.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Cof; \"GooedsMrei 955,R'",
+      "price": "955.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "52.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "Item",
+      "price": "86.00",
+      "confidence": 0.867
+    },
+    {
+      "name": "YaX } -33go",
+      "price": "33.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "\"",
+      "price": "988.00",
+      "confidence": 0.05
+    },
+    {
+      "name": "accqunt",
+      "price": "13546.00",
+      "confidence": 0.587
+    },
+    {
+      "name": "APPRovaL]C",
+      "price": "7190.00",
+      "confidence": 0.088
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.781
+    },
+    {
+      "name": "3 -",
+      "price": "3.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "Tc} 9489 7094/6487/307}",
+      "price": "9489.00",
+      "confidence": 0.175
+    },
+    {
+      "name": "XXC[UB[Y",
+      "price": "0.00",
+      "confidence": 0.148
+    },
+    {
+      "name": "E",
+      "price": "433.00",
+      "confidence": 0.102
+    },
+    {
+      "name": "\"",
+      "price": "187743987.00",
+      "confidence": 0.032
+    },
+    {
+      "name": "13, 48;",
+      "price": "13.00",
+      "confidence": 0.34
+    }
+  ],
+  "total_amount": {
+    "value": "187743987.00",
+    "confidence": 0.082
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\12.jpg",
+    "raw_line_count": 33
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

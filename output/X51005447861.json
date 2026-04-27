@@ -1,0 +1,199 @@
+{
+  "store_name": {
+    "value": "BOok",
+    "confidence": 0.79
+  },
+  "date": {
+    "value": "0118-07-26",
+    "confidence": 0.815
+  },
+  "items": [
+    {
+      "name": "113825-|V )",
+      "price": "113825.00",
+      "confidence": 0.388
+    },
+    {
+      "name": "001492992000)",
+      "price": "1492992000.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "Jalan :7/118B;",
+      "price": "7.00",
+      "confidence": 0.615
+    },
+    {
+      "name": "No 8,",
+      "price": "8.00",
+      "confidence": 0.68
+    },
+    {
+      "name": "56000: Kua la :Lumpur,",
+      "price": "56000.00",
+      "confidence": 0.28
+    },
+    {
+      "name": "~03-9201 '6281/8920:",
+      "price": "3.00",
+      "confidence": 0.73
+    },
+    {
+      "name": "-",
+      "price": "10104733.00",
+      "confidence": 0.66
+    },
+    {
+      "name": "01/03/",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "19;",
+      "price": "19.00",
+      "confidence": 0.921
+    },
+    {
+      "name": "Item",
+      "price": "114793.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2008011381468.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Card Expiry: 30/09/",
+      "price": "30.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "9.",
+      "price": "9.00",
+      "confidence": 0.669
+    },
+    {
+      "name": "19;",
+      "price": "19.00",
+      "confidence": 0.511
+    },
+    {
+      "name": "2pc:",
+      "price": "2.00",
+      "confidence": 0.247
+    },
+    {
+      "name": "Issuc *20% Reba",
+      "price": "20.00",
+      "confidence": 0.639
+    },
+    {
+      "name": "12. 00:",
+      "price": "12.00",
+      "confidence": 0.789
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.236
+    },
+    {
+      "name": "21.20.",
+      "price": "21.20",
+      "confidence": 0.533
+    },
+    {
+      "name": "20.90. T",
+      "price": "20.90",
+      "confidence": 0.486
+    },
+    {
+      "name": "22.08:",
+      "price": "22.08",
+      "confidence": 0.212
+    },
+    {
+      "name": "49.39,",
+      "price": "49.39",
+      "confidence": 0.7
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.933
+    },
+    {
+      "name": "49. 40'",
+      "price": "49.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "~50;",
+      "price": "50.00",
+      "confidence": 0.953
+    },
+    {
+      "name": "Item",
+      "price": "0.60",
+      "confidence": 0.648
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "@ 6%",
+      "price": "6.00",
+      "confidence": 0.431
+    },
+    {
+      "name": "2 .",
+      "price": "2.00",
+      "confidence": 0.472
+    },
+    {
+      "name": "~336..",
+      "price": "336.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.905
+    },
+    {
+      "name": "0,",
+      "price": "0.00",
+      "confidence": 0.48
+    },
+    {
+      "name": "0%",
+      "price": "0.00",
+      "confidence": 0.903
+    },
+    {
+      "name": "A",
+      "price": "0.80",
+      "confidence": 0.32
+    },
+    {
+      "name": "-",
+      "price": "3.29",
+      "confidence": 0.968
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447861.jpg",
+    "raw_line_count": 90
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

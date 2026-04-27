@@ -1,0 +1,159 @@
+{
+  "store_name": {
+    "value": "POPULAR  Book",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0118-07-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "113825-|')",
+      "price": "113825.00",
+      "confidence": 0.561
+    },
+    {
+      "name": "001492992000)",
+      "price": "1492992000.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "7/118B,",
+      "price": "7.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "8,",
+      "price": "8.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "56000.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "03-920 1 6281/",
+      "price": "3.00",
+      "confidence": 0.548
+    },
+    {
+      "name": "29/03/",
+      "price": "29.00",
+      "confidence": 0.878
+    },
+    {
+      "name": "13;",
+      "price": "13.00",
+      "confidence": 0.833
+    },
+    {
+      "name": "Item",
+      "price": "10111111.00",
+      "confidence": 0.748
+    },
+    {
+      "name": "Item",
+      "price": "121722.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.437
+    },
+    {
+      "name": "10 ' $",
+      "price": "10.00",
+      "confidence": 0.353
+    },
+    {
+      "name": "11H",
+      "price": "11.00",
+      "confidence": 0.739
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.841
+    },
+    {
+      "name": "Item",
+      "price": "3.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "7.",
+      "price": "7.00",
+      "confidence": 0.925
+    },
+    {
+      "name": "500 'S",
+      "price": "500.00",
+      "confidence": 0.789
+    },
+    {
+      "name": "2.",
+      "price": "2.00",
+      "confidence": 0.598
+    },
+    {
+      "name": "Item",
+      "price": "85.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "0f",
+      "price": "0.00",
+      "confidence": 0.613
+    },
+    {
+      "name": "~50.",
+      "price": "50.00",
+      "confidence": 0.951
+    },
+    {
+      "name": "40.",
+      "price": "40.00",
+      "confidence": 0.651
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.986
+    },
+    {
+      "name": "0_",
+      "price": "0.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "9.",
+      "price": "9.00",
+      "confidence": 0.588
+    },
+    {
+      "name": "Item",
+      "price": "55.00",
+      "confidence": 0.892
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605334.jpg",
+    "raw_line_count": 95
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "store_name": {
+    "value": "CARREFOUR RESTAURANT",
+    "confidence": 0.993
+  },
+  "date": {
+    "value": "3170-04-26",
+    "confidence": 0.451
+  },
+  "items": [
+    {
+      "name": "Fp",
+      "price": "3170.00",
+      "confidence": 0.251
+    },
+    {
+      "name": "JM0t26765-UJ",
+      "price": "0.00",
+      "confidence": 0.219
+    },
+    {
+      "name": "10,JALANPERLA8",
+      "price": "10.00",
+      "confidence": 0.471
+    },
+    {
+      "name": "DANQAR QAAL DERMA8 JAYA",
+      "price": "8.00",
+      "confidence": 0.166
+    },
+    {
+      "name": "MA8ALNO+KOR",
+      "price": "8.00",
+      "confidence": 0.55
+    },
+    {
+      "name": "GsT id ; CC04J36148*",
+      "price": "4.00",
+      "confidence": 0.119
+    },
+    {
+      "name": "07-",
+      "price": "7.00",
+      "confidence": 0.612
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "SEER BOINIS:09Q_",
+      "price": "9.00",
+      "confidence": 0.057
+    },
+    {
+      "name": "\"08ci",
+      "price": "8.00",
+      "confidence": 0.145
+    },
+    {
+      "name": "qivz",
+      "price": "7.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "8ALESPERBON",
+      "price": "8.00",
+      "confidence": 0.305
+    },
+    {
+      "name": "12:",
+      "price": "12.00",
+      "confidence": 0.291
+    },
+    {
+      "name": "Ci8c #",
+      "price": "8.00",
+      "confidence": 0.194
+    },
+    {
+      "name": "Torm5m",
+      "price": "5.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "Item",
+      "price": "220.00",
+      "confidence": 0.835
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.829
+    },
+    {
+      "name": "{0.",
+      "price": "0.00",
+      "confidence": 0.36
+    },
+    {
+      "name": "6amr",
+      "price": "6.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "Item",
+      "price": "1033.00",
+      "confidence": 0.951
+    },
+    {
+      "name": "3Q",
+      "price": "3.00",
+      "confidence": 0.409
+    },
+    {
+      "name": "30@",
+      "price": "30.00",
+      "confidence": 0.275
+    },
+    {
+      "name": "Item",
+      "price": "13.00",
+      "confidence": 0.666
+    },
+    {
+      "name": "OI8C",
+      "price": "8.00",
+      "confidence": 0.788
+    },
+    {
+      "name": "Item",
+      "price": "0.78",
+      "confidence": 0.976
+    },
+    {
+      "name": "Item",
+      "price": "0.02",
+      "confidence": 0.787
+    },
+    {
+      "name": "Item",
+      "price": "3.80",
+      "confidence": 0.952
+    },
+    {
+      "name": "3.8o",
+      "price": "3.00",
+      "confidence": 0.512
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.671
+    },
+    {
+      "name": "Coo03 8ui 0 ARE NOT RrE TUIRNatl E,",
+      "price": "3.00",
+      "confidence": 0.051
+    }
+  ],
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.445
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442383.jpg",
+    "raw_line_count": 53
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

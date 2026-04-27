@@ -1,0 +1,128 @@
+{
+  "store_name": {
+    "value": "THREE",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0109-04-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "109 ,",
+      "price": "109.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "SS21/14 ,",
+      "price": "21.00",
+      "confidence": 0.501
+    },
+    {
+      "name": "Item",
+      "price": "1661886464.00",
+      "confidence": 0.855
+    },
+    {
+      "name": "G",
+      "price": "7.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "INv ;0; POSO1/O0O123(",
+      "price": "0.00",
+      "confidence": 0.167
+    },
+    {
+      "name": "03/03/",
+      "price": "3.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "03/03/2018 10:58:51 PM",
+      "price": "3.00",
+      "confidence": 0.578
+    },
+    {
+      "name": "Hh GUINESS  12 GLASSES",
+      "price": "12.00",
+      "confidence": 0.46
+    },
+    {
+      "name": "150.(",
+      "price": "150.00",
+      "confidence": 0.375
+    },
+    {
+      "name": "150.m",
+      "price": "150.00",
+      "confidence": 0.395
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "SERVICE CHARGE  1OX",
+      "price": "1.00",
+      "confidence": 0.436
+    },
+    {
+      "name": "GST 6X",
+      "price": "6.00",
+      "confidence": 0.387
+    },
+    {
+      "name": "Item",
+      "price": "74.00",
+      "confidence": 0.52
+    },
+    {
+      "name": "25,",
+      "price": "25.00",
+      "confidence": 0.669
+    },
+    {
+      "name": "SVC SERVICE CHARGE",
+      "price": "10.00",
+      "confidence": 0.897
+    },
+    {
+      "name": "150 .",
+      "price": "150.00",
+      "confidence": 0.68
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.851
+    },
+    {
+      "name": "GST 6x",
+      "price": "6.00",
+      "confidence": 0.507
+    },
+    {
+      "name": "165 ,",
+      "price": "165.00",
+      "confidence": 0.871
+    },
+    {
+      "name": "Item",
+      "price": "9.90",
+      "confidence": 0.812
+    }
+  ],
+  "total_amount": {
+    "value": "3.00",
+    "confidence": 0.845
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005441402.jpg",
+    "raw_line_count": 45
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

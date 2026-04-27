@@ -1,0 +1,170 @@
+{
+  "store_name": {
+    "value": "HAHIN: HARDIARE :SDN :BKD,",
+    "confidence": 0.247
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "8ig01l2:",
+      "price": "8.00",
+      "confidence": 0.17
+    },
+    {
+      "name": "148481-U;",
+      "price": "148481.00",
+      "confidence": 0.687
+    },
+    {
+      "name": "'425,: JALAN:PAHANG;",
+      "price": "425.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "SETARAR , 5zo00 KUALA:LUMPUR:",
+      "price": "5.00",
+      "confidence": 0.162
+    },
+    {
+      "name": "40218976,",
+      "price": "40218976.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "TEL; 603-40232487, .",
+      "price": "603.00",
+      "confidence": 0.332
+    },
+    {
+      "name": "STORE;: 40225409.",
+      "price": "40225409.00",
+      "confidence": 0.453
+    },
+    {
+      "name": "603-",
+      "price": "603.00",
+      "confidence": 0.955
+    },
+    {
+      "name": "000048898048;",
+      "price": "48898048.00",
+      "confidence": 0.978
+    },
+    {
+      "name": "Cs0013132'",
+      "price": "13132.00",
+      "confidence": 0.451
+    },
+    {
+      "name": "04/12/17 ` {5;06' PHi",
+      "price": "4.00",
+      "confidence": 0.392
+    },
+    {
+      "name": "14\": MINI-ROLLER: REFILL",
+      "price": "14.00",
+      "confidence": 0.5
+    },
+    {
+      "name": "'5,30-SR",
+      "price": "5.30",
+      "confidence": 0.441
+    },
+    {
+      "name": "2.",
+      "price": "2.65",
+      "confidence": 0.601
+    },
+    {
+      "name": "24\"X1e\" : ROLLERPAINT HANDLE",
+      "price": "24.00",
+      "confidence": 0.357
+    },
+    {
+      "name": "'6.36 SR_",
+      "price": "6.36",
+      "confidence": 0.459
+    },
+    {
+      "name": "3.",
+      "price": "3.48",
+      "confidence": 0.554
+    },
+    {
+      "name": "33.SURT; BLack; 'OXIDE PAINT\"",
+      "price": "33.00",
+      "confidence": 0.225
+    },
+    {
+      "name": "30:,74,SR",
+      "price": "30.00",
+      "confidence": 0.511
+    },
+    {
+      "name": "30.7400=",
+      "price": "30.74",
+      "confidence": 0.658
+    },
+    {
+      "name": "40.'00:",
+      "price": "40.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "2.40'",
+      "price": "2.40",
+      "confidence": 0.707
+    },
+    {
+      "name": "42.40'",
+      "price": "42.40",
+      "confidence": 0.645
+    },
+    {
+      "name": "42.40'",
+      "price": "42.40",
+      "confidence": 0.74
+    },
+    {
+      "name": "Item",
+      "price": "40.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "40; 00:",
+      "price": "40.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "2..40=",
+      "price": "2.00",
+      "confidence": 0.531
+    },
+    {
+      "name": "SRE6z:",
+      "price": "6.00",
+      "confidence": 0.141
+    }
+  ],
+  "total_amount": {
+    "value": "40.00",
+    "confidence": 0.196
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663272.jpg",
+    "raw_line_count": 53
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

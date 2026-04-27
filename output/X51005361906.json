@@ -1,0 +1,236 @@
+{
+  "store_name": {
+    "value": "TEq HENG STATIONERY & BQOKS",
+    "confidence": 0.421
+  },
+  "date": {
+    "value": "2026-04-07",
+    "confidence": 0.212
+  },
+  "items": [
+    {
+      "name": "(0orosi0J7.M)",
+      "price": "0.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "JALAN BESAR As600 BATAMG AENJUNTAf",
+      "price": "600.00",
+      "confidence": 0.108
+    },
+    {
+      "name": "No).53,",
+      "price": "53.00",
+      "confidence": 0.492
+    },
+    {
+      "name": "0J.3?7,1",
+      "price": "0.00",
+      "confidence": 0.062
+    },
+    {
+      "name": "0.327)",
+      "price": "0.32",
+      "confidence": 0.409
+    },
+    {
+      "name": "Item",
+      "price": "689.00",
+      "confidence": 0.44
+    },
+    {
+      "name": "Item",
+      "price": "13856.00",
+      "confidence": 0.986
+    },
+    {
+      "name": "SIn1ITEIL IEET)XA ENVQICEE",
+      "price": "1.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "27/01/",
+      "price": "27.00",
+      "confidence": 0.864
+    },
+    {
+      "name": "CS1801/",
+      "price": "1801.00",
+      "confidence": 0.945
+    },
+    {
+      "name": "Item",
+      "price": "3.96",
+      "confidence": 0.781
+    },
+    {
+      "name": "Item",
+      "price": "3.80",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "4.09",
+      "confidence": 0.444
+    },
+    {
+      "name": "Item",
+      "price": "1335.00",
+      "confidence": 0.387
+    },
+    {
+      "name": "DOUbLE SIDE FOAM TAPE 18mM",
+      "price": "18.00",
+      "confidence": 0.305
+    },
+    {
+      "name": "Item",
+      "price": "13.00",
+      "confidence": 0.561
+    },
+    {
+      "name": "Item",
+      "price": "4.96",
+      "confidence": 0.833
+    },
+    {
+      "name": "Item",
+      "price": "2.74",
+      "confidence": 0.95
+    },
+    {
+      "name": "Item",
+      "price": "9557950605126.00",
+      "confidence": 0.81
+    },
+    {
+      "name": "Item",
+      "price": "200.00",
+      "confidence": 0.598
+    },
+    {
+      "name": "5.20 .",
+      "price": "5.20",
+      "confidence": 0.742
+    },
+    {
+      "name": "Item",
+      "price": "5.47",
+      "confidence": 0.71
+    },
+    {
+      "name": "Item",
+      "price": "4.96",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "9557369315029.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "EAGLE F4 200 FOOLSCAP BOOK",
+      "price": "4.00",
+      "confidence": 0.672
+    },
+    {
+      "name": "Item",
+      "price": "3.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "4.09",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "3.96",
+      "confidence": 0.714
+    },
+    {
+      "name": "Item",
+      "price": "9557369305006.00",
+      "confidence": 0.929
+    },
+    {
+      "name": "EAGLE F4 120 NUMBERING FOOLSCAP",
+      "price": "4.00",
+      "confidence": 0.716
+    },
+    {
+      "name": "Item",
+      "price": "25.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "25",
+      "price": "25.00",
+      "confidence": 0.887
+    },
+    {
+      "name": "Item",
+      "price": "1.55",
+      "confidence": 0.545
+    },
+    {
+      "name": "Item",
+      "price": "0.02",
+      "confidence": 0.72
+    },
+    {
+      "name": "Item",
+      "price": "27.35",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "27.35",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "1.55",
+      "confidence": 0.784
+    },
+    {
+      "name": "Item",
+      "price": "25.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.369
+    },
+    {
+      "name": "Item",
+      "price": "1.55",
+      "confidence": 0.981
+    },
+    {
+      "name": "Item",
+      "price": "25.80",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361906.jpg",
+    "raw_line_count": 80
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

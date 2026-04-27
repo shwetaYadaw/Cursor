@@ -1,0 +1,205 @@
+{
+  "store_name": {
+    "value": "AL MENDIS-IHE MINES",
+    "confidence": 0.888
+  },
+  "date": {
+    "value": "0107-04-26",
+    "confidence": 0.459
+  },
+  "items": [
+    {
+      "name": "3 1",
+      "price": "3.00",
+      "confidence": 0.344
+    },
+    {
+      "name": "(1168272-U)",
+      "price": "1168272.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "hog-",
+      "price": "107.00",
+      "confidence": 0.259
+    },
+    {
+      "name": "Item",
+      "price": "43300.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "001685499904 )",
+      "price": "1685499904.00",
+      "confidence": 0.606
+    },
+    {
+      "name": "Table",
+      "price": "23.00",
+      "confidence": 0.916
+    },
+    {
+      "name": "Order# :",
+      "price": "116455.00",
+      "confidence": 0.782
+    },
+    {
+      "name": "Bj ) l#; VO01 -",
+      "price": "1.00",
+      "confidence": 0.424
+    },
+    {
+      "name": "Pax(s) :",
+      "price": "2.00",
+      "confidence": 0.916
+    },
+    {
+      "name": "21-03-2018 13:29:",
+      "price": "21.00",
+      "confidence": 0.702
+    },
+    {
+      "name": "180321 142900_515592_hjch691918+",
+      "price": "180321.00",
+      "confidence": 0.305
+    },
+    {
+      "name": "w IS",
+      "price": "1.00",
+      "confidence": 0.363
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "22 ,",
+      "price": "22.00",
+      "confidence": 0.901
+    },
+    {
+      "name": "Item",
+      "price": "22.50",
+      "confidence": 0.798
+    },
+    {
+      "name": "5 ,",
+      "price": "5.00",
+      "confidence": 0.447
+    },
+    {
+      "name": "Item",
+      "price": "5.90",
+      "confidence": 0.937
+    },
+    {
+      "name": "1 X",
+      "price": "1.00",
+      "confidence": 0.571
+    },
+    {
+      "name": "Item",
+      "price": "12.90",
+      "confidence": 0.698
+    },
+    {
+      "name": "Item",
+      "price": "12.90",
+      "confidence": 0.985
+    },
+    {
+      "name": "1X",
+      "price": "1.00",
+      "confidence": 0.896
+    },
+    {
+      "name": "Item",
+      "price": "41.30",
+      "confidence": 0.957
+    },
+    {
+      "name": "Charge (108) :",
+      "price": "108.00",
+      "confidence": 0.589
+    },
+    {
+      "name": "4 ,",
+      "price": "4.00",
+      "confidence": 0.601
+    },
+    {
+      "name": "Item",
+      "price": "2.73",
+      "confidence": 0.811
+    },
+    {
+      "name": "48.",
+      "price": "48.00",
+      "confidence": 0.588
+    },
+    {
+      "name": "~",
+      "price": "0.01",
+      "confidence": 0.579
+    },
+    {
+      "name": "Item",
+      "price": "48.15",
+      "confidence": 0.931
+    },
+    {
+      "name": "Closed;",
+      "price": "11.00",
+      "confidence": 0.477
+    },
+    {
+      "name": "14:29;",
+      "price": "14.00",
+      "confidence": 0.562
+    },
+    {
+      "name": "21-03-",
+      "price": "21.00",
+      "confidence": 0.86
+    },
+    {
+      "name": "50 .",
+      "price": "50.00",
+      "confidence": 0.79
+    },
+    {
+      "name": "Item",
+      "price": "1.85",
+      "confidence": 0.983
+    },
+    {
+      "name": "(@ 6x)",
+      "price": "6.00",
+      "confidence": 0.387
+    },
+    {
+      "name": "Item",
+      "price": "45.43",
+      "confidence": 0.633
+    },
+    {
+      "name": "Item",
+      "price": "2.73",
+      "confidence": 0.988
+    }
+  ],
+  "total_amount": {
+    "value": "45.43",
+    "confidence": 0.683
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663298.jpg",
+    "raw_line_count": 77
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

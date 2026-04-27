@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "TEW Heng staTI@NERy '& Bodks",
+    "confidence": 0.14
+  },
+  "date": {
+    "value": "9401-03-26",
+    "confidence": 0.285
+  },
+  "items": [
+    {
+      "name": "j0p1451637-N",
+      "price": "0.00",
+      "confidence": 0.347
+    },
+    {
+      "name": "NO:. 53NALAN BESAR,45600 BATANG DERJUNTAL:",
+      "price": "53.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "EAX; 03.3271 9401,",
+      "price": "3.32",
+      "confidence": 0.085
+    },
+    {
+      "name": "TEL ; 03*27)",
+      "price": "3.00",
+      "confidence": 0.506
+    },
+    {
+      "name": "'Gsi No;:;",
+      "price": "689913856.00",
+      "confidence": 0.396
+    },
+    {
+      "name": "Date : 17/01/20.1.",
+      "price": "17.00",
+      "confidence": 0.528
+    },
+    {
+      "name": "Reccipt No.: 'CS1801/",
+      "price": "1801.00",
+      "confidence": 0.503
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.963
+    },
+    {
+      "name": "9555017370017-",
+      "price": "9555017370017.00",
+      "confidence": 0.479
+    },
+    {
+      "name": "28.00:",
+      "price": "28.00",
+      "confidence": 0.98
+    },
+    {
+      "name": "Item",
+      "price": "74.00",
+      "confidence": 0.783
+    },
+    {
+      "name": "26;00 #",
+      "price": "26.00",
+      "confidence": 0.47
+    },
+    {
+      "name": "LION FILE; 220*307 LAMINATING FILM",
+      "price": "220.00",
+      "confidence": 0.699
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "Item",
+      "price": "26.00",
+      "confidence": 0.749
+    },
+    {
+      "name": "Item",
+      "price": "1.56",
+      "confidence": 0.979
+    },
+    {
+      "name": "~O.",
+      "price": "1.00",
+      "confidence": 0.628
+    },
+    {
+      "name": "'",
+      "price": "27.55",
+      "confidence": 0.625
+    },
+    {
+      "name": "Item",
+      "price": "12756.00",
+      "confidence": 0.922
+    },
+    {
+      "name": "17 'JAN 2Q",
+      "price": "17.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "Item",
+      "price": "26.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "6,00:",
+      "price": "6.00",
+      "confidence": 0.698
+    },
+    {
+      "name": "Item",
+      "price": "1.56",
+      "confidence": 0.606
+    },
+    {
+      "name": "Item",
+      "price": "56.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "26.00",
+      "confidence": 0.976
+    }
+  ],
+  "total_amount": {
+    "value": "26.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361897.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

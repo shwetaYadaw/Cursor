@@ -1,0 +1,156 @@
+{
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GiN KEE",
+    "confidence": 0.659
+  },
+  "date": {
+    "value": "0290-04-26",
+    "confidence": 0.369
+  },
+  "items": [
+    {
+      "name": "31.2.12 0f",
+      "price": "31.00",
+      "confidence": 0.266
+    },
+    {
+      "name": "i81109-A)i;_",
+      "price": "81109.00",
+      "confidence": 0.105
+    },
+    {
+      "name": "No 290,} JALAN AIR PANAs;",
+      "price": "290.00",
+      "confidence": 0.169
+    },
+    {
+      "name": "'53200,KUALA LUMPUR::",
+      "price": "53200.00",
+      "confidence": 0.634
+    },
+    {
+      "name": "TEL ;.03*",
+      "price": "3.00",
+      "confidence": 0.408
+    },
+    {
+      "name": "'",
+      "price": "750673920.00",
+      "confidence": 0.922
+    },
+    {
+      "name": "Date; : 02/12/",
+      "price": "2.00",
+      "confidence": 0.497
+    },
+    {
+      "name": "CS0001.1926:_",
+      "price": "1.19",
+      "confidence": 0.366
+    },
+    {
+      "name": "Tlme: '08*",
+      "price": "8.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "29,68:",
+      "price": "29.68",
+      "confidence": 0.888
+    },
+    {
+      "name": "29+68'",
+      "price": "29.00",
+      "confidence": 0.576
+    },
+    {
+      "name": "Item",
+      "price": "3122.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "105Mmis: CUTTING Dise",
+      "price": "105.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "(W",
+      "price": "33.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "Item",
+      "price": "7291681.00",
+      "confidence": 0.365
+    },
+    {
+      "name": "~",
+      "price": "28.00",
+      "confidence": 0.618
+    },
+    {
+      "name": "0,00.",
+      "price": "0.00",
+      "confidence": 0.83
+    },
+    {
+      "name": "34168:",
+      "price": "34168.00",
+      "confidence": 0.334
+    },
+    {
+      "name": "Item",
+      "price": "79.68",
+      "confidence": 0.53
+    },
+    {
+      "name": "29168;",
+      "price": "29168.00",
+      "confidence": 0.541
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.628
+    },
+    {
+      "name": "1,68;",
+      "price": "1.68",
+      "confidence": 0.895
+    },
+    {
+      "name": "28,00:",
+      "price": "28.00",
+      "confidence": 0.447
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.60",
+      "confidence": 0.304
+    },
+    {
+      "name": "20100;",
+      "price": "20100.00",
+      "confidence": 0.644
+    }
+  ],
+  "total_amount": {
+    "value": "20100.00",
+    "confidence": 0.694
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663277.jpg",
+    "raw_line_count": 58
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

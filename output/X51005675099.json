@@ -1,0 +1,200 @@
+{
+  "store_name": {
+    "value": "Super Terminal Scn Bhd",
+    "confidence": 0.624
+  },
+  "date": {
+    "value": "2001-03-08",
+    "confidence": 0.457
+  },
+  "items": [
+    {
+      "name": "3 V8",
+      "price": "3.00",
+      "confidence": 0.257
+    },
+    {
+      "name": "(1150024-H)",
+      "price": "1150024.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "No..18 & 19, Taman",
+      "price": "18.00",
+      "confidence": 0.409
+    },
+    {
+      "name": "52100 Kuala Lumpur",
+      "price": "52100.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "+603-",
+      "price": "603.00",
+      "confidence": 0.839
+    },
+    {
+      "name": "'GST ID No:",
+      "price": "180269056.00",
+      "confidence": 0.867
+    },
+    {
+      "name": "1, LED 11 SIGNAL",
+      "price": "1.00",
+      "confidence": 0.783
+    },
+    {
+      "name": "1X",
+      "price": "1.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "58.30",
+      "confidence": 0.906
+    },
+    {
+      "name": "2. KZ SIGNAL CONDENSOR (KOZI) 12V",
+      "price": "2.00",
+      "confidence": 0.705
+    },
+    {
+      "name": "(MODEL:SC12O1)(MT)",
+      "price": "12.00",
+      "confidence": 0.691
+    },
+    {
+      "name": "Item",
+      "price": "19.08",
+      "confidence": 0.997
+    },
+    {
+      "name": "1.X",
+      "price": "1.00",
+      "confidence": 0.746
+    },
+    {
+      "name": "3. YANLUBE (SEMI) MOTOR OIL",
+      "price": "3.00",
+      "confidence": 0.915
+    },
+    {
+      "name": "Item",
+      "price": "31.80",
+      "confidence": 0.57
+    },
+    {
+      "name": "Item",
+      "price": "30.00",
+      "confidence": 0.446
+    },
+    {
+      "name": "43 OIL FILTER iC",
+      "price": "43.00",
+      "confidence": 0.485
+    },
+    {
+      "name": "ix",
+      "price": "13.00",
+      "confidence": 0.576
+    },
+    {
+      "name": "Item",
+      "price": "13.78",
+      "confidence": 0.999
+    },
+    {
+      "name": "5; BULE SIGNAL 1218 RYZ G18.",
+      "price": "5.00",
+      "confidence": 0.388
+    },
+    {
+      "name": "1X",
+      "price": "1.00",
+      "confidence": 0.988
+    },
+    {
+      "name": "Item",
+      "price": "3.18",
+      "confidence": 0.999
+    },
+    {
+      "name": "6. NUMBER PLASTIC",
+      "price": "6.00",
+      "confidence": 0.894
+    },
+    {
+      "name": "6X",
+      "price": "6.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "6.36",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "132.50",
+      "confidence": 0.822
+    },
+    {
+      "name": "Item",
+      "price": "132.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.577
+    },
+    {
+      "name": "Item",
+      "price": "74.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.967
+    },
+    {
+      "name": "Item",
+      "price": "125.00",
+      "confidence": 0.981
+    },
+    {
+      "name": "7.50_",
+      "price": "7.50",
+      "confidence": 0.993
+    },
+    {
+      "name": "3-",
+      "price": "3.00",
+      "confidence": 0.413
+    },
+    {
+      "name": "CS-1801-00883Date",
+      "price": "1801.00",
+      "confidence": 0.85
+    },
+    {
+      "name": "20/01/",
+      "price": "20.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.86
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005675099.jpg",
+    "raw_line_count": 55
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

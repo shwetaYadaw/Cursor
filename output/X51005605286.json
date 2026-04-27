@@ -1,0 +1,146 @@
+{
+  "store_name": {
+    "value": "AEON CO . (M) BHD",
+    "confidence": 0.57
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.578
+  },
+  "items": [
+    {
+      "name": "(126926-H)",
+      "price": "126926.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "3RD FLR, AEON TAMAN MALURI   SC",
+      "price": "3.00",
+      "confidence": 0.378
+    },
+    {
+      "name": "55100 KUALA  LUMPUR",
+      "price": "55100.00",
+      "confidence": 0.78
+    },
+    {
+      "name": "0020",
+      "price": "20.00",
+      "confidence": 0.98
+    },
+    {
+      "name": "MON-SUH; 1000 HRS",
+      "price": "1000.00",
+      "confidence": 0.523
+    },
+    {
+      "name": "2200 HRS",
+      "price": "2200.00",
+      "confidence": 0.674
+    },
+    {
+      "name": "00000819090",
+      "price": "819090.00",
+      "confidence": 0.619
+    },
+    {
+      "name": "5 , 9OSR",
+      "price": "5.00",
+      "confidence": 0.619
+    },
+    {
+      "name": "Item",
+      "price": "5.90",
+      "confidence": 0.956
+    },
+    {
+      "name": "Item",
+      "price": "5.90",
+      "confidence": 0.968
+    },
+    {
+      "name": "5 ,",
+      "price": "5.00",
+      "confidence": 0.275
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.969
+    },
+    {
+      "name": "Item",
+      "price": "4.10",
+      "confidence": 0.968
+    },
+    {
+      "name": "Invoice No:",
+      "price": "2018020951320023808.00",
+      "confidence": 0.439
+    },
+    {
+      "name": "SR # 6X",
+      "price": "6.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "Item",
+      "price": "0.33",
+      "confidence": 0.478
+    },
+    {
+      "name": "Item",
+      "price": "5.57",
+      "confidence": 0.528
+    },
+    {
+      "name": "Item",
+      "price": "5.57",
+      "confidence": 0.878
+    },
+    {
+      "name": "Item",
+      "price": "0.33",
+      "confidence": 0.99
+    },
+    {
+      "name": "09/02/2018 12;",
+      "price": "9.00",
+      "confidence": 0.738
+    },
+    {
+      "name": "5132 002",
+      "price": "5132.00",
+      "confidence": 0.374
+    },
+    {
+      "name": "0301371  NORSHAM  BINTI   AHAMED SHA",
+      "price": "301371.00",
+      "confidence": 0.408
+    },
+    {
+      "name": "TEL 1-300-80-AEQN  (2366)",
+      "price": "1.00",
+      "confidence": 0.637
+    },
+    {
+      "name": "Bo 0 h",
+      "price": "0.00",
+      "confidence": 0.311
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.687
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605286.jpg",
+    "raw_line_count": 47
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

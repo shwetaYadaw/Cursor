@@ -1,0 +1,293 @@
+{
+  "store_name": {
+    "value": "F&P PHARMACY",
+    "confidence": 0.733
+  },
+  "date": {
+    "value": "2026-10-06",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "3-",
+      "price": "3.00",
+      "confidence": 0.904
+    },
+    {
+      "name": "(002309592-P)",
+      "price": "2309592.00",
+      "confidence": 0.958
+    },
+    {
+      "name": "NO.20.GROUJNDFLOOR_",
+      "price": "20.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "JAlAN BS 10/",
+      "price": "10.00",
+      "confidence": 0.893
+    },
+    {
+      "name": "SEKSYEN #0 43J00 SERi KI:MBANGAN.",
+      "price": "0.00",
+      "confidence": 0.32
+    },
+    {
+      "name": "03-",
+      "price": "3.00",
+      "confidence": 0.852
+    },
+    {
+      "name": "(O,",
+      "price": "880666112.00",
+      "confidence": 0.194
+    },
+    {
+      "name": "CSO",
+      "price": "110240.00",
+      "confidence": 0.663
+    },
+    {
+      "name": "02/03/",
+      "price": "2.00",
+      "confidence": 0.918
+    },
+    {
+      "name": "16.",
+      "price": "16.46",
+      "confidence": 0.765
+    },
+    {
+      "name": "9x",
+      "price": "9.00",
+      "confidence": 0.434
+    },
+    {
+      "name": "Item",
+      "price": "955780210624.00",
+      "confidence": 0.404
+    },
+    {
+      "name": "Item",
+      "price": "6.38",
+      "confidence": 0.031
+    },
+    {
+      "name": "6.nQ",
+      "price": "6.00",
+      "confidence": 0.4
+    },
+    {
+      "name": "HOMECARE GASCOAL 50MC",
+      "price": "50.00",
+      "confidence": 0.463
+    },
+    {
+      "name": "Item",
+      "price": "1486.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "6 QO",
+      "price": "6.00",
+      "confidence": 0.517
+    },
+    {
+      "name": "0j",
+      "price": "0.00",
+      "confidence": 0.208
+    },
+    {
+      "name": "0q",
+      "price": "0.00",
+      "confidence": 0.267
+    },
+    {
+      "name": "NAPROXEN NA 275 MG",
+      "price": "275.00",
+      "confidence": 0.814
+    },
+    {
+      "name": "055782/40003:",
+      "price": "55782.00",
+      "confidence": 0.707
+    },
+    {
+      "name": "Item",
+      "price": "30.00",
+      "confidence": 0.883
+    },
+    {
+      "name": "3i)",
+      "price": "3.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "Item",
+      "price": "30.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "OTO1 30 MI.",
+      "price": "1.00",
+      "confidence": 0.148
+    },
+    {
+      "name": "Item",
+      "price": "1014.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "3",
+      "price": "3.00",
+      "confidence": 0.321
+    },
+    {
+      "name": "3",
+      "price": "3.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "3",
+      "price": "3.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "Item",
+      "price": "1155.00",
+      "confidence": 0.31
+    },
+    {
+      "name": "6",
+      "price": "6.00",
+      "confidence": 0.213
+    },
+    {
+      "name": "6",
+      "price": "6.00",
+      "confidence": 0.757
+    },
+    {
+      "name": "Cj",
+      "price": "50.00",
+      "confidence": 0.343
+    },
+    {
+      "name": "PMS GAIJZE DAFIQAGE 5cM ^ 4M",
+      "price": "5.00",
+      "confidence": 0.165
+    },
+    {
+      "name": "05506",
+      "price": "5506.00",
+      "confidence": 0.667
+    },
+    {
+      "name": "5",
+      "price": "5.00",
+      "confidence": 0.895
+    },
+    {
+      "name": "5",
+      "price": "5.00",
+      "confidence": 0.755
+    },
+    {
+      "name": "5",
+      "price": "5.00",
+      "confidence": 0.7
+    },
+    {
+      "name": "DETIOL b0 Ml",
+      "price": "0.00",
+      "confidence": 0.185
+    },
+    {
+      "name": "'31 90'",
+      "price": "31.00",
+      "confidence": 0.445
+    },
+    {
+      "name": "Item",
+      "price": "30.68",
+      "confidence": 0.989
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.555
+    },
+    {
+      "name": "1",
+      "price": "1.00",
+      "confidence": 0.565
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "Item",
+      "price": "31.90",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.602
+    },
+    {
+      "name": "Item",
+      "price": "18.10",
+      "confidence": 0.496
+    },
+    {
+      "name": "GS1 SUMMARY",
+      "price": "1.00",
+      "confidence": 0.454
+    },
+    {
+      "name": "2() '",
+      "price": "2.00",
+      "confidence": 0.846
+    },
+    {
+      "name": "Item",
+      "price": "1.22",
+      "confidence": 0.755
+    },
+    {
+      "name": "10",
+      "price": "10.00",
+      "confidence": 0.805
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.941
+    },
+    {
+      "name": "Item",
+      "price": "30.68",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.22",
+      "confidence": 0.889
+    }
+  ],
+  "total_amount": {
+    "value": "30.68",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005365187.jpg",
+    "raw_line_count": 104
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

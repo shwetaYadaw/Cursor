@@ -1,0 +1,198 @@
+{
+  "store_name": {
+    "value": "wsvivopac,com",
+    "confidence": 0.7
+  },
+  "date": {
+    "value": "2017-09-13",
+    "confidence": 0.742
+  },
+  "items": [
+    {
+      "name": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+      "price": "1070687.00",
+      "confidence": 0.789
+    },
+    {
+      "name": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+      "price": "14.00",
+      "confidence": 0.789
+    },
+    {
+      "name": "TEL;03-",
+      "price": "3.00",
+      "confidence": 0.8
+    },
+    {
+      "name": "FAX: 03-",
+      "price": "3.00",
+      "confidence": 0.665
+    },
+    {
+      "name": "GST REG:",
+      "price": "565805056.00",
+      "confidence": 0.772
+    },
+    {
+      "name": "CS",
+      "price": "1567459.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "'13/09/2017 01;13,09 PM",
+      "price": "13.00",
+      "confidence": 0.542
+    },
+    {
+      "name": "To",
+      "price": "1.00",
+      "confidence": 0.179
+    },
+    {
+      "name": "Stretch Film (10Ommx12om)",
+      "price": "10.00",
+      "confidence": 0.463
+    },
+    {
+      "name": "1.00 ROLL",
+      "price": "1.00",
+      "confidence": 0.966
+    },
+    {
+      "name": "4.",
+      "price": "4.50",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "4.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "16x26 0.04mm",
+      "price": "16.00",
+      "confidence": 0.699
+    },
+    {
+      "name": "1,00 PKT",
+      "price": "1.00",
+      "confidence": 0.629
+    },
+    {
+      "name": "15.",
+      "price": "15.00",
+      "confidence": 0.464
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "14x20 0.04mm",
+      "price": "14.00",
+      "confidence": 0.411
+    },
+    {
+      "name": "2,00 PKT",
+      "price": "2.00",
+      "confidence": 0.968
+    },
+    {
+      "name": "15.",
+      "price": "15.00",
+      "confidence": 0.957
+    },
+    {
+      "name": "Item",
+      "price": "30.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Item",
+      "price": "49.50",
+      "confidence": 0.999
+    },
+    {
+      "name": "GST 6%",
+      "price": "6.00",
+      "confidence": 0.818
+    },
+    {
+      "name": "Item",
+      "price": "2.97",
+      "confidence": 1.0
+    },
+    {
+      "name": "-",
+      "price": "0.02",
+      "confidence": 0.506
+    },
+    {
+      "name": "Item",
+      "price": "52.45",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "53.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.55",
+      "confidence": 0.883
+    },
+    {
+      "name": "6 %",
+      "price": "6.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "49.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2.97",
+      "confidence": 0.47
+    },
+    {
+      "name": "1, The origlnal recelpt must be presented",
+      "price": "1.00",
+      "confidence": 0.757
+    },
+    {
+      "name": "2,",
+      "price": "2.00",
+      "confidence": 0.941
+    },
+    {
+      "name": "2; In good condition and In it's origlnal pakcing",
+      "price": "2.00",
+      "confidence": 0.747
+    }
+  ],
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.878
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568895.jpg",
+    "raw_line_count": 70
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

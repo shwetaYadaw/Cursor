@@ -1,0 +1,275 @@
+{
+  "store_name": {
+    "value": "BENS INDEPENDENT GROCER SDN:",
+    "confidence": 0.834
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.574
+  },
+  "items": [
+    {
+      "name": "3 OC",
+      "price": "3.00",
+      "confidence": 0.374
+    },
+    {
+      "name": "(913144-A)",
+      "price": "913144.00",
+      "confidence": 0.959
+    },
+    {
+      "name": "Lot 6_",
+      "price": "6.00",
+      "confidence": 0.518
+    },
+    {
+      "name": "50490,",
+      "price": "50490.00",
+      "confidence": 0.756
+    },
+    {
+      "name": "T: 03-2093",
+      "price": "3.00",
+      "confidence": 0.935
+    },
+    {
+      "name": "F: 03-2093",
+      "price": "3.00",
+      "confidence": 0.665
+    },
+    {
+      "name": "(GST REG NO 000243941376)",
+      "price": "243941376.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "BATO",
+      "price": "1201803080169.00",
+      "confidence": 0.788
+    },
+    {
+      "name": "08/03/",
+      "price": "8.00",
+      "confidence": 0.707
+    },
+    {
+      "name": "18;",
+      "price": "18.00",
+      "confidence": 0.719
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "7,90*",
+      "price": "7.90",
+      "confidence": 0.975
+    },
+    {
+      "name": "Item",
+      "price": "8809069300708.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "23.70",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "9556040440548.00",
+      "confidence": 0.836
+    },
+    {
+      "name": "19.90*",
+      "price": "19.90",
+      "confidence": 0.995
+    },
+    {
+      "name": "19,90",
+      "price": "19.90",
+      "confidence": 0.453
+    },
+    {
+      "name": "kfruit Peeled 400g",
+      "price": "400.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.958
+    },
+    {
+      "name": "Item",
+      "price": "1430018201.00",
+      "confidence": 0.744
+    },
+    {
+      "name": "8.90*",
+      "price": "8.90",
+      "confidence": 0.641
+    },
+    {
+      "name": "Item",
+      "price": "26.70",
+      "confidence": 0.883
+    },
+    {
+      "name": "Nestle Bllss Yog Drink Strawberry 700g",
+      "price": "700.00",
+      "confidence": 0.896
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.254
+    },
+    {
+      "name": "5.80\"",
+      "price": "5.80",
+      "confidence": 0.621
+    },
+    {
+      "name": "Item",
+      "price": "5.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "9556001030290.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Vitagen Assorted Sxl2Sml",
+      "price": "2.00",
+      "confidence": 0.831
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.937
+    },
+    {
+      "name": "4.90*",
+      "price": "4.90",
+      "confidence": 0.654
+    },
+    {
+      "name": "Item",
+      "price": "4.90",
+      "confidence": 0.807
+    },
+    {
+      "name": "Item",
+      "price": "9557305000118.00",
+      "confidence": 0.667
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.976
+    },
+    {
+      "name": "Item",
+      "price": "81.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "o.",
+      "price": "0.00",
+      "confidence": 0.481
+    },
+    {
+      "name": "Item",
+      "price": "81.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.756
+    },
+    {
+      "name": "Item",
+      "price": "81.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Pmpc (debit) 0012 App:",
+      "price": "12.00",
+      "confidence": 0.868
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.6
+    },
+    {
+      "name": "6%/",
+      "price": "6.00",
+      "confidence": 0.758
+    },
+    {
+      "name": "Item",
+      "price": "28.86",
+      "confidence": 0.689
+    },
+    {
+      "name": "1.74'",
+      "price": "1.74",
+      "confidence": 0.903
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "Item",
+      "price": "50.40",
+      "confidence": 0.999
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.035
+    },
+    {
+      "name": "Item",
+      "price": "80169.00",
+      "confidence": 0.774
+    },
+    {
+      "name": "EAT0120108-",
+      "price": "120108.00",
+      "confidence": 0.077
+    }
+  ],
+  "total_amount": {
+    "value": "120108.00",
+    "confidence": 0.127
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005444041.jpg",
+    "raw_line_count": 80
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

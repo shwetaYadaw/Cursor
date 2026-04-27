@@ -1,0 +1,123 @@
+{
+  "store_name": {
+    "value": "FY",
+    "confidence": 0.935
+  },
+  "date": {
+    "value": "2042-04-26",
+    "confidence": 0.727
+  },
+  "items": [
+    {
+      "name": "002065464-X",
+      "price": "2065464.00",
+      "confidence": 0.846
+    },
+    {
+      "name": "No: 42-",
+      "price": "42.00",
+      "confidence": 0.527
+    },
+    {
+      "name": "JALAN PDS 14/",
+      "price": "14.00",
+      "confidence": 0.283
+    },
+    {
+      "name": "43J00 SERI KEMBANGAN,",
+      "price": "43.00",
+      "confidence": 0.665
+    },
+    {
+      "name": "TEL: 03-89433143 FAX: (G-",
+      "price": "3.00",
+      "confidence": 0.444
+    },
+    {
+      "name": "GST No:",
+      "price": "1663156224.00",
+      "confidence": 0.324
+    },
+    {
+      "name": "C50o031383  DATE",
+      "price": "50.00",
+      "confidence": 0.54
+    },
+    {
+      "name": "07/12/",
+      "price": "7.00",
+      "confidence": 0.914
+    },
+    {
+      "name": "16*18:",
+      "price": "16.00",
+      "confidence": 0.213
+    },
+    {
+      "name": "Item",
+      "price": "13451.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "10. O",
+      "price": "10.00",
+      "confidence": 0.303
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.646
+    },
+    {
+      "name": "Item",
+      "price": "9.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.848
+    },
+    {
+      "name": "Item",
+      "price": "88.00",
+      "confidence": 0.955
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.575
+    },
+    {
+      "name": "Item",
+      "price": "9.43",
+      "confidence": 0.913
+    },
+    {
+      "name": "Item",
+      "price": "0.57",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "0.53",
+      "confidence": 0.343
+    }
+  ],
+  "total_amount": {
+    "value": "9.43",
+    "confidence": 0.963
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005577191.jpg",
+    "raw_line_count": 53
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "store_name": {
+    "value": "ADVANCO COMPANY",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0183-12-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "725186-V",
+      "price": "725186.00",
+      "confidence": 0.986
+    },
+    {
+      "name": "NO 183, Jalan Wangsa Delima 12,",
+      "price": "183.00",
+      "confidence": 0.864
+    },
+    {
+      "name": "53300 Kuala Lumpur",
+      "price": "53300.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "03-",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1658445824.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "398313.00",
+      "confidence": 0.732
+    },
+    {
+      "name": "23/03/2018 3.",
+      "price": "23.00",
+      "confidence": 0.512
+    },
+    {
+      "name": "M2-",
+      "price": "2.00",
+      "confidence": 0.246
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "FUJI XEROX EVERYDAY A4 7OGSM :",
+      "price": "4.00",
+      "confidence": 0.935
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "27499.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "11.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "55.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "S",
+      "price": "0.20",
+      "confidence": 0.787
+    },
+    {
+      "name": "-",
+      "price": "1.00",
+      "confidence": 0.422
+    },
+    {
+      "name": "CANON PG47BK E40o BLACK FINE",
+      "price": "47.00",
+      "confidence": 0.52
+    },
+    {
+      "name": "Item",
+      "price": "27736.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "29.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "29.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "84.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Disc $.",
+      "price": "20.00",
+      "confidence": 0.864
+    },
+    {
+      "name": "X",
+      "price": "5.00",
+      "confidence": 0.804
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.865
+    },
+    {
+      "name": "Item",
+      "price": "83.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "85.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "78.30",
+      "confidence": 0.7
+    },
+    {
+      "name": "Item",
+      "price": "4.70",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "83.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "78.30",
+      "confidence": 0.622
+    },
+    {
+      "name": "Item",
+      "price": "4.70",
+      "confidence": 0.528
+    },
+    {
+      "name": "Item",
+      "price": "83.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "83.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605284.jpg",
+    "raw_line_count": 73
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

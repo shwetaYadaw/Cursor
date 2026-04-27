@@ -1,0 +1,134 @@
+{
+  "store_name": {
+    "value": "POFULAR Book;",
+    "confidence": 0.804
+  },
+  "date": {
+    "value": "0119-08-07",
+    "confidence": 0.749
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.417
+    },
+    {
+      "name": "(Company No. 113823-W)",
+      "price": "113823.00",
+      "confidence": 0.667
+    },
+    {
+      "name": "001492992080)",
+      "price": "1492992080.00",
+      "confidence": 0.624
+    },
+    {
+      "name": "No 8, Jalan 7/119B, Desa Tun Razak",
+      "price": "8.00",
+      "confidence": 0.549
+    },
+    {
+      "name": "S8OC0 Kuala Lumpur",
+      "price": "8.00",
+      "confidence": 0.405
+    },
+    {
+      "name": "05-41424540/",
+      "price": "5.00",
+      "confidence": 0.67
+    },
+    {
+      "name": "07/01/18",
+      "price": "7.00",
+      "confidence": 0.776
+    },
+    {
+      "name": "Slip No.:",
+      "price": "7010385094.00",
+      "confidence": 0.663
+    },
+    {
+      "name": "Trans:",
+      "price": "354810.00",
+      "confidence": 0.52
+    },
+    {
+      "name": "78g P.Copy 450'",
+      "price": "78.00",
+      "confidence": 0.698
+    },
+    {
+      "name": "Jpic @",
+      "price": "13.69",
+      "confidence": 0.304
+    },
+    {
+      "name": "Item",
+      "price": "41.07",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.904
+    },
+    {
+      "name": "Item",
+      "price": "31.47",
+      "confidence": 1.0
+    },
+    {
+      "name": "~",
+      "price": "0.02",
+      "confidence": 0.94
+    },
+    {
+      "name": "Item",
+      "price": "31.45",
+      "confidence": 0.937
+    },
+    {
+      "name": "~",
+      "price": "0.00",
+      "confidence": 0.425
+    },
+    {
+      "name": "Item",
+      "price": "18.55",
+      "confidence": 0.715
+    },
+    {
+      "name": "@",
+      "price": "57.00",
+      "confidence": 0.266
+    },
+    {
+      "name": "Item",
+      "price": "29.69",
+      "confidence": 0.86
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 0.748
+    },
+    {
+      "name": "~9,&",
+      "price": "9.00",
+      "confidence": 0.811
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005605333.jpg",
+    "raw_line_count": 57
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

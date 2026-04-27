@@ -1,0 +1,129 @@
+{
+  "store_name": {
+    "value": "WandiciaFt & TRILORiNG",
+    "confidence": 0.21
+  },
+  "date": {
+    "value": "2026-04-19",
+    "confidence": 0.912
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "3180303.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "19,JALANKANCIL ,",
+      "price": "19.00",
+      "confidence": 0.712
+    },
+    {
+      "name": "sS100 KUALA LUMPUR",
+      "price": "100.00",
+      "confidence": 0.328
+    },
+    {
+      "name": "Company Reg No. .76495-Wl",
+      "price": "76495.00",
+      "confidence": 0.338
+    },
+    {
+      "name": "GST Rey No. ,",
+      "price": "1948532736.00",
+      "confidence": 0.384
+    },
+    {
+      "name": "Item",
+      "price": "10012.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "20j03/2018",
+      "price": "20.00",
+      "confidence": 0.554
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "17.00",
+      "confidence": 0.74
+    },
+    {
+      "name": "t",
+      "price": "2.10",
+      "confidence": 0.354
+    },
+    {
+      "name": "6.00 BOXS",
+      "price": "6.00",
+      "confidence": 0.606
+    },
+    {
+      "name": "t",
+      "price": "2.00",
+      "confidence": 0.799
+    },
+    {
+      "name": "Item",
+      "price": "96.23",
+      "confidence": 0.593
+    },
+    {
+      "name": "Item",
+      "price": "102.00",
+      "confidence": 0.868
+    },
+    {
+      "name": "Item",
+      "price": "102.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "Item",
+      "price": "102.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.758
+    },
+    {
+      "name": "Item",
+      "price": "5.77",
+      "confidence": 0.968
+    },
+    {
+      "name": "Item",
+      "price": "96.23",
+      "confidence": 0.987
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.516
+    },
+    {
+      "name": "Item",
+      "price": "4444.00",
+      "confidence": 0.502
+    }
+  ],
+  "total_amount": {
+    "value": "0.00",
+    "confidence": 0.978
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005453801.jpg",
+    "raw_line_count": 45
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

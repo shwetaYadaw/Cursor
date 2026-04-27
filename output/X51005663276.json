@@ -1,0 +1,161 @@
+{
+  "store_name": {
+    "value": "ar",
+    "confidence": 0.252
+  },
+  "date": {
+    "value": "2026-04-13",
+    "confidence": 0.344
+  },
+  "items": [
+    {
+      "name": "13J oml'",
+      "price": "13.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "[",
+      "price": "2.00",
+      "confidence": 0.163
+    },
+    {
+      "name": "12-",
+      "price": "12.00",
+      "confidence": 0.113
+    },
+    {
+      "name": "oi:2:",
+      "price": "2.00",
+      "confidence": 0.374
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "81,09-A):",
+      "price": "81.09",
+      "confidence": 0.529
+    },
+    {
+      "name": "No 290; JALAN AIR PANAS;",
+      "price": "290.00",
+      "confidence": 0.308
+    },
+    {
+      "name": "53200,KUALA LUMPUR;",
+      "price": "53200.00",
+      "confidence": 0.491
+    },
+    {
+      "name": "TEL:;03-40210276:",
+      "price": "3.00",
+      "confidence": 0.35
+    },
+    {
+      "name": "Item",
+      "price": "750673920.00",
+      "confidence": 0.938
+    },
+    {
+      "name": "GsT:ID:",
+      "price": "7.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "Date: -02/,12/",
+      "price": "2.00",
+      "confidence": 0.612
+    },
+    {
+      "name": "Cs000.1*",
+      "price": "0.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "Tlme; `17.2100;",
+      "price": "17.21",
+      "confidence": 0.52
+    },
+    {
+      "name": "Item",
+      "price": "42.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "842.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "\"1587:",
+      "price": "1587.00",
+      "confidence": 0.2
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.331
+    },
+    {
+      "name": "O.00\"",
+      "price": "0.00",
+      "confidence": 0.636
+    },
+    {
+      "name": "Item",
+      "price": "0.42",
+      "confidence": 0.816
+    },
+    {
+      "name": "Item",
+      "price": "73421.00",
+      "confidence": 0.067
+    },
+    {
+      "name": "Item",
+      "price": "7842.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "000:",
+      "price": "0.00",
+      "confidence": 0.302
+    },
+    {
+      "name": "{",
+      "price": "3.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "7OO",
+      "price": "7.00",
+      "confidence": 0.381
+    },
+    {
+      "name": "\"0.42)",
+      "price": "0.42",
+      "confidence": 0.488
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.716
+    }
+  ],
+  "total_amount": {
+    "value": "7.00",
+    "confidence": 0.431
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663276.jpg",
+    "raw_line_count": 60
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

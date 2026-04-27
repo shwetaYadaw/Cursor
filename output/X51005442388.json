@@ -1,0 +1,116 @@
+{
+  "store_name": {
+    "value": "CONTENT(}",
+    "confidence": 0.379
+  },
+  "date": {
+    "value": "2026-04-15",
+    "confidence": 0.218
+  },
+  "items": [
+    {
+      "name": "(308C344f",
+      "price": "308.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "15,Jalek FeRAS Xin, RIRNAS",
+      "price": "15.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "81750 MaSA] jOCR",
+      "price": "81750.00",
+      "confidence": 0.191
+    },
+    {
+      "name": "7i/c343.#g",
+      "price": "7.00",
+      "confidence": 0.042
+    },
+    {
+      "name": "GJOCcc",
+      "price": "1423.00",
+      "confidence": 0.184
+    },
+    {
+      "name": "21 %C0\"",
+      "price": "21.00",
+      "confidence": 0.046
+    },
+    {
+      "name": "FH `I.S",
+      "price": "0.00",
+      "confidence": 0.223
+    },
+    {
+      "name": "{",
+      "price": "44.00",
+      "confidence": 0.1
+    },
+    {
+      "name": "PX",
+      "price": "4.90",
+      "confidence": 0.15
+    },
+    {
+      "name": "NV  6 Yc",
+      "price": "6.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "IxL.06 { Jusck }",
+      "price": "6.00",
+      "confidence": 0.089
+    },
+    {
+      "name": "XM",
+      "price": "0.00",
+      "confidence": 0.194
+    },
+    {
+      "name": "1  2",
+      "price": "1.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "'FTEHS",
+      "price": "20.00",
+      "confidence": 0.158
+    },
+    {
+      "name": "Item",
+      "price": "21.60",
+      "confidence": 0.619
+    },
+    {
+      "name": "M;  7J.0)'",
+      "price": "7.00",
+      "confidence": 0.085
+    },
+    {
+      "name": "R .",
+      "price": "20.00",
+      "confidence": 0.523
+    },
+    {
+      "name": "FARRARM, T0 \"cE ISKT VTSIT",
+      "price": "0.00",
+      "confidence": 0.008
+    }
+  ],
+  "total_amount": {
+    "value": "20.00",
+    "confidence": 0.573
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442388.jpg",
+    "raw_line_count": 29
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

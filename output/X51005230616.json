@@ -1,0 +1,129 @@
+{
+  "store_name": {
+    "value": "Dez",
+    "confidence": 0.161
+  },
+  "date": {
+    "value": "0190-04-26",
+    "confidence": 0.999
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "190.00",
+      "confidence": 0.799
+    },
+    {
+      "name": "(65351-H)",
+      "price": "65351.00",
+      "confidence": 0.965
+    },
+    {
+      "name": "Leve] 6, Bangunan TH, Damansara Uptonn?",
+      "price": "6.00",
+      "confidence": 0.559
+    },
+    {
+      "name": "No.3,. Jalan SS21/39,47400 Petaling Jaya",
+      "price": "3.00",
+      "confidence": 0.564
+    },
+    {
+      "name": "(GST  ID No: 000504664064)",
+      "price": "504664064.00",
+      "confidence": 0.797
+    },
+    {
+      "name": "03-4147-",
+      "price": "3.00",
+      "confidence": 0.826
+    },
+    {
+      "name": "Item",
+      "price": "11900016842.00",
+      "confidence": 0.892
+    },
+    {
+      "name": "@RD #90 ;~REG #19- *18/01/2018 17:09;",
+      "price": "90.00",
+      "confidence": 0.39
+    },
+    {
+      "name": "2 H SpicyDeluxe",
+      "price": "2.00",
+      "confidence": 0.748
+    },
+    {
+      "name": "Item",
+      "price": "25.40",
+      "confidence": 0.993
+    },
+    {
+      "name": "2 H Coke",
+      "price": "2.00",
+      "confidence": 0.909
+    },
+    {
+      "name": "2 H Fries",
+      "price": "2.00",
+      "confidence": 0.547
+    },
+    {
+      "name": "Item",
+      "price": "12.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "Sma | 1 Cone",
+      "price": "1.00",
+      "confidence": 0.623
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.981
+    },
+    {
+      "name": "38.90 -",
+      "price": "38.90",
+      "confidence": 0.606
+    },
+    {
+      "name": "Item",
+      "price": "38.90",
+      "confidence": 0.954
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.604
+    },
+    {
+      "name": "Item",
+      "price": "11.10",
+      "confidence": 0.632
+    },
+    {
+      "name": "Item",
+      "price": "2.20",
+      "confidence": 0.932
+    },
+    {
+      "name": "03-2726-",
+      "price": "3.00",
+      "confidence": 0.901
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.766
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230616.jpg",
+    "raw_line_count": 51
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

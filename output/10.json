@@ -1,0 +1,228 @@
+{
+  "store_name": {
+    "value": "SRAR",
+    "confidence": 0.863
+  },
+  "date": {
+    "value": "2696-04-26",
+    "confidence": 0.748
+  },
+  "items": [
+    {
+      "name": "035-",
+      "price": "35.00",
+      "confidence": 0.762
+    },
+    {
+      "name": "44501c",
+      "price": "44501.00",
+      "confidence": 0.548
+    },
+    {
+      "name": "HLA ReG XO: KZK",
+      "price": "32577.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "Item",
+      "price": "117.59",
+      "confidence": 0.303
+    },
+    {
+      "name": "Lzex3y CRCESTER SaUc: IzjL",
+      "price": "3.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "16 _",
+      "price": "16.00",
+      "confidence": 0.642
+    },
+    {
+      "name": "51GR",
+      "price": "51.00",
+      "confidence": 0.245
+    },
+    {
+      "name": "Item",
+      "price": "62.00",
+      "confidence": 0.392
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "14.",
+      "price": "14.00",
+      "confidence": 0.628
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.703
+    },
+    {
+      "name": "54E",
+      "price": "54.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.072
+    },
+    {
+      "name": "24_",
+      "price": "24.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "M",
+      "price": "1.00",
+      "confidence": 0.329
+    },
+    {
+      "name": "Item",
+      "price": "27.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "2700R",
+      "price": "2700.00",
+      "confidence": 0.302
+    },
+    {
+      "name": "11*S:",
+      "price": "11.00",
+      "confidence": 0.298
+    },
+    {
+      "name": "CARRIE? Bag 24l",
+      "price": "24.00",
+      "confidence": 0.181
+    },
+    {
+      "name": "'",
+      "price": "1746.00",
+      "confidence": 0.838
+    },
+    {
+      "name": "Item",
+      "price": "9.53",
+      "confidence": 1.0
+    },
+    {
+      "name": "15.59 R",
+      "price": "15.59",
+      "confidence": 0.515
+    },
+    {
+      "name": "0.58*",
+      "price": "0.58",
+      "confidence": 0.35
+    },
+    {
+      "name": "Item",
+      "price": "16.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "FOR 14 ITESS",
+      "price": "14.00",
+      "confidence": 0.361
+    },
+    {
+      "name": "S8.",
+      "price": "8.00",
+      "confidence": 0.043
+    },
+    {
+      "name": "Item",
+      "price": "16.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "119.48",
+      "confidence": 0.544
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.708
+    },
+    {
+      "name": "119.*",
+      "price": "119.00",
+      "confidence": 0.447
+    },
+    {
+      "name": "0.00*",
+      "price": "0.00",
+      "confidence": 0.25
+    },
+    {
+      "name": "Item",
+      "price": "218.63",
+      "confidence": 0.974
+    },
+    {
+      "name": "Item",
+      "price": "28.52",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "190.16",
+      "confidence": 0.63
+    },
+    {
+      "name": "15.oor",
+      "price": "15.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "16:",
+      "price": "16.00",
+      "confidence": 0.859
+    },
+    {
+      "name": "2,",
+      "price": "2.02",
+      "confidence": 0.504
+    },
+    {
+      "name": "Item",
+      "price": "101.00",
+      "confidence": 0.971
+    },
+    {
+      "name": "0;",
+      "price": "0.00",
+      "confidence": 0.151
+    },
+    {
+      "name": "Item",
+      "price": "3780.00",
+      "confidence": 0.98
+    },
+    {
+      "name": "Fol lo# US 0 Fecebock: Spar Dorjv| Ic",
+      "price": "0.00",
+      "confidence": 0.138
+    }
+  ],
+  "total_amount": {
+    "value": "3780.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\10.jpg",
+    "raw_line_count": 74
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

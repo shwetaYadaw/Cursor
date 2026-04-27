@@ -1,0 +1,151 @@
+{
+  "store_name": {
+    "value": "(#pJss-)",
+    "confidence": 0.123
+  },
+  "date": {
+    "value": "2026-04-08",
+    "confidence": 0.226
+  },
+  "items": [
+    {
+      "name": "60z(*]",
+      "price": "60.00",
+      "confidence": 0.129
+    },
+    {
+      "name": "UlvHAK<A ' TERNATKC;AL Sny8hD",
+      "price": "8.00",
+      "confidence": 0.026
+    },
+    {
+      "name": "27 min 20.8",
+      "price": "27.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "12, Jc#r Trtrci 3\"  {NmIbr Prtrnt",
+      "price": "12.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "70153.81230 J0x,R#iu Jrot",
+      "price": "70153.81",
+      "confidence": 0.01
+    },
+    {
+      "name": "0it' 80527j*",
+      "price": "0.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "\"3n7  ~0rtoiidis71,33ncodt",
+      "price": "3.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "6z co",
+      "price": "6.00",
+      "confidence": 0.216
+    },
+    {
+      "name": "i2 *",
+      "price": "2.00",
+      "confidence": 0.028
+    },
+    {
+      "name": "[r1S s5?",
+      "price": "1.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "Item",
+      "price": "54.00",
+      "confidence": 0.821
+    },
+    {
+      "name": "Item",
+      "price": "41.71",
+      "confidence": 0.167
+    },
+    {
+      "name": "57.7C",
+      "price": "57.00",
+      "confidence": 0.818
+    },
+    {
+      "name": "57 Kanototo' =",
+      "price": "57.00",
+      "confidence": 0.039
+    },
+    {
+      "name": "S2I",
+      "price": "2.00",
+      "confidence": 0.132
+    },
+    {
+      "name": "Item",
+      "price": "51.19",
+      "confidence": 0.199
+    },
+    {
+      "name": "#Ancit t0 ;",
+      "price": "0.00",
+      "confidence": 0.265
+    },
+    {
+      "name": "O5t 84*  {0 39 .",
+      "price": "5.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "RaTvd: 18mn",
+      "price": "18.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "Item",
+      "price": "765.00",
+      "confidence": 0.313
+    },
+    {
+      "name": "1r4h",
+      "price": "1.00",
+      "confidence": 0.137
+    },
+    {
+      "name": "81-",
+      "price": "81.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "GMIREU7 1043y",
+      "price": "7.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "9471AYJ",
+      "price": "9471.00",
+      "confidence": 0.07
+    },
+    {
+      "name": "+u0c FalswUJsr frttoca",
+      "price": "0.00",
+      "confidence": 0.019
+    }
+  ],
+  "total_amount": {
+    "value": "9471.00",
+    "confidence": 0.12
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442333.jpg",
+    "raw_line_count": 43
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

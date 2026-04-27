@@ -1,0 +1,231 @@
+{
+  "store_name": {
+    "value": "chance",
+    "confidence": 0.586
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "7866\"",
+      "price": "7866.00",
+      "confidence": 0.066
+    },
+    {
+      "name": "Jo",
+      "price": "3.00",
+      "confidence": 0.257
+    },
+    {
+      "name": "9urcogie5o",
+      "price": "9.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "Tr?_",
+      "price": "3080.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "#",
+      "price": "5.00",
+      "confidence": 0.177
+    },
+    {
+      "name": "shka",
+      "price": "93370.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "Item",
+      "price": "0.95",
+      "confidence": 0.949
+    },
+    {
+      "name": "Item",
+      "price": "76.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "1b",
+      "price": "1.00",
+      "confidence": 0.677
+    },
+    {
+      "name": "0.6-",
+      "price": "0.00",
+      "confidence": 0.506
+    },
+    {
+      "name": "Item",
+      "price": "82.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "8ei2c",
+      "price": "8.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "Item",
+      "price": "83.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "0s",
+      "price": "0.00",
+      "confidence": 0.363
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.496
+    },
+    {
+      "name": "Item",
+      "price": "9332.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "Item",
+      "price": "984.00",
+      "confidence": 0.27
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.253
+    },
+    {
+      "name": "675#",
+      "price": "675.00",
+      "confidence": 0.043
+    },
+    {
+      "name": "Item",
+      "price": "626.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.108
+    },
+    {
+      "name": "Item",
+      "price": "2214.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "Item",
+      "price": "83716005857.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "Item",
+      "price": "145059021.00",
+      "confidence": 0.728
+    },
+    {
+      "name": "Item",
+      "price": "343.00",
+      "confidence": 0.745
+    },
+    {
+      "name": "4046XI",
+      "price": "4046.00",
+      "confidence": 0.858
+    },
+    {
+      "name": "Item",
+      "price": "9.00",
+      "confidence": 0.09
+    },
+    {
+      "name": "8y \"",
+      "price": "8.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "Item",
+      "price": "88443882.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "howo clerxeR",
+      "price": "4125400005.00",
+      "confidence": 0.167
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.703
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.129
+    },
+    {
+      "name": "Inzctr cunR",
+      "price": "4953814872.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.09
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.546
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.932
+    },
+    {
+      "name": "Item",
+      "price": "38.68",
+      "confidence": 0.561
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.637
+    },
+    {
+      "name": "4TEzT 8248",
+      "price": "4.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "Item",
+      "price": "7167.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "4t26:",
+      "price": "4.00",
+      "confidence": 0.133
+    }
+  ],
+  "total_amount": {
+    "value": "7167.00",
+    "confidence": 0.166
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\17.jpg",
+    "raw_line_count": 74
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

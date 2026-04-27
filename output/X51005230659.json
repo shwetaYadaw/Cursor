@@ -1,0 +1,130 @@
+{
+  "store_name": {
+    "value": "SWC ENTERPRISE SDN BKD",
+    "confidence": 0.658
+  },
+  "date": {
+    "value": "0577-04-26",
+    "confidence": 0.785
+  },
+  "items": [
+    {
+      "name": "(1125830-V)",
+      "price": "1125830.00",
+      "confidence": 0.66
+    },
+    {
+      "name": "Item",
+      "price": "577.00",
+      "confidence": 0.585
+    },
+    {
+      "name": "7/,1_",
+      "price": "7.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "44300_",
+      "price": "44300.00",
+      "confidence": 0.384
+    },
+    {
+      "name": "Sekysen 4'",
+      "price": "4.00",
+      "confidence": 0.629
+    },
+    {
+      "name": "03-6057'_",
+      "price": "3.00",
+      "confidence": 0.408
+    },
+    {
+      "name": "Item",
+      "price": "1377.00",
+      "confidence": 0.764
+    },
+    {
+      "name": "002017808384)",
+      "price": "2017808384.00",
+      "confidence": 0.956
+    },
+    {
+      "name": "08/01/",
+      "price": "8.00",
+      "confidence": 0.888
+    },
+    {
+      "name": "Item",
+      "price": "123.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "No:",
+      "price": "100080332.00",
+      "confidence": 0.65
+    },
+    {
+      "name": "11:07;",
+      "price": "11.00",
+      "confidence": 0.178
+    },
+    {
+      "name": "Zox30 . BEG;, 1KG9IXSO \"",
+      "price": "30.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "1kG",
+      "price": "1.00",
+      "confidence": 0.715
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Zox30:",
+      "price": "30.00",
+      "confidence": 0.287
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.752
+    },
+    {
+      "name": "10.00'",
+      "price": "10.00",
+      "confidence": 0.774
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.924
+    },
+    {
+      "name": "45_",
+      "price": "45.00",
+      "confidence": 0.808
+    },
+    {
+      "name": "2880 Iududed",
+      "price": "2880.00",
+      "confidence": 0.21
+    }
+  ],
+  "total_amount": {
+    "value": "2880.00",
+    "confidence": 0.26
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230659.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

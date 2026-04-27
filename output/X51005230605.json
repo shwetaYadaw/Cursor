@@ -1,0 +1,121 @@
+{
+  "store_name": {
+    "value": "'ALSERKAH , ENTERPRISE",
+    "confidence": 0.498
+  },
+  "date": {
+    "value": "0458-04-26",
+    "confidence": 0.638
+  },
+  "items": [
+    {
+      "name": "PEIROX BKT; LARAR: S",
+      "price": "8.00",
+      "confidence": 0.161
+    },
+    {
+      "name": "001083069-M_",
+      "price": "1083069.00",
+      "confidence": 0.739
+    },
+    {
+      "name": "03-6156 '",
+      "price": "3.00",
+      "confidence": 0.528
+    },
+    {
+      "name": "KM ' 458.4 BKT; LAHIJAN UTARA ,",
+      "price": "458.00",
+      "confidence": 0.438
+    },
+    {
+      "name": "\"47000 ' SUNGAI ' BUL;",
+      "price": "47000.00",
+      "confidence": 0.245
+    },
+    {
+      "name": "001210736640_",
+      "price": "1210736640.00",
+      "confidence": 0.948
+    },
+    {
+      "name": "129077:",
+      "price": "129077.00",
+      "confidence": 0.965
+    },
+    {
+      "name": "4343;17.Pi:",
+      "price": "4343.00",
+      "confidence": 0.293
+    },
+    {
+      "name": "01/02/",
+      "price": "1.00",
+      "confidence": 0.773
+    },
+    {
+      "name": "2:. dloubIe",
+      "price": "2.00",
+      "confidence": 0.452
+    },
+    {
+      "name": "Tota1' RH . inc.GST",
+      "price": "1.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "5.00-",
+      "price": "5.00",
+      "confidence": 0.89
+    },
+    {
+      "name": "10_",
+      "price": "10.00",
+      "confidence": 0.968
+    },
+    {
+      "name": ".28\"",
+      "price": "28.00",
+      "confidence": 0.285
+    },
+    {
+      "name": "'",
+      "price": "4.62",
+      "confidence": 0.751
+    },
+    {
+      "name": "A-6.00S_",
+      "price": "6.00",
+      "confidence": 0.198
+    },
+    {
+      "name": ")taL: , INCLUDES. 6.",
+      "price": "6.00",
+      "confidence": 0.17
+    },
+    {
+      "name": "Use- 3000 'Petron Miles",
+      "price": "3000.00",
+      "confidence": 0.622
+    },
+    {
+      "name": "RH4S5 . Fue]",
+      "price": "4.00",
+      "confidence": 0.255
+    }
+  ],
+  "total_amount": {
+    "value": "3000.00",
+    "confidence": 0.672
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230605.jpg",
+    "raw_line_count": 40
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

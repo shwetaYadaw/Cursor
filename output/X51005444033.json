@@ -1,0 +1,190 @@
+{
+  "store_name": {
+    "value": "BENS INDEPENDENT GROCER SDN: BHD",
+    "confidence": 0.836
+  },
+  "date": {
+    "value": "2026-04-01",
+    "confidence": 0.273
+  },
+  "items": [
+    {
+      "name": "1BOkGz",
+      "price": "1.00",
+      "confidence": 0.073
+    },
+    {
+      "name": "(913144-A)",
+      "price": "913144.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "Lot",
+      "price": "6.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "50490,",
+      "price": "50490.00",
+      "confidence": 0.933
+    },
+    {
+      "name": "T; 03-2093",
+      "price": "3.00",
+      "confidence": 0.825
+    },
+    {
+      "name": "F: 03-2093",
+      "price": "3.00",
+      "confidence": 0.706
+    },
+    {
+      "name": "(GST REG NO 000243941376)",
+      "price": "243941376.00",
+      "confidence": 0.602
+    },
+    {
+      "name": "BATO",
+      "price": "2201803120255.00",
+      "confidence": 0.711
+    },
+    {
+      "name": "12/03/",
+      "price": "12.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "20:29:",
+      "price": "20.00",
+      "confidence": 0.581
+    },
+    {
+      "name": "Item",
+      "price": "8809059300708.00",
+      "confidence": 0.866
+    },
+    {
+      "name": "7,90*",
+      "price": "7.90",
+      "confidence": 0.634
+    },
+    {
+      "name": "Item",
+      "price": "23.70",
+      "confidence": 0.99
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.695
+    },
+    {
+      "name": "Evian Mineral Wvater 6x1.25L",
+      "price": "6.00",
+      "confidence": 0.681
+    },
+    {
+      "name": "Item",
+      "price": "3068320113784.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "53.50*",
+      "price": "53.50",
+      "confidence": 0.878
+    },
+    {
+      "name": "Item",
+      "price": "53.50",
+      "confidence": 0.943
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "62.00",
+      "confidence": 0.204
+    },
+    {
+      "name": "Item",
+      "price": "77.20",
+      "confidence": 0.699
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.303
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.79
+    },
+    {
+      "name": "Item",
+      "price": "77.20",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "100.00",
+      "confidence": 0.954
+    },
+    {
+      "name": "Item",
+      "price": "22.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "S = 6%",
+      "price": "6.00",
+      "confidence": 0.8
+    },
+    {
+      "name": "Item",
+      "price": "50.47",
+      "confidence": 0.99
+    },
+    {
+      "name": "Item",
+      "price": "3.03",
+      "confidence": 0.996
+    },
+    {
+      "name": "2 = 0%",
+      "price": "2.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "Item",
+      "price": "23.70",
+      "confidence": 1.0
+    },
+    {
+      "name": "O,",
+      "price": "0.00",
+      "confidence": 0.345
+    },
+    {
+      "name": "BRT92Z",
+      "price": "92.00",
+      "confidence": 0.622
+    }
+  ],
+  "total_amount": {
+    "value": "92.00",
+    "confidence": 0.672
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005444033.jpg",
+    "raw_line_count": 61
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

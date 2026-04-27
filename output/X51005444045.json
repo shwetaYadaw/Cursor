@@ -1,0 +1,106 @@
+{
+  "store_name": {
+    "value": "ANGSA,",
+    "confidence": 0.371
+  },
+  "date": {
+    "value": "2819-04-26",
+    "confidence": 0.524
+  },
+  "items": [
+    {
+      "name": "99 SPEED NART SVB (519537-X)",
+      "price": "99.00",
+      "confidence": 0.342
+    },
+    {
+      "name": "Lot P.T; 2819, JALAN",
+      "price": "2819.00",
+      "confidence": 0.324
+    },
+    {
+      "name": "41150 KLAHG, SELANCCR",
+      "price": "41150.00",
+      "confidence": 0.562
+    },
+    {
+      "name": "1245-0ESA SRI HARTAMAS",
+      "price": "1245.00",
+      "confidence": 0.607
+    },
+    {
+      "name": "Item",
+      "price": "181747752.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "J8341/103/",
+      "price": "8341.00",
+      "confidence": 0.469
+    },
+    {
+      "name": "09:Q6FM",
+      "price": "9.00",
+      "confidence": 0.189
+    },
+    {
+      "name": "Item",
+      "price": "569547.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "19-03-",
+      "price": "19.00",
+      "confidence": 0.961
+    },
+    {
+      "name": "103 SUQUICK (REH ,84ONL",
+      "price": "103.00",
+      "confidence": 0.285
+    },
+    {
+      "name": "RKII.40",
+      "price": "40.00",
+      "confidence": 0.569
+    },
+    {
+      "name": "Item",
+      "price": "41.40",
+      "confidence": 0.831
+    },
+    {
+      "name": "'11:",
+      "price": "11.00",
+      "confidence": 0.298
+    },
+    {
+      "name": "i",
+      "price": "0.75",
+      "confidence": 0.833
+    },
+    {
+      "name": "67.",
+      "price": "67.00",
+      "confidence": 0.631
+    },
+    {
+      "name": "Item",
+      "price": "65.00",
+      "confidence": 0.993
+    }
+  ],
+  "total_amount": {
+    "value": "67.00",
+    "confidence": 0.681
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005444045.jpg",
+    "raw_line_count": 33
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

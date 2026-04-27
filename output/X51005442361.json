@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "Mozganlle de",
+    "confidence": 0.389
+  },
+  "date": {
+    "value": "2026-04-09",
+    "confidence": 0.343
+  },
+  "items": [
+    {
+      "name": "Aegc",
+      "price": "9.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "0 Hor",
+      "price": "0.00",
+      "confidence": 0.095
+    },
+    {
+      "name": "Cowzw",
+      "price": "0.00",
+      "confidence": 0.093
+    },
+    {
+      "name": "JYO FI11 {n",
+      "price": "11.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "3=",
+      "price": "3.00",
+      "confidence": 0.449
+    },
+    {
+      "name": "'nvwicc no: 000039121,",
+      "price": "39121.00",
+      "confidence": 0.505
+    },
+    {
+      "name": "Lte: X1B-0 -",
+      "price": "1.00",
+      "confidence": 0.164
+    },
+    {
+      "name": "[ab.0;",
+      "price": "0.00",
+      "confidence": 0.097
+    },
+    {
+      "name": "Otn: 1.",
+      "price": "1.40",
+      "confidence": 0.144
+    },
+    {
+      "name": "57PizTz",
+      "price": "57.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "Item",
+      "price": "35.91",
+      "confidence": 0.196
+    },
+    {
+      "name": "13.",
+      "price": "13.00",
+      "confidence": 0.257
+    },
+    {
+      "name": "350i]",
+      "price": "350.00",
+      "confidence": 0.211
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.209
+    },
+    {
+      "name": "'",
+      "price": "12.30",
+      "confidence": 0.152
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "74_",
+      "price": "74.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "21.",
+      "price": "21.00",
+      "confidence": 0.822
+    },
+    {
+      "name": "77.",
+      "price": "77.00",
+      "confidence": 0.169
+    },
+    {
+      "name": "Xi Aeu} I+0/",
+      "price": "0.00",
+      "confidence": 0.05
+    },
+    {
+      "name": "573.iG",
+      "price": "573.00",
+      "confidence": 0.138
+    },
+    {
+      "name": "3.",
+      "price": "3.00",
+      "confidence": 0.125
+    },
+    {
+      "name": "1.32,",
+      "price": "1.32",
+      "confidence": 0.205
+    },
+    {
+      "name": "Item",
+      "price": "593.10",
+      "confidence": 0.831
+    },
+    {
+      "name": "Item",
+      "price": "90.00",
+      "confidence": 0.097
+    }
+  ],
+  "total_amount": {
+    "value": "593.10",
+    "confidence": 0.881
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442361.jpg",
+    "raw_line_count": 52
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

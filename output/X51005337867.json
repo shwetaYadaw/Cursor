@@ -1,0 +1,180 @@
+{
+  "store_name": {
+    "value": "st Jzzr",
+    "confidence": 0.405
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Old Town Kopitiam Sdn Bhd (716289-X)",
+      "price": "716289.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "03-4148",
+      "price": "3.00",
+      "confidence": 0.514
+    },
+    {
+      "name": "GST   ID:",
+      "price": "801587200.00",
+      "confidence": 0.755
+    },
+    {
+      "name": "COUNTER",
+      "price": "3.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "200g LIZA",
+      "price": "200.00",
+      "confidence": 0.96
+    },
+    {
+      "name": "Check :",
+      "price": "37617.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "Item",
+      "price": "18.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "22 Mar",
+      "price": "22.00",
+      "confidence": 0.908
+    },
+    {
+      "name": "12:44:00 PM",
+      "price": "12.00",
+      "confidence": 0.94
+    },
+    {
+      "name": "Table:",
+      "price": "5.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.284
+    },
+    {
+      "name": "ST",
+      "price": "30.00",
+      "confidence": 0.588
+    },
+    {
+      "name": "13. 87 S",
+      "price": "13.00",
+      "confidence": 0.636
+    },
+    {
+      "name": "TF2 (H) Teh Tarik",
+      "price": "2.00",
+      "confidence": 0.509
+    },
+    {
+      "name": "HS",
+      "price": "4.00",
+      "confidence": 0.849
+    },
+    {
+      "name": "12.07 S",
+      "price": "12.07",
+      "confidence": 0.957
+    },
+    {
+      "name": "~TE7  (C)-Lemon'T",
+      "price": "7.00",
+      "confidence": 0.397
+    },
+    {
+      "name": "Item",
+      "price": "25.94",
+      "confidence": 0.907
+    },
+    {
+      "name": "Item",
+      "price": "2.59",
+      "confidence": 0.968
+    },
+    {
+      "name": "GST G6x",
+      "price": "6.00",
+      "confidence": 0.271
+    },
+    {
+      "name": "Item",
+      "price": "1.71",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "30.24",
+      "confidence": 0.94
+    },
+    {
+      "name": "Item",
+      "price": "0.01",
+      "confidence": 0.894
+    },
+    {
+      "name": "Due",
+      "price": "30.25",
+      "confidence": 0.782
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.876
+    },
+    {
+      "name": "3004 STORED 22 Mar 18 02:1-.50 PH---",
+      "price": "3004.00",
+      "confidence": 0.217
+    },
+    {
+      "name": "Item",
+      "price": "1.71",
+      "confidence": 0.968
+    },
+    {
+      "name": "S-GST @5x:",
+      "price": "5.00",
+      "confidence": 0.29
+    },
+    {
+      "name": "Item",
+      "price": "28.53",
+      "confidence": 0.958
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.829
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.942
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.625
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005337867.jpg",
+    "raw_line_count": 60
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

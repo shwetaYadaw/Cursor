@@ -1,0 +1,156 @@
+{
+  "store_name": {
+    "value": "Gliu Us tantt",
+    "confidence": 0.231
+  },
+  "date": {
+    "value": "0931-04-26",
+    "confidence": 0.419
+  },
+  "items": [
+    {
+      "name": "919-418-6659 NT :HICNAEL",
+      "price": "919.00",
+      "confidence": 0.046
+    },
+    {
+      "name": "931 AvEMOA PICO",
+      "price": "931.00",
+      "confidence": 0.219
+    },
+    {
+      "name": "si atwie",
+      "price": "0.00",
+      "confidence": 0.09
+    },
+    {
+      "name": "'Sl 07327 01 00r5 IEL &",
+      "price": "7327.00",
+      "confidence": 0.016
+    },
+    {
+      "name": "'C",
+      "price": "6193.00",
+      "confidence": 0.395
+    },
+    {
+      "name": "07u14*",
+      "price": "7.00",
+      "confidence": 0.081
+    },
+    {
+      "name": "OT. 7002 TA",
+      "price": "7002.00",
+      "confidence": 0.092
+    },
+    {
+      "name": "Item",
+      "price": "631748803115.00",
+      "confidence": 0.238
+    },
+    {
+      "name": "Item",
+      "price": "19106567781.00",
+      "confidence": 0.527
+    },
+    {
+      "name": "DOS [S",
+      "price": "70.00",
+      "confidence": 0.156
+    },
+    {
+      "name": "Item",
+      "price": "1242710121.00",
+      "confidence": 0.348
+    },
+    {
+      "name": "Sb101M",
+      "price": "101.00",
+      "confidence": 0.097
+    },
+    {
+      "name": "Item",
+      "price": "69.90",
+      "confidence": 0.261
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.555
+    },
+    {
+      "name": "f1 CBIT",
+      "price": "1.00",
+      "confidence": 0.426
+    },
+    {
+      "name": "49,",
+      "price": "49.00",
+      "confidence": 0.57
+    },
+    {
+      "name": "Item",
+      "price": "959.00",
+      "confidence": 0.693
+    },
+    {
+      "name": "Item",
+      "price": "29700679128.00",
+      "confidence": 0.193
+    },
+    {
+      "name": "0J36 Nta QiE",
+      "price": "0.00",
+      "confidence": 0.076
+    },
+    {
+      "name": "Nc TrffQ18 85ATd",
+      "price": "18.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "Sc011co",
+      "price": "11.00",
+      "confidence": 0.16
+    },
+    {
+      "name": "10n",
+      "price": "10.00",
+      "confidence": 0.403
+    },
+    {
+      "name": "H;I:",
+      "price": "42.00",
+      "confidence": 0.172
+    },
+    {
+      "name": "6116 &0) 817 147-",
+      "price": "6116.00",
+      "confidence": 0.103
+    },
+    {
+      "name": "1l:3:*",
+      "price": "1.00",
+      "confidence": 0.046
+    },
+    {
+      "name": "I01w@",
+      "price": "1.00",
+      "confidence": 0.174
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.096
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\2.jpg",
+    "raw_line_count": 56
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

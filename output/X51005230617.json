@@ -1,0 +1,123 @@
+{
+  "store_name": {
+    "value": "Je",
+    "confidence": 0.986
+  },
+  "date": {
+    "value": "1950-04-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "1950.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "(65351-M)",
+      "price": "65351.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "Leve/ 6, Bangunan. TH,_Damansara' Uptown",
+      "price": "6.00",
+      "confidence": 0.337
+    },
+    {
+      "name": "No;3,  Jalan 5S21/39,47400 Petal ing Jaya",
+      "price": "3.00",
+      "confidence": 0.37
+    },
+    {
+      "name": "(GST ID No: 000504664064)",
+      "price": "504664064.00",
+      "confidence": 0.508
+    },
+    {
+      "name": "McDonald's BHP Taian Melawati (#328)",
+      "price": "328.00",
+      "confidence": 0.476
+    },
+    {
+      "name": "03-4162-",
+      "price": "3.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "INV#",
+      "price": "3281900229170.00",
+      "confidence": 0.686
+    },
+    {
+      "name": "ORD  #50 ~REG ' #19-  18/01/2018 10:27:",
+      "price": "50.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "2 Chiclcluffin",
+      "price": "2.00",
+      "confidence": 0.784
+    },
+    {
+      "name": "Item",
+      "price": "11.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "5.60",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "1.L Coke'",
+      "price": "1.00",
+      "confidence": 0.717
+    },
+    {
+      "name": "Item",
+      "price": "26.60",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "26.60",
+      "confidence": 0.827
+    },
+    {
+      "name": "100 .",
+      "price": "100.00",
+      "confidence": 0.606
+    },
+    {
+      "name": "73 .",
+      "price": "73.00",
+      "confidence": 0.37
+    },
+    {
+      "name": ".",
+      "price": "51.00",
+      "confidence": 0.637
+    },
+    {
+      "name": "03-2726-",
+      "price": "3.00",
+      "confidence": 0.829
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.716
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230617.jpg",
+    "raw_line_count": 48
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

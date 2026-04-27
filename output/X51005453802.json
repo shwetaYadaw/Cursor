@@ -1,0 +1,155 @@
+{
+  "store_name": {
+    "value": "UAN HiNk STATIONERY SDN BHD",
+    "confidence": 0.387
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.717
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "3180303.00",
+      "confidence": 0.838
+    },
+    {
+      "name": "C3)3h)",
+      "price": "3.00",
+      "confidence": 0.517
+    },
+    {
+      "name": "(162761+)",
+      "price": "162761.00",
+      "confidence": 0.431
+    },
+    {
+      "name": "NO.32 3 33.JALAN SR 1.9. SEKSYEN 9,",
+      "price": "32.00",
+      "confidence": 0.482
+    },
+    {
+      "name": "43300 SeRi KEMBANGAN SELANGOR",
+      "price": "43300.00",
+      "confidence": 0.3
+    },
+    {
+      "name": "Item",
+      "price": "2139201536.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "39.",
+      "price": "39.03",
+      "confidence": 0.385
+    },
+    {
+      "name": "CS.20222_",
+      "price": "20222.00",
+      "confidence": 0.604
+    },
+    {
+      "name": "1399 (110 * 9Snwn)",
+      "price": "1399.00",
+      "confidence": 0.594
+    },
+    {
+      "name": "200 SR",
+      "price": "200.00",
+      "confidence": 0.555
+    },
+    {
+      "name": "Item",
+      "price": "116.60",
+      "confidence": 0.999
+    },
+    {
+      "name": "Nama Badge (H) @ 0.",
+      "price": "0.55",
+      "confidence": 0.543
+    },
+    {
+      "name": "Item",
+      "price": "42.40",
+      "confidence": 0.491
+    },
+    {
+      "name": "809 Metal Namo Badgo Chp",
+      "price": "809.00",
+      "confidence": 0.426
+    },
+    {
+      "name": "100s @ 20 Oco",
+      "price": "100.00",
+      "confidence": 0.248
+    },
+    {
+      "name": "\"rotsl Aynt Inct GST @ 6*",
+      "price": "6.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "Item",
+      "price": "159.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "Item",
+      "price": "159.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "200.00",
+      "confidence": 0.926
+    },
+    {
+      "name": "Item",
+      "price": "41.00",
+      "confidence": 0.944
+    },
+    {
+      "name": "Item",
+      "price": "202.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "150",
+      "price": "150.00",
+      "confidence": 0.883
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.922
+    },
+    {
+      "name": "29.(@",
+      "price": "29.00",
+      "confidence": 0.16
+    },
+    {
+      "name": "1s",
+      "price": "1.00",
+      "confidence": 0.465
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.358
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.515
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005453802.jpg",
+    "raw_line_count": 52
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

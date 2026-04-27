@@ -1,0 +1,165 @@
+{
+  "store_name": {
+    "value": "Premio",
+    "confidence": 0.577
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "(Co. No.: 123769W)",
+      "price": "123769.00",
+      "confidence": 0.443
+    },
+    {
+      "name": "No.:",
+      "price": "1032994816.00",
+      "confidence": 0.647
+    },
+    {
+      "name": "No 57 , Jalan SS 3029,",
+      "price": "57.00",
+      "confidence": 0.682
+    },
+    {
+      "name": "47300 Petalng Jaya, Selangor.",
+      "price": "47300.00",
+      "confidence": 0.521
+    },
+    {
+      "name": "03-7874",
+      "price": "3.00",
+      "confidence": 0.698
+    },
+    {
+      "name": "300807670e",
+      "price": "300807670.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "7424-",
+      "price": "7424.00",
+      "confidence": 0.177
+    },
+    {
+      "name": "SS3-",
+      "price": "3.00",
+      "confidence": 0.712
+    },
+    {
+      "name": "20/03/2018 3;20:16 PM",
+      "price": "20.00",
+      "confidence": 0.674
+    },
+    {
+      "name": "3aaae",
+      "price": "3.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "Item",
+      "price": "15.76",
+      "confidence": 0.579
+    },
+    {
+      "name": "13,",
+      "price": "13.00",
+      "confidence": 0.067
+    },
+    {
+      "name": "BATTERYAA4S",
+      "price": "4.00",
+      "confidence": 0.955
+    },
+    {
+      "name": "Item",
+      "price": "3.40",
+      "confidence": 0.695
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.741
+    },
+    {
+      "name": "Item",
+      "price": "2424.00",
+      "confidence": 0.106
+    },
+    {
+      "name": "Item",
+      "price": "3.40",
+      "confidence": 0.634
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.947
+    },
+    {
+      "name": "Item",
+      "price": "6.60",
+      "confidence": 0.892
+    },
+    {
+      "name": "04oi",
+      "price": "4.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "4444ivnt",
+      "price": "4444.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "Your atrvlce Jobt IUch 13 photocop$ Ond printlng %r",
+      "price": "13.00",
+      "confidence": 0.085
+    },
+    {
+      "name": "All goods and Icrylcos 0re subJected t",
+      "price": "0.00",
+      "confidence": 0.135
+    },
+    {
+      "name": "6% GST during chechout:",
+      "price": "6.00",
+      "confidence": 0.739
+    },
+    {
+      "name": "Vo ci9h {etunds tor credit curd ourchatos",
+      "price": "9.00",
+      "confidence": 0.229
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "12.64",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "0.76",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.882
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005621482.jpg",
+    "raw_line_count": 78
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

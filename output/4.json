@@ -1,0 +1,120 @@
+{
+  "store_name": {
+    "value": "Walmart",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0744-04-26",
+    "confidence": 0.391
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "744.00",
+      "confidence": 0.191
+    },
+    {
+      "name": "Item",
+      "price": "808.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "5T}",
+      "price": "5.00",
+      "confidence": 0.078
+    },
+    {
+      "name": "#97z",
+      "price": "97.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "\"",
+      "price": "14.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "Ipx",
+      "price": "1.00",
+      "confidence": 0.224
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.94
+    },
+    {
+      "name": "Item",
+      "price": "42.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "3'",
+      "price": "3.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "8H\" rota 74in hrr",
+      "price": "8.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "0irt",
+      "price": "0.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "\"",
+      "price": "3.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "6M",
+      "price": "6.00",
+      "confidence": 0.154
+    },
+    {
+      "name": "7c",
+      "price": "7.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "C7e",
+      "price": "7.00",
+      "confidence": 0.137
+    },
+    {
+      "name": "I3eng",
+      "price": "3.00",
+      "confidence": 0.041
+    },
+    {
+      "name": "12133r",
+      "price": "12133.00",
+      "confidence": 0.129
+    },
+    {
+      "name": "m 6n",
+      "price": "6.00",
+      "confidence": 0.293
+    },
+    {
+      "name": "'187m",
+      "price": "187.00",
+      "confidence": 0.015
+    }
+  ],
+  "total_amount": {
+    "value": "187.00",
+    "confidence": 0.065
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\4.jpg",
+    "raw_line_count": 37
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

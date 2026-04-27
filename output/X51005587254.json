@@ -1,0 +1,200 @@
+{
+  "store_name": {
+    "value": "oIn-MART SRI; MUDA:",
+    "confidence": 0.275
+  },
+  "date": {
+    "value": "2026-04-20",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "TRI SHAAS:SDN' BHD: (728515-H):",
+      "price": "728515.00",
+      "confidence": 0.184
+    },
+    {
+      "name": "4-20,",
+      "price": "4.00",
+      "confidence": 0.818
+    },
+    {
+      "name": "Jalan Ria 25/62 Taman Srj Muda;",
+      "price": "25.00",
+      "confidence": 0.423
+    },
+    {
+      "name": "Seksyen",
+      "price": "25.00",
+      "confidence": 0.72
+    },
+    {
+      "name": "40400- Shah Alam Se",
+      "price": "40400.00",
+      "confidence": 0.252
+    },
+    {
+      "name": "034541217970-",
+      "price": "34541217970.00",
+      "confidence": 0.354
+    },
+    {
+      "name": "103251218059\"",
+      "price": "103251218059.00",
+      "confidence": 0.241
+    },
+    {
+      "name": "GST ID*",
+      "price": "429166592.00",
+      "confidence": 0.483
+    },
+    {
+      "name": "Termina[; 4&8,",
+      "price": "4.00",
+      "confidence": 0.172
+    },
+    {
+      "name": "5505p",
+      "price": "5505.00",
+      "confidence": 0.596
+    },
+    {
+      "name": "\"",
+      "price": "255018.00",
+      "confidence": 0.866
+    },
+    {
+      "name": "13/03/2017: 03;00;42PM,",
+      "price": "13.00",
+      "confidence": 0.227
+    },
+    {
+      "name": "CH",
+      "price": "110137.00",
+      "confidence": 0.812
+    },
+    {
+      "name": "EVEREADY 8476 H/o_1015' SkA-AA:",
+      "price": "8476.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "'8999002310564:",
+      "price": "8999002310564.00",
+      "confidence": 0.459
+    },
+    {
+      "name": "2, 50;",
+      "price": "2.00",
+      "confidence": 0.606
+    },
+    {
+      "name": "Item",
+      "price": "5.03",
+      "confidence": 0.818
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "5;00:",
+      "price": "5.00",
+      "confidence": 0.339
+    },
+    {
+      "name": "0:0).",
+      "price": "0.00",
+      "confidence": 0.313
+    },
+    {
+      "name": "5;00:",
+      "price": "5.00",
+      "confidence": 0.387
+    },
+    {
+      "name": "T0,0J:",
+      "price": "0.00",
+      "confidence": 0.282
+    },
+    {
+      "name": "5,0J",
+      "price": "5.00",
+      "confidence": 0.504
+    },
+    {
+      "name": "Item",
+      "price": "65.00",
+      "confidence": 0.363
+    },
+    {
+      "name": "4;",
+      "price": "4.00",
+      "confidence": 0.935
+    },
+    {
+      "name": "0;",
+      "price": "0.00",
+      "confidence": 0.38
+    },
+    {
+      "name": "0%",
+      "price": "0.00",
+      "confidence": 0.483
+    },
+    {
+      "name": "O0 ,.",
+      "price": "0.00",
+      "confidence": 0.261
+    },
+    {
+      "name": "00:",
+      "price": "0.00",
+      "confidence": 0.43
+    },
+    {
+      "name": "686 0",
+      "price": "686.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "5 05001880000.2 55.6 48'",
+      "price": "5.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "Print Date:   18/03/2017 .08;00,44PM",
+      "price": "18.00",
+      "confidence": 0.403
+    },
+    {
+      "name": "request for production 0f full?",
+      "price": "0.00",
+      "confidence": 0.315
+    },
+    {
+      "name": "8 not `mlade within the prescr iled",
+      "price": "8.00",
+      "confidence": 0.343
+    },
+    {
+      "name": "time frame,NYDIN may based 0 its absoluta:",
+      "price": "0.00",
+      "confidence": 0.255
+    }
+  ],
+  "total_amount": {
+    "value": "8.00",
+    "confidence": 0.393
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005587254.jpg",
+    "raw_line_count": 70
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

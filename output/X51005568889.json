@@ -1,0 +1,144 @@
+{
+  "store_name": {
+    "value": "KON KWA KARDWARE TRADING",
+    "confidence": 0.889
+  },
+  "date": {
+    "value": "2037-07-26",
+    "confidence": 0.624
+  },
+  "items": [
+    {
+      "name": "Company Reg; No; : 001055194X",
+      "price": "1055194.00",
+      "confidence": 0.408
+    },
+    {
+      "name": "NO 37,JALAN MANIS 7_",
+      "price": "37.00",
+      "confidence": 0.424
+    },
+    {
+      "name": "55100 CHERAS, KUALA LUMPUR,",
+      "price": "55100.00",
+      "confidence": 0.453
+    },
+    {
+      "name": "+503-9130",
+      "price": "503.00",
+      "confidence": 0.659
+    },
+    {
+      "name": "001",
+      "price": "1.00",
+      "confidence": 0.735
+    },
+    {
+      "name": "Item",
+      "price": "89379.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "1100222017 9335.48 AM",
+      "price": "1100222017.00",
+      "confidence": 0.305
+    },
+    {
+      "name": "C1 -",
+      "price": "1.00",
+      "confidence": 0.639
+    },
+    {
+      "name": "13a 374\" ALUMNIUM ROD",
+      "price": "13.00",
+      "confidence": 0.386
+    },
+    {
+      "name": "19.60 SR",
+      "price": "19.60",
+      "confidence": 0.983
+    },
+    {
+      "name": "Item",
+      "price": "6.80",
+      "confidence": 0.427
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.913
+    },
+    {
+      "name": "Item",
+      "price": "19.60",
+      "confidence": 0.997
+    },
+    {
+      "name": "4.38 Type:",
+      "price": "4.38",
+      "confidence": 0.896
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.9
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "19.60",
+      "confidence": 0.949
+    },
+    {
+      "name": "Item",
+      "price": "19.60",
+      "confidence": 0.892
+    },
+    {
+      "name": "Item",
+      "price": "19.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "18.49",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.11",
+      "confidence": 0.973
+    },
+    {
+      "name": "Item",
+      "price": "19.60",
+      "confidence": 0.936
+    },
+    {
+      "name": "Item",
+      "price": "18.49",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "1.11",
+      "confidence": 0.997
+    }
+  ],
+  "total_amount": {
+    "value": "19.60",
+    "confidence": 0.986
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568889.jpg",
+    "raw_line_count": 55
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

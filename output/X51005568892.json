@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "EVERGREEN LigxT sdNJ BHD",
+    "confidence": 0.243
+  },
+  "date": {
+    "value": "2026-04-01",
+    "confidence": 0.24
+  },
+  "items": [
+    {
+      "name": "{67785g-[}",
+      "price": "67785.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "Noj :  LAN PLTERiAI1,",
+      "price": "1.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "47100 PLCKOMc; BELANCOR",
+      "price": "47100.00",
+      "confidence": 0.3
+    },
+    {
+      "name": "TELFA; 03*80609719.",
+      "price": "3.00",
+      "confidence": 0.455
+    },
+    {
+      "name": "(NO.ID GET: 000389352477}",
+      "price": "389352477.00",
+      "confidence": 0.418
+    },
+    {
+      "name": "NO.",
+      "price": "147507.00",
+      "confidence": 0.33
+    },
+    {
+      "name": "#01-",
+      "price": "1.00",
+      "confidence": 0.728
+    },
+    {
+      "name": "18/",
+      "price": "18.00",
+      "confidence": 0.428
+    },
+    {
+      "name": "Item",
+      "price": "17.71",
+      "confidence": 0.575
+    },
+    {
+      "name": "Item",
+      "price": "11598.00",
+      "confidence": 0.269
+    },
+    {
+      "name": "Item",
+      "price": "1275.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "24.575.",
+      "price": "24.57",
+      "confidence": 0.537
+    },
+    {
+      "name": "Item",
+      "price": "34.52",
+      "confidence": 0.336
+    },
+    {
+      "name": "1,",
+      "price": "1.44",
+      "confidence": 0.409
+    },
+    {
+      "name": "8u8TJTAL",
+      "price": "8.00",
+      "confidence": 0.206
+    },
+    {
+      "name": "Item",
+      "price": "35.99",
+      "confidence": 0.836
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.535
+    },
+    {
+      "name": "Item",
+      "price": "26.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "26.00",
+      "confidence": 0.927
+    },
+    {
+      "name": "O.0Q",
+      "price": "0.00",
+      "confidence": 0.081
+    },
+    {
+      "name": "88t",
+      "price": "88.00",
+      "confidence": 0.243
+    },
+    {
+      "name": "Texbbl: Antt G8T Anx",
+      "price": "8.00",
+      "confidence": 0.154
+    },
+    {
+      "name": "Item",
+      "price": "147.00",
+      "confidence": 0.876
+    },
+    {
+      "name": "sBR{E)-",
+      "price": "69.00",
+      "confidence": 0.227
+    },
+    {
+      "name": "Item",
+      "price": "34.52",
+      "confidence": 0.428
+    }
+  ],
+  "total_amount": {
+    "value": "147.00",
+    "confidence": 0.926
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568892.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

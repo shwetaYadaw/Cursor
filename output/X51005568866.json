@@ -1,0 +1,171 @@
+{
+  "store_name": {
+    "value": "POpULAR",
+    "confidence": 0.453
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 0.406
+  },
+  "items": [
+    {
+      "name": "1.13825-W )_",
+      "price": "1.13",
+      "confidence": 0.594
+    },
+    {
+      "name": "N6<",
+      "price": "6.00",
+      "confidence": 0.206
+    },
+    {
+      "name": "Item",
+      "price": "9014020920005.00",
+      "confidence": 0.089
+    },
+    {
+      "name": "M/118B,",
+      "price": "118.00",
+      "confidence": 0.366
+    },
+    {
+      "name": "8,",
+      "price": "8.00",
+      "confidence": 0.584
+    },
+    {
+      "name": "56000' Kuala' Lumpir;' Ma lavgia",
+      "price": "56000.00",
+      "confidence": 0.236
+    },
+    {
+      "name": "03-91322435/437 .",
+      "price": "3.00",
+      "confidence": 0.481
+    },
+    {
+      "name": "0xx8n#i##sM#",
+      "price": "0.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "kookfair*0 SPCG-20H7:",
+      "price": "0.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "25' AUG = 3 Sept.2017_",
+      "price": "25.00",
+      "confidence": 0.295
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.35
+    },
+    {
+      "name": "81nese",
+      "price": "81.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "20/08/17 , '12:",
+      "price": "20.00",
+      "confidence": 0.255
+    },
+    {
+      "name": "Item",
+      "price": "9020374693.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "304168.00",
+      "confidence": 0.91
+    },
+    {
+      "name": "Item",
+      "price": "2002008362249.00",
+      "confidence": 0.802
+    },
+    {
+      "name": "31/08/",
+      "price": "31.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "4pc 0 1..",
+      "price": "4.00",
+      "confidence": 0.202
+    },
+    {
+      "name": ".5.,60 'T",
+      "price": "5.00",
+      "confidence": 0.621
+    },
+    {
+      "name": "~0..",
+      "price": "0.00",
+      "confidence": 0.479
+    },
+    {
+      "name": "5:.",
+      "price": "5.00",
+      "confidence": 0.512
+    },
+    {
+      "name": "0..",
+      "price": "0.00",
+      "confidence": 0.288
+    },
+    {
+      "name": "Item",
+      "price": "5.05",
+      "confidence": 0.973
+    },
+    {
+      "name": "10,.",
+      "price": "10.00",
+      "confidence": 0.588
+    },
+    {
+      "name": "Item",
+      "price": "4.95",
+      "confidence": 0.699
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.668
+    },
+    {
+      "name": "0:",
+      "price": "0.00",
+      "confidence": 0.321
+    },
+    {
+      "name": "75:",
+      "price": "75.00",
+      "confidence": 0.894
+    },
+    {
+      "name": "0;",
+      "price": "0.00",
+      "confidence": 0.772
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.606
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568866.jpg",
+    "raw_line_count": 75
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

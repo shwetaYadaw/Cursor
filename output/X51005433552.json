@@ -1,0 +1,166 @@
+{
+  "store_name": {
+    "value": "#MRakuYa f Lainis City Soi EhD",
+    "confidence": 0.115
+  },
+  "date": {
+    "value": "3060-04-26",
+    "confidence": 0.328
+  },
+  "items": [
+    {
+      "name": "Ao",
+      "price": "3060.00",
+      "confidence": 0.128
+    },
+    {
+      "name": "#ntkn;o3i3o-t",
+      "price": "3.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "7oinc1;bOC",
+      "price": "7.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "Gst ID: 0018 6393",
+      "price": "18.00",
+      "confidence": 0.473
+    },
+    {
+      "name": "Item",
+      "price": "42.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "58244.00",
+      "confidence": 0.964
+    },
+    {
+      "name": "7KNX:",
+      "price": "7.00",
+      "confidence": 0.049
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.603
+    },
+    {
+      "name": "0Sio%#KeT",
+      "price": "0.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "R7J",
+      "price": "7.00",
+      "confidence": 0.266
+    },
+    {
+      "name": "siwninoS",
+      "price": "5.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "3{#",
+      "price": "3.00",
+      "confidence": 0.097
+    },
+    {
+      "name": "{0f",
+      "price": "0.00",
+      "confidence": 0.15
+    },
+    {
+      "name": "#0i",
+      "price": "0.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "on: 41?l",
+      "price": "41.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "Item",
+      "price": "49.00",
+      "confidence": 0.187
+    },
+    {
+      "name": "Sr?\" {1.E4 j;",
+      "price": "1.00",
+      "confidence": 0.044
+    },
+    {
+      "name": "%1",
+      "price": "1.00",
+      "confidence": 0.405
+    },
+    {
+      "name": "I0}",
+      "price": "0.00",
+      "confidence": 0.152
+    },
+    {
+      "name": "Item",
+      "price": "27.00",
+      "confidence": 0.195
+    },
+    {
+      "name": "0 iu ic",
+      "price": "0.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "RM",
+      "price": "57.80",
+      "confidence": 0.635
+    },
+    {
+      "name": "216l",
+      "price": "216.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "Xlji #6>",
+      "price": "6.00",
+      "confidence": 0.1
+    },
+    {
+      "name": "S+6;",
+      "price": "6.00",
+      "confidence": 0.076
+    },
+    {
+      "name": "78#",
+      "price": "78.00",
+      "confidence": 0.312
+    },
+    {
+      "name": "0T\"",
+      "price": "0.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "W4w",
+      "price": "4.00",
+      "confidence": 0.317
+    }
+  ],
+  "total_amount": {
+    "value": "78.00",
+    "confidence": 0.362
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433552.jpg",
+    "raw_line_count": 48
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

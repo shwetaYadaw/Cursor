@@ -1,0 +1,131 @@
+{
+  "store_name": {
+    "value": "SLI LiatL? SDN!BxD",
+    "confidence": 0.109
+  },
+  "date": {
+    "value": "2026-04-13",
+    "confidence": 0.448
+  },
+  "items": [
+    {
+      "name": "LQT 13,  JALAN",
+      "price": "13.00",
+      "confidence": 0.248
+    },
+    {
+      "name": "LOT 13 , JALAN IPOH;",
+      "price": "13.00",
+      "confidence": 0.303
+    },
+    {
+      "name": "KG BATU Z0 , ULi YAM LAKLR",
+      "price": "0.00",
+      "confidence": 0.191
+    },
+    {
+      "name": "44JOQ BTG KALi; SELANGOR",
+      "price": "44.00",
+      "confidence": 0.285
+    },
+    {
+      "name": "0*+607S22ZXHUNMING UNA)FNX 02-80753572_",
+      "price": "0.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "CompanyReg No:' 284922-p",
+      "price": "284922.00",
+      "confidence": 0.431
+    },
+    {
+      "name": "(GST Reg No: 001610333920) _",
+      "price": "1610333920.00",
+      "confidence": 0.853
+    },
+    {
+      "name": "hoqo3g3g",
+      "price": "3.00",
+      "confidence": 0.226
+    },
+    {
+      "name": "05/",
+      "price": "5.00",
+      "confidence": 0.762
+    },
+    {
+      "name": "1.",
+      "price": "1.83",
+      "confidence": 0.852
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "6023# GARDEV",
+      "price": "6023.00",
+      "confidence": 0.857
+    },
+    {
+      "name": "5.",
+      "price": "5.00",
+      "confidence": 0.742
+    },
+    {
+      "name": "1.000 PC",
+      "price": "1.00",
+      "confidence": 0.865
+    },
+    {
+      "name": "Item",
+      "price": "5.30",
+      "confidence": 0.956
+    },
+    {
+      "name": "Item",
+      "price": "7.30",
+      "confidence": 0.839
+    },
+    {
+      "name": "Tota Sals Encih GS",
+      "price": "7.00",
+      "confidence": 0.132
+    },
+    {
+      "name": "Tatal Sales Inclusive 0 GST;",
+      "price": "0.00",
+      "confidence": 0.397
+    },
+    {
+      "name": "jota) Ilem(0).",
+      "price": "0.00",
+      "confidence": 0.332
+    },
+    {
+      "name": "GCs4tzy",
+      "price": "4.00",
+      "confidence": 0.065
+    },
+    {
+      "name": "@H",
+      "price": "9.00",
+      "confidence": 0.569
+    }
+  ],
+  "total_amount": {
+    "value": "9.00",
+    "confidence": 0.619
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230621.jpg",
+    "raw_line_count": 43
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

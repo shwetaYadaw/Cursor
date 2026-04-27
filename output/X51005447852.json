@@ -1,0 +1,124 @@
+{
+  "store_name": {
+    "value": "JALAN  ANGSA,",
+    "confidence": 0.929
+  },
+  "date": {
+    "value": "2811-04-26",
+    "confidence": 0.478
+  },
+  "items": [
+    {
+      "name": "99 SFEED HART S/B (519537-X)",
+      "price": "99.00",
+      "confidence": 0.456
+    },
+    {
+      "name": "LOT P,T; 2811,",
+      "price": "2811.00",
+      "confidence": 0.278
+    },
+    {
+      "name": "44150 KLANG, SELANGOR",
+      "price": "44150.00",
+      "confidence": 0.598
+    },
+    {
+      "name": "1249-THN Panden.CAHAYA",
+      "price": "1249.00",
+      "confidence": 0.244
+    },
+    {
+      "name": "6ST Id, NO",
+      "price": "6.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "Item",
+      "price": "181747712.00",
+      "confidence": 0.525
+    },
+    {
+      "name": "18314/102/",
+      "price": "18314.00",
+      "confidence": 0.969
+    },
+    {
+      "name": "20-02-",
+      "price": "20.00",
+      "confidence": 0.858
+    },
+    {
+      "name": "Item",
+      "price": "568008.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "06:20Ph",
+      "price": "6.00",
+      "confidence": 0.233
+    },
+    {
+      "name": "8991 'NUTRI PLUS TELUR SEGAR",
+      "price": "8991.00",
+      "confidence": 0.635
+    },
+    {
+      "name": "Ri? : 90 ,",
+      "price": "90.00",
+      "confidence": 0.269
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "9.90",
+      "confidence": 0.898
+    },
+    {
+      "name": "10. @",
+      "price": "10.00",
+      "confidence": 0.076
+    },
+    {
+      "name": "'",
+      "price": "10.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "0%",
+      "price": "0.00",
+      "confidence": 0.1
+    },
+    {
+      "name": "Item",
+      "price": "9.90",
+      "confidence": 0.82
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.982
+    },
+    {
+      "name": "1i",
+      "price": "1.00",
+      "confidence": 0.529
+    }
+  ],
+  "total_amount": {
+    "value": "2.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447852.jpg",
+    "raw_line_count": 34
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

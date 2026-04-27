@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": "IKANO   HANDEL _ SDN BHD",
+    "confidence": 0.292
+  },
+  "date": {
+    "value": "2026-04-24",
+    "confidence": 0.606
+  },
+  "items": [
+    {
+      "name": "(1074617k)",
+      "price": "1074617.00",
+      "confidence": 0.812
+    },
+    {
+      "name": "No 24 Jalan Cochrane",
+      "price": "24.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "355100 KuALa LuMPUR",
+      "price": "355100.00",
+      "confidence": 0.111
+    },
+    {
+      "name": "0001",
+      "price": "1.00",
+      "confidence": 0.701
+    },
+    {
+      "name": "000000001 1Q",
+      "price": "1.00",
+      "confidence": 0.524
+    },
+    {
+      "name": "Qate: 27/07/",
+      "price": "27.00",
+      "confidence": 0.554
+    },
+    {
+      "name": "1;",
+      "price": "1.00",
+      "confidence": 0.728
+    },
+    {
+      "name": "Trans;",
+      "price": "311136194.00",
+      "confidence": 0.56
+    },
+    {
+      "name": "'95837 -",
+      "price": "95837.00",
+      "confidence": 0.385
+    },
+    {
+      "name": "50346155 BOSTRAK: VRD  BOXsOX",
+      "price": "50346155.00",
+      "confidence": 0.363
+    },
+    {
+      "name": "269 ,",
+      "price": "269.00",
+      "confidence": 0.968
+    },
+    {
+      "name": "538;",
+      "price": "538.00",
+      "confidence": 0.627
+    },
+    {
+      "name": "Tqta].RH  Including GST 6K",
+      "price": "6.00",
+      "confidence": 0.568
+    },
+    {
+      "name": "538.Q",
+      "price": "538.00",
+      "confidence": 0.644
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.783
+    },
+    {
+      "name": "538 ,",
+      "price": "538.00",
+      "confidence": 0.653
+    },
+    {
+      "name": "~",
+      "price": "538.00",
+      "confidence": 0.342
+    },
+    {
+      "name": "538 ,",
+      "price": "538.00",
+      "confidence": 0.745
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.886
+    },
+    {
+      "name": "30;",
+      "price": "30.00",
+      "confidence": 0.972
+    },
+    {
+      "name": "507 ,",
+      "price": "507.00",
+      "confidence": 0.324
+    },
+    {
+      "name": "#13620000011000136 498#",
+      "price": "13620000011000136.00",
+      "confidence": 0.422
+    }
+  ],
+  "total_amount": {
+    "value": "13620000011000136.00",
+    "confidence": 0.472
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568913.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "store_name": {
+    "value": "Tax: Invoice",
+    "confidence": 0.568
+  },
+  "date": {
+    "value": "0318-03-26",
+    "confidence": 0.331
+  },
+  "items": [
+    {
+      "name": "318 0x0i",
+      "price": "318.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "LA STATIONERY SDN BHD (640899-P)",
+      "price": "640899.00",
+      "confidence": 0.744
+    },
+    {
+      "name": "NO.8, JALAN 46/26,",
+      "price": "8.00",
+      "confidence": 0.94
+    },
+    {
+      "name": "53300 KUALA LUMPUR;",
+      "price": "53300.00",
+      "confidence": 0.834
+    },
+    {
+      "name": "4023",
+      "price": "4023.00",
+      "confidence": 0.795
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1542721536.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "T01-",
+      "price": "1.00",
+      "confidence": 0.8
+    },
+    {
+      "name": "09/02/2018,09.21:19AM",
+      "price": "9.00",
+      "confidence": 0.931
+    },
+    {
+      "name": "To",
+      "price": "1.00",
+      "confidence": 0.371
+    },
+    {
+      "name": "GELPEN REFILL PILOT G2 0.5 BLACK",
+      "price": "2.00",
+      "confidence": 0.808
+    },
+    {
+      "name": "Item",
+      "price": "2.86",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.367
+    },
+    {
+      "name": "14.30 SR",
+      "price": "14.30",
+      "confidence": 0.998
+    },
+    {
+      "name": "5 PCS",
+      "price": "5.00",
+      "confidence": 0.952
+    },
+    {
+      "name": "GELPEN REFILL PILOT G2 0.5 BLUE",
+      "price": "2.00",
+      "confidence": 0.92
+    },
+    {
+      "name": "5 PCS",
+      "price": "5.00",
+      "confidence": 0.969
+    },
+    {
+      "name": "Item",
+      "price": "2.86",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.514
+    },
+    {
+      "name": "14.30 SR",
+      "price": "14.30",
+      "confidence": 0.648
+    },
+    {
+      "name": "GELPEN REFILL PILOT G2 0.5 RED",
+      "price": "2.00",
+      "confidence": 0.917
+    },
+    {
+      "name": "2 PCS",
+      "price": "2.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "2.86",
+      "confidence": 0.582
+    },
+    {
+      "name": "5.72 SR",
+      "price": "5.72",
+      "confidence": 0.994
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.428
+    },
+    {
+      "name": "CLEAR GLUE 1OOOMt",
+      "price": "1.00",
+      "confidence": 0.506
+    },
+    {
+      "name": "Item",
+      "price": "7.42",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.492
+    },
+    {
+      "name": "7.42 SR",
+      "price": "7.42",
+      "confidence": 0.799
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "PAPERMATE NP1O Zml:",
+      "price": "1.00",
+      "confidence": 0.729
+    },
+    {
+      "name": "2 PCS",
+      "price": "2.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "3.71",
+      "confidence": 0.919
+    },
+    {
+      "name": "7.42 SR",
+      "price": "7.42",
+      "confidence": 0.982
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.405
+    },
+    {
+      "name": "PERMANENT MARKER SHARPIE FINE BLACK",
+      "price": "30051.00",
+      "confidence": 0.82
+    },
+    {
+      "name": "Item",
+      "price": "2.33",
+      "confidence": 0.838
+    },
+    {
+      "name": "2.33 SR",
+      "price": "2.33",
+      "confidence": 0.502
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.814
+    },
+    {
+      "name": "BALLPEN PILOT FRIXION 0.5 BLACK",
+      "price": "0.00",
+      "confidence": 0.914
+    },
+    {
+      "name": "5.30 SR",
+      "price": "5.30",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "5.30",
+      "confidence": 0.889
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.457
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.971
+    },
+    {
+      "name": "Item",
+      "price": "56.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.01",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "56.80",
+      "confidence": 0.62
+    },
+    {
+      "name": "Item",
+      "price": "100.00",
+      "confidence": 0.756
+    },
+    {
+      "name": "Item",
+      "price": "43.20",
+      "confidence": 0.999
+    },
+    {
+      "name": "3.21' IF",
+      "price": "3.21",
+      "confidence": 0.117
+    },
+    {
+      "name": "6 %",
+      "price": "6.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "53.58",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "53.58",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663307.jpg",
+    "raw_line_count": 82
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "store_name": {
+    "value": "nlosx']",
+    "confidence": 0.188
+  },
+  "date": {
+    "value": "2026-05-04",
+    "confidence": 0.231
+  },
+  "items": [
+    {
+      "name": "5iS4; AIL: < %",
+      "price": "5.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "72 ,",
+      "price": "72.00",
+      "confidence": 0.255
+    },
+    {
+      "name": "Item",
+      "price": "90.00",
+      "confidence": 0.101
+    },
+    {
+      "name": "j0(F_",
+      "price": "0.00",
+      "confidence": 0.217
+    },
+    {
+      "name": "01i5) P_fYicri_",
+      "price": "1.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "C}-~74EH!",
+      "price": "74.00",
+      "confidence": 0.024
+    },
+    {
+      "name": ".0J1ej =",
+      "price": "0.00",
+      "confidence": 0.029
+    },
+    {
+      "name": "3h51is?",
+      "price": "3.00",
+      "confidence": 0.303
+    },
+    {
+      "name": "DS1 \"_",
+      "price": "1.00",
+      "confidence": 0.176
+    },
+    {
+      "name": "'~imp 1-134179:",
+      "price": "1.00",
+      "confidence": 0.025
+    },
+    {
+      "name": "~S-",
+      "price": "5.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "1097.0'",
+      "price": "1097.00",
+      "confidence": 0.058
+    },
+    {
+      "name": "6#",
+      "price": "6.00",
+      "confidence": 0.101
+    },
+    {
+      "name": "Yit1ae;;",
+      "price": "1.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "7e407 wSU{",
+      "price": "7.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "SV[Uc {04 76;",
+      "price": "4.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.097
+    },
+    {
+      "name": "6JIKY :rex 3453m#",
+      "price": "6.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "33.",
+      "price": "33.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "6X OST",
+      "price": "6.00",
+      "confidence": 0.538
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.473
+    },
+    {
+      "name": "31E",
+      "price": "31.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "\"W",
+      "price": "1.00",
+      "confidence": 0.313
+    },
+    {
+      "name": "[Jr(7m_",
+      "price": "7.00",
+      "confidence": 0.077
+    },
+    {
+      "name": "2).",
+      "price": "2.00",
+      "confidence": 0.652
+    },
+    {
+      "name": "4X",
+      "price": "4.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "3r)",
+      "price": "3.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "tx18 :j) 'I",
+      "price": "18.00",
+      "confidence": 0.027
+    },
+    {
+      "name": ":C3s",
+      "price": "3.00",
+      "confidence": 0.142
+    }
+  ],
+  "total_amount": {
+    "value": "18.00",
+    "confidence": 0.077
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433548.jpg",
+    "raw_line_count": 50
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

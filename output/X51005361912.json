@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "teQ HENG STATIONErK & Books",
+    "confidence": 0.209
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.648
+  },
+  "items": [
+    {
+      "name": "(O01451 E37:M)",
+      "price": "1451.00",
+      "confidence": 0.139
+    },
+    {
+      "name": "'NO. 59; JALANDESAR,45600 BATANG BERIUNTAI",
+      "price": "59.00",
+      "confidence": 0.335
+    },
+    {
+      "name": "1a",
+      "price": "1.00",
+      "confidence": 0.102
+    },
+    {
+      "name": "TEL ?03.",
+      "price": "3.32",
+      "confidence": 0.448
+    },
+    {
+      "name": "Item",
+      "price": "72.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "FAxFo3-",
+      "price": "3.00",
+      "confidence": 0.34
+    },
+    {
+      "name": "248 -",
+      "price": "248.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "000689.91385=",
+      "price": "689.91",
+      "confidence": 0.352
+    },
+    {
+      "name": "Receipt No; } .CS1801/",
+      "price": "1801.00",
+      "confidence": 0.394
+    },
+    {
+      "name": "Daic:   29/",
+      "price": "29.00",
+      "confidence": 0.556
+    },
+    {
+      "name": "Item",
+      "price": "22.00",
+      "confidence": 0.53
+    },
+    {
+      "name": "Item",
+      "price": "0.50",
+      "confidence": 0.767
+    },
+    {
+      "name": "'0.00:",
+      "price": "0.00",
+      "confidence": 0.371
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "A.o",
+      "price": "0.00",
+      "confidence": 0.117
+    },
+    {
+      "name": "Item",
+      "price": "0.06",
+      "confidence": 0.952
+    },
+    {
+      "name": "~O.",
+      "price": "1.00",
+      "confidence": 0.686
+    },
+    {
+      "name": ",05;",
+      "price": "5.00",
+      "confidence": 0.31
+    },
+    {
+      "name": "Item",
+      "price": "1.05",
+      "confidence": 0.992
+    },
+    {
+      "name": "0.00-",
+      "price": "0.00",
+      "confidence": 0.825
+    },
+    {
+      "name": "'6.00:",
+      "price": "6.00",
+      "confidence": 0.354
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.633
+    },
+    {
+      "name": "'0,05:",
+      "price": "0.05",
+      "confidence": 0.616
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.911
+    },
+    {
+      "name": "0,06,",
+      "price": "0.06",
+      "confidence": 0.831
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.961
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361912.jpg",
+    "raw_line_count": 58
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "store_name": {
+    "value": "Dollar Tnre Stones, Ixc .",
+    "confidence": 0.214
+  },
+  "date": {
+    "value": "0661-04-26",
+    "confidence": 0.565
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "661.00",
+      "confidence": 0.365
+    },
+    {
+      "name": "(3 #%t",
+      "price": "3.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "19n0 %\"0 A+",
+      "price": "19.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "Zai fL JJ14}-4n",
+      "price": "14.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "Cd4@",
+      "price": "4.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "O1Y",
+      "price": "1.00",
+      "confidence": 0.506
+    },
+    {
+      "name": "84t",
+      "price": "84.00",
+      "confidence": 0.075
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.4
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "7rrr\"",
+      "price": "7.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "{",
+      "price": "134.00",
+      "confidence": 0.426
+    },
+    {
+      "name": "3r",
+      "price": "3.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "#",
+      "price": "8.00",
+      "confidence": 0.226
+    },
+    {
+      "name": "{ 9x",
+      "price": "9.00",
+      "confidence": 0.278
+    },
+    {
+      "name": "237p",
+      "price": "237.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "CM",
+      "price": "7.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "4aia",
+      "price": "4.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "'hrt IQ trr Arcol -",
+      "price": "9.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "Item",
+      "price": "26.00",
+      "confidence": 0.361
+    },
+    {
+      "name": "6niei",
+      "price": "6.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "5y 9* nlfrg",
+      "price": "5.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "4Jtt00T",
+      "price": "4.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "17*M 0",
+      "price": "17.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "{Eci 03: @ GU} w",
+      "price": "3.00",
+      "confidence": 0.009
+    },
+    {
+      "name": "0+5;iito; ;uilji ;;",
+      "price": "0.00",
+      "confidence": 0.001
+    }
+  ],
+  "total_amount": {
+    "value": "17.00",
+    "confidence": 0.061
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\21.jpg",
+    "raw_line_count": 48
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

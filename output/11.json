@@ -1,0 +1,170 @@
+{
+  "store_name": {
+    "value": "WBSE",
+    "confidence": 0.384
+  },
+  "date": {
+    "value": "2026-04-05",
+    "confidence": 0.548
+  },
+  "items": [
+    {
+      "name": "TORTILLA*",
+      "price": "5.00",
+      "confidence": 0.348
+    },
+    {
+      "name": "Item",
+      "price": "99.00",
+      "confidence": 0.881
+    },
+    {
+      "name": "40n9ot",
+      "price": "40.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "Item",
+      "price": "160.00",
+      "confidence": 0.69
+    },
+    {
+      "name": "0g",
+      "price": "0.00",
+      "confidence": 0.537
+    },
+    {
+      "name": "8 ,",
+      "price": "8.00",
+      "confidence": 0.564
+    },
+    {
+      "name": "0f f",
+      "price": "0.00",
+      "confidence": 0.242
+    },
+    {
+      "name": "(1} VC",
+      "price": "1.00",
+      "confidence": 0.253
+    },
+    {
+      "name": "F1n",
+      "price": "1.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "00 -",
+      "price": "0.00",
+      "confidence": 0.551
+    },
+    {
+      "name": "Cof!forni",
+      "price": "0.00",
+      "confidence": 0.181
+    },
+    {
+      "name": "Item",
+      "price": "2.69",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "1.99",
+      "confidence": 0.993
+    },
+    {
+      "name": "I",
+      "price": "6.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "01.",
+      "price": "1.00",
+      "confidence": 0.853
+    },
+    {
+      "name": "Item",
+      "price": "2.15",
+      "confidence": 0.986
+    },
+    {
+      "name": "Item",
+      "price": "4040.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "3 ,",
+      "price": "3.00",
+      "confidence": 0.338
+    },
+    {
+      "name": "Item",
+      "price": "3.99",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.64",
+      "confidence": 0.568
+    },
+    {
+      "name": "-",
+      "price": "1.00",
+      "confidence": 0.895
+    },
+    {
+      "name": "Item",
+      "price": "1.99",
+      "confidence": 0.969
+    },
+    {
+      "name": "1b",
+      "price": "1.00",
+      "confidence": 0.311
+    },
+    {
+      "name": "Item",
+      "price": "3.26",
+      "confidence": 0.744
+    },
+    {
+      "name": "Item",
+      "price": "94135.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "45.",
+      "price": "45.00",
+      "confidence": 0.6
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.24
+    },
+    {
+      "name": "Item",
+      "price": "93.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "93.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\11.jpg",
+    "raw_line_count": 65
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

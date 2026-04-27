@@ -1,0 +1,164 @@
+{
+  "store_name": {
+    "value": "KON HWA HARDWARE TRADING",
+    "confidence": 0.631
+  },
+  "date": {
+    "value": "2037-07-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "001 055194X",
+      "price": "1.00",
+      "confidence": 0.803
+    },
+    {
+      "name": "Na 37, JALAN MANIS",
+      "price": "37.00",
+      "confidence": 0.914
+    },
+    {
+      "name": "56100 CHERAS, KUALA LUMPUR",
+      "price": "56100.00",
+      "confidence": 0.853
+    },
+    {
+      "name": "+603-91.30",
+      "price": "603.00",
+      "confidence": 0.753
+    },
+    {
+      "name": "00t",
+      "price": "0.00",
+      "confidence": 0.38
+    },
+    {
+      "name": "Item",
+      "price": "97370.00",
+      "confidence": 0.762
+    },
+    {
+      "name": "21009/2017 10.20.37 AM",
+      "price": "21009.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "C2 -",
+      "price": "2.00",
+      "confidence": 0.594
+    },
+    {
+      "name": "0.9 374\" ALUMNIUM ROD",
+      "price": "0.00",
+      "confidence": 0.362
+    },
+    {
+      "name": "6.40 SR",
+      "price": "6.40",
+      "confidence": 0.198
+    },
+    {
+      "name": "6.00:",
+      "price": "6.00",
+      "confidence": 0.537
+    },
+    {
+      "name": "5 PVC WALLPLUG",
+      "price": "5.00",
+      "confidence": 0.737
+    },
+    {
+      "name": "'5.,00' SR",
+      "price": "5.00",
+      "confidence": 0.278
+    },
+    {
+      "name": "1.00;",
+      "price": "1.00",
+      "confidence": 0.446
+    },
+    {
+      "name": "(S0PCS)",
+      "price": "0.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.968
+    },
+    {
+      "name": "5.9  Type:",
+      "price": "5.00",
+      "confidence": 0.372
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.855
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.554
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.821
+    },
+    {
+      "name": "Item",
+      "price": "9.81",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "0.59",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.833
+    },
+    {
+      "name": "Item",
+      "price": "9.81",
+      "confidence": 0.914
+    },
+    {
+      "name": "Item",
+      "price": "0.59",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "1040.00",
+      "confidence": 0.994
+    }
+  ],
+  "total_amount": {
+    "value": "1040.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568881.jpg",
+    "raw_line_count": 58
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

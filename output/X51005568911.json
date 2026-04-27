@@ -1,0 +1,240 @@
+{
+  "store_name": {
+    "value": "(KUCHAi)",
+    "confidence": 0.488
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 0.889
+  },
+  "items": [
+    {
+      "name": "CO-REG : 750441-W",
+      "price": "750441.00",
+      "confidence": 0.441
+    },
+    {
+      "name": "1851-A",
+      "price": "1851.00",
+      "confidence": 0.955
+    },
+    {
+      "name": "1851-B,",
+      "price": "1851.00",
+      "confidence": 0.81
+    },
+    {
+      "name": "JaLAN KPB 6 ,",
+      "price": "6.00",
+      "confidence": 0.689
+    },
+    {
+      "name": "43300  SERI KEMBANGAN,",
+      "price": "43300.00",
+      "confidence": 0.487
+    },
+    {
+      "name": ":000473792512) .",
+      "price": "473792512.00",
+      "confidence": 0.817
+    },
+    {
+      "name": "BOOSTER 'CABLE: XH-5OOA",
+      "price": "5.00",
+      "confidence": 0.447
+    },
+    {
+      "name": "CE",
+      "price": "72.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "900",
+      "price": "900.00",
+      "confidence": 0.9
+    },
+    {
+      "name": "1 X",
+      "price": "1.00",
+      "confidence": 0.505
+    },
+    {
+      "name": "29 ,",
+      "price": "29.00",
+      "confidence": 0.971
+    },
+    {
+      "name": "150G",
+      "price": "150.00",
+      "confidence": 0.592
+    },
+    {
+      "name": "EC21-41-",
+      "price": "21.00",
+      "confidence": 0.838
+    },
+    {
+      "name": "10/",
+      "price": "10.00",
+      "confidence": 0.961
+    },
+    {
+      "name": "Item",
+      "price": "9063977.00",
+      "confidence": 0.98
+    },
+    {
+      "name": "1 X",
+      "price": "1.00",
+      "confidence": 0.422
+    },
+    {
+      "name": "2..",
+      "price": "2.00",
+      "confidence": 0.733
+    },
+    {
+      "name": "Item",
+      "price": "2.10",
+      "confidence": 0.987
+    },
+    {
+      "name": "DIy GOLd TWIST DRILL 3MM",
+      "price": "3.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "LB",
+      "price": "22.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "20/",
+      "price": "20.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "9071246.00",
+      "confidence": 0.984
+    },
+    {
+      "name": "2 ,",
+      "price": "2.00",
+      "confidence": 0.539
+    },
+    {
+      "name": "Item",
+      "price": "2.50",
+      "confidence": 0.978
+    },
+    {
+      "name": "6+160MM",
+      "price": "6.00",
+      "confidence": 0.538
+    },
+    {
+      "name": "LG32-",
+      "price": "32.00",
+      "confidence": 0.968
+    },
+    {
+      "name": "10/",
+      "price": "10.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "6909906163107.00",
+      "confidence": 0.638
+    },
+    {
+      "name": "3 .",
+      "price": "3.00",
+      "confidence": 0.489
+    },
+    {
+      "name": "1 X",
+      "price": "1.00",
+      "confidence": 0.691
+    },
+    {
+      "name": "3 ,.",
+      "price": "3.00",
+      "confidence": 0.705
+    },
+    {
+      "name": "IncL , GST@6X",
+      "price": "6.00",
+      "confidence": 0.153
+    },
+    {
+      "name": "RM: 37 ,'",
+      "price": "37.00",
+      "confidence": 0.423
+    },
+    {
+      "name": "40 ,",
+      "price": "40.00",
+      "confidence": 0.684
+    },
+    {
+      "name": "Item",
+      "price": "2.20",
+      "confidence": 0.994
+    },
+    {
+      "name": "GST S@6X",
+      "price": "6.00",
+      "confidence": 0.194
+    },
+    {
+      "name": "35 , .",
+      "price": "35.00",
+      "confidence": 0.446
+    },
+    {
+      "name": "Item",
+      "price": "2.14",
+      "confidence": 1.0
+    },
+    {
+      "name": "08-03-",
+      "price": "8.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "13;42 SHO",
+      "price": "13.00",
+      "confidence": 0.548
+    },
+    {
+      "name": "Bo",
+      "price": "28.00",
+      "confidence": 0.844
+    },
+    {
+      "name": "T2 R",
+      "price": "2.00",
+      "confidence": 0.652
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568911.jpg",
+    "raw_line_count": 85
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

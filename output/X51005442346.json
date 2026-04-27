@@ -1,0 +1,156 @@
+{
+  "store_name": {
+    "value": "Ha",
+    "confidence": 0.142
+  },
+  "date": {
+    "value": "2032-01-26",
+    "confidence": 0.24
+  },
+  "items": [
+    {
+      "name": "\"1-32sV",
+      "price": "1.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "8'733 ESior 3A4R\"",
+      "price": "8.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "%7-3e3",
+      "price": "7.00",
+      "confidence": 0.098
+    },
+    {
+      "name": "FAK; J7-",
+      "price": "7.00",
+      "confidence": 0.066
+    },
+    {
+      "name": "{Cj8Cj 6s;",
+      "price": "8.00",
+      "confidence": 0.093
+    },
+    {
+      "name": "C8Cc",
+      "price": "8.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "R#A;",
+      "price": "0.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "SckooAtTsa1 -",
+      "price": "1.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "#Ci7j;s",
+      "price": "7.00",
+      "confidence": 0.111
+    },
+    {
+      "name": "Cztz0; (SER",
+      "price": "0.00",
+      "confidence": 0.25
+    },
+    {
+      "name": "{V+",
+      "price": "0.00",
+      "confidence": 0.058
+    },
+    {
+      "name": "Item",
+      "price": "4075.00",
+      "confidence": 0.034
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "Item",
+      "price": "3334.00",
+      "confidence": 0.73
+    },
+    {
+      "name": "5y,CAR #ARUNSCCUPCN",
+      "price": "5.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "0 #",
+      "price": "0.00",
+      "confidence": 0.218
+    },
+    {
+      "name": "jox GS;{R1}'",
+      "price": "1.00",
+      "confidence": 0.138
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.484
+    },
+    {
+      "name": "376'",
+      "price": "376.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "Item",
+      "price": "55.00",
+      "confidence": 0.686
+    },
+    {
+      "name": "IL7r",
+      "price": "7.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "Item",
+      "price": "35.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "Item",
+      "price": "0.48",
+      "confidence": 0.416
+    },
+    {
+      "name": "Z3338 SC1,3AREMiST REi; +RL:,",
+      "price": "3338.00",
+      "confidence": 0.007
+    }
+  ],
+  "total_amount": {
+    "value": "3338.00",
+    "confidence": 0.057
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442346.jpg",
+    "raw_line_count": 58
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

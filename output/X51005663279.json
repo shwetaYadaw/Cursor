@@ -1,0 +1,144 @@
+{
+  "store_name": {
+    "value": "SYARIKAT PERNIAGAAN GIN KEE",
+    "confidence": 0.915
+  },
+  "date": {
+    "value": "2001-12-31",
+    "confidence": 0.66
+  },
+  "items": [
+    {
+      "name": "31 ?12 01,",
+      "price": "31.00",
+      "confidence": 0.46
+    },
+    {
+      "name": "(81109-A)",
+      "price": "81109.00",
+      "confidence": 0.703
+    },
+    {
+      "name": "NO 290, JALAN AIR PANAS,",
+      "price": "290.00",
+      "confidence": 0.751
+    },
+    {
+      "name": "53200. KUALA LUMPUR;",
+      "price": "53200.00",
+      "confidence": 0.721
+    },
+    {
+      "name": "03-",
+      "price": "3.00",
+      "confidence": 0.848
+    },
+    {
+      "name": "Item",
+      "price": "750673920.00",
+      "confidence": 0.902
+    },
+    {
+      "name": "CSO",
+      "price": "12441.00",
+      "confidence": 0.589
+    },
+    {
+      "name": "28/12/",
+      "price": "28.00",
+      "confidence": 0.837
+    },
+    {
+      "name": "11.",
+      "price": "11.58",
+      "confidence": 0.994
+    },
+    {
+      "name": "Item",
+      "price": "1971.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "148.40",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "148.40",
+      "confidence": 0.721
+    },
+    {
+      "name": "Item",
+      "price": "148.40",
+      "confidence": 0.98
+    },
+    {
+      "name": "Item",
+      "price": "140.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.852
+    },
+    {
+      "name": "8.,",
+      "price": "8.00",
+      "confidence": 0.749
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "Item",
+      "price": "148.40",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "148.40",
+      "confidence": 0.545
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "140.00",
+      "confidence": 0.734
+    },
+    {
+      "name": "Item",
+      "price": "8.40",
+      "confidence": 0.99
+    },
+    {
+      "name": "Item",
+      "price": "140.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "8.40",
+      "confidence": 0.934
+    }
+  ],
+  "total_amount": {
+    "value": "140.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663279.jpg",
+    "raw_line_count": 62
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

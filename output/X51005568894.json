@@ -1,0 +1,236 @@
+{
+  "store_name": {
+    "value": "Wvivopac,com",
+    "confidence": 0.628
+  },
+  "date": {
+    "value": "2017-01-17",
+    "confidence": 0.483
+  },
+  "items": [
+    {
+      "name": "VIVOPAC MARKETING SDN BHD (1070687-M)",
+      "price": "1070687.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+      "price": "14.00",
+      "confidence": 0.781
+    },
+    {
+      "name": "TEL: 03-",
+      "price": "3.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "FAX; 03-",
+      "price": "3.00",
+      "confidence": 0.813
+    },
+    {
+      "name": "GST REG;",
+      "price": "565805056.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "CS21532619:",
+      "price": "21532619.00",
+      "confidence": 0.476
+    },
+    {
+      "name": "17/01/2017 01231;27PM",
+      "price": "17.00",
+      "confidence": 0.283
+    },
+    {
+      "name": "To",
+      "price": "2.00",
+      "confidence": 0.37
+    },
+    {
+      "name": "14x20.0.04mn:",
+      "price": "14.00",
+      "confidence": 0.6
+    },
+    {
+      "name": "i,00 PKT",
+      "price": "0.00",
+      "confidence": 0.4
+    },
+    {
+      "name": "14,",
+      "price": "14.60",
+      "confidence": 0.996
+    },
+    {
+      "name": "14.",
+      "price": "14.00",
+      "confidence": 0.971
+    },
+    {
+      "name": "PP - 16x26 0.04mm",
+      "price": "16.00",
+      "confidence": 0.559
+    },
+    {
+      "name": "'1.00_PKT",
+      "price": "1.00",
+      "confidence": 0.685
+    },
+    {
+      "name": "Item",
+      "price": "146000.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "Item",
+      "price": "14.60",
+      "confidence": 0.995
+    },
+    {
+      "name": "24 x 28 (ZSHT) Red",
+      "price": "24.00",
+      "confidence": 0.619
+    },
+    {
+      "name": "1,00 PKT",
+      "price": "1.00",
+      "confidence": 0.805
+    },
+    {
+      "name": "6.",
+      "price": "6.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "6.00.",
+      "price": "6.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "26 % 33 (8S1T) Red",
+      "price": "26.00",
+      "confidence": 0.335
+    },
+    {
+      "name": "1.00 PKT",
+      "price": "1.00",
+      "confidence": 0.442
+    },
+    {
+      "name": "8.",
+      "price": "8.00",
+      "confidence": 0.983
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.763
+    },
+    {
+      "name": "1 OPP Tapes",
+      "price": "1.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "1.00 PCS",
+      "price": "1.00",
+      "confidence": 0.956
+    },
+    {
+      "name": "0,",
+      "price": "0.80",
+      "confidence": 0.997
+    },
+    {
+      "name": "0.80'",
+      "price": "0.80",
+      "confidence": 0.949
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.935
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "GST 6%",
+      "price": "6.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "2.64'",
+      "price": "2.64",
+      "confidence": 0.58
+    },
+    {
+      "name": "Item",
+      "price": "0.01",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "46.65",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "51.65",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "6' %",
+      "price": "6.00",
+      "confidence": 0.425
+    },
+    {
+      "name": "Item",
+      "price": "44.00",
+      "confidence": 0.89
+    },
+    {
+      "name": "2.,64,",
+      "price": "2.00",
+      "confidence": 0.542
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.985
+    },
+    {
+      "name": "2: In good conditlon and in it's original pakcing",
+      "price": "2.00",
+      "confidence": 0.522
+    }
+  ],
+  "total_amount": {
+    "value": "2.00",
+    "confidence": 0.655
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568894.jpg",
+    "raw_line_count": 80
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "store_name": {
+    "value": "UNIFAXKA LViERKAT ONAL SciGXD",
+    "confidence": 0.296
+  },
+  "date": {
+    "value": "2026-04-02",
+    "confidence": 0.741
+  },
+  "items": [
+    {
+      "name": "02us",
+      "price": "2.00",
+      "confidence": 0.541
+    },
+    {
+      "name": "3V3 0 18z;",
+      "price": "3.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "\"67jJj",
+      "price": "67.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "12. 41nTttod7#{4t4nn Panj:thwn",
+      "price": "12.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "7r0x81z) Jobx 8orni -ctcr",
+      "price": "7.00",
+      "confidence": 0.016
+    },
+    {
+      "name": "iOR'0c324cZ17o2f",
+      "price": "0.00",
+      "confidence": 0.026
+    },
+    {
+      "name": "C",
+      "price": "5.00",
+      "confidence": 0.136
+    },
+    {
+      "name": "34 mjJixo9i}-\" wa",
+      "price": "34.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "57C",
+      "price": "57.00",
+      "confidence": 0.145
+    },
+    {
+      "name": "Item",
+      "price": "1295.00",
+      "confidence": 0.255
+    },
+    {
+      "name": "Tvt A+rt' $9 7)",
+      "price": "9.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "0s7@",
+      "price": "0.00",
+      "confidence": 0.098
+    },
+    {
+      "name": "1.ti7ot  $2,3C",
+      "price": "1.00",
+      "confidence": 0.041
+    },
+    {
+      "name": "Iqc",
+      "price": "0.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "1t",
+      "price": "1.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "4tng",
+      "price": "4.00",
+      "confidence": 0.09
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.261
+    },
+    {
+      "name": "#",
+      "price": "5.00",
+      "confidence": 0.451
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.132
+    },
+    {
+      "name": "3Sj REG Motkee'58%",
+      "price": "3.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "0st}",
+      "price": "0.00",
+      "confidence": 0.406
+    },
+    {
+      "name": "C?T4 627T|",
+      "price": "4.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "I3 d",
+      "price": "3.00",
+      "confidence": 0.39
+    },
+    {
+      "name": "P ooitt(a #cvict",
+      "price": "6.00",
+      "confidence": 0.002
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.052
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442379.jpg",
+    "raw_line_count": 42
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "store_name": {
+    "value": "Ikand; HANDEL_SDN BHD",
+    "confidence": 0.444
+  },
+  "date": {
+    "value": "2026-04-24",
+    "confidence": 0.751
+  },
+  "items": [
+    {
+      "name": "(1074677k) .",
+      "price": "1074677.00",
+      "confidence": 0.463
+    },
+    {
+      "name": "No 24 Jalan Cochrane",
+      "price": "24.00",
+      "confidence": 0.551
+    },
+    {
+      "name": "55100 KuALa  LuMPuR",
+      "price": "55100.00",
+      "confidence": 0.175
+    },
+    {
+      "name": "Item",
+      "price": "115154944.00",
+      "confidence": 0.877
+    },
+    {
+      "name": "00OOOOOO)",
+      "price": "0.00",
+      "confidence": 0.223
+    },
+    {
+      "name": "Date: , 09/08/",
+      "price": "9.00",
+      "confidence": 0.842
+    },
+    {
+      "name": "1;",
+      "price": "1.00",
+      "confidence": 0.492
+    },
+    {
+      "name": "Trans:",
+      "price": "311140123.00",
+      "confidence": 0.734
+    },
+    {
+      "name": "Item",
+      "price": "96728.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "30169728 BAGTS COAT-HANGER CH:",
+      "price": "30169728.00",
+      "confidence": 0.763
+    },
+    {
+      "name": "Item",
+      "price": "4.90",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "9.80",
+      "confidence": 0.924
+    },
+    {
+      "name": "2 pc",
+      "price": "2.00",
+      "confidence": 0.923
+    },
+    {
+      "name": "70350938  TEODORES CH",
+      "price": "70350938.00",
+      "confidence": 0.808
+    },
+    {
+      "name": "90,00 SR S",
+      "price": "90.00",
+      "confidence": 0.524
+    },
+    {
+      "name": "Item",
+      "price": "99.80",
+      "confidence": 0.576
+    },
+    {
+      "name": "Tota],. RH Including GST .",
+      "price": "67.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.976
+    },
+    {
+      "name": "99;",
+      "price": "99.00",
+      "confidence": 0.916
+    },
+    {
+      "name": "~",
+      "price": "99.80",
+      "confidence": 0.582
+    },
+    {
+      "name": "Item",
+      "price": "99.80",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "67.00",
+      "confidence": 0.163
+    },
+    {
+      "name": "Item",
+      "price": "5.64",
+      "confidence": 0.976
+    },
+    {
+      "name": "Item",
+      "price": "94.16",
+      "confidence": 0.691
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "#136200000 1 7000 140428*",
+      "price": "136200000.00",
+      "confidence": 0.294
+    }
+  ],
+  "total_amount": {
+    "value": "136200000.00",
+    "confidence": 0.344
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568914.jpg",
+    "raw_line_count": 51
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

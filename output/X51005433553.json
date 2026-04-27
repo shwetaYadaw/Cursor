@@ -1,0 +1,181 @@
+{
+  "store_name": {
+    "value": "sco .",
+    "confidence": 0.373
+  },
+  "date": {
+    "value": "2026-04-17",
+    "confidence": 0.48
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "99001.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "S{17,",
+      "price": "17.00",
+      "confidence": 0.28
+    },
+    {
+      "name": "6110)",
+      "price": "6110.00",
+      "confidence": 0.215
+    },
+    {
+      "name": "(4210.",
+      "price": "4210.81",
+      "confidence": 0.132
+    },
+    {
+      "name": "Nnyzd;z 76:2-",
+      "price": "76.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "0ZA(",
+      "price": "0.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "30i7+Ij",
+      "price": "30.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "F",
+      "price": "4.00",
+      "confidence": 0.063
+    },
+    {
+      "name": "4174; 'Jar",
+      "price": "4174.00",
+      "confidence": 0.108
+    },
+    {
+      "name": "Item",
+      "price": "242.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "Item",
+      "price": "6444.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "1W",
+      "price": "1.00",
+      "confidence": 0.104
+    },
+    {
+      "name": "Item",
+      "price": "9.00",
+      "confidence": 0.277
+    },
+    {
+      "name": "Steb} Ja4_",
+      "price": "4.00",
+      "confidence": 0.074
+    },
+    {
+      "name": "16)",
+      "price": "16.00",
+      "confidence": 0.319
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.071
+    },
+    {
+      "name": "3i",
+      "price": "3.00",
+      "confidence": 0.063
+    },
+    {
+      "name": "Item",
+      "price": "249.00",
+      "confidence": 0.141
+    },
+    {
+      "name": "Item",
+      "price": "245.00",
+      "confidence": 0.196
+    },
+    {
+      "name": "Item",
+      "price": "36.00",
+      "confidence": 0.444
+    },
+    {
+      "name": "6.n",
+      "price": "6.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "Item",
+      "price": "31.00",
+      "confidence": 0.25
+    },
+    {
+      "name": "Item",
+      "price": "13.10",
+      "confidence": 0.582
+    },
+    {
+      "name": "3\"",
+      "price": "3.00",
+      "confidence": 0.073
+    },
+    {
+      "name": "Item",
+      "price": "438.00",
+      "confidence": 0.253
+    },
+    {
+      "name": "Nr1a1 Mf;}",
+      "price": "1.00",
+      "confidence": 0.075
+    },
+    {
+      "name": "L4 L-iE",
+      "price": "4.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.204
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.46
+    },
+    {
+      "name": "3F",
+      "price": "3.00",
+      "confidence": 0.072
+    },
+    {
+      "name": "P{euse fote 4;0;",
+      "price": "4.00",
+      "confidence": 0.048
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.053
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433553.jpg",
+    "raw_line_count": 66
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

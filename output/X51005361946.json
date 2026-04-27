@@ -1,0 +1,218 @@
+{
+  "store_name": {
+    "value": "A",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-03-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "2018.00",
+      "confidence": 0.981
+    },
+    {
+      "name": "BH40=",
+      "price": "40.00",
+      "confidence": 0.197
+    },
+    {
+      "name": "06067+",
+      "price": "6067.00",
+      "confidence": 0.365
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "K2B:",
+      "price": "2.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "1851-8:",
+      "price": "1851.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "851-",
+      "price": "851.00",
+      "confidence": 0.741
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 0.96
+    },
+    {
+      "name": "Item",
+      "price": "43300.00",
+      "confidence": 0.825
+    },
+    {
+      "name": "000306020352 `",
+      "price": "306020352.00",
+      "confidence": 0.27
+    },
+    {
+      "name": "40;'",
+      "price": "40.00",
+      "confidence": 0.182
+    },
+    {
+      "name": "30J O8.",
+      "price": "30.00",
+      "confidence": 0.143
+    },
+    {
+      "name": "Item",
+      "price": "65522.00",
+      "confidence": 0.358
+    },
+    {
+      "name": "24/",
+      "price": "24.00",
+      "confidence": 0.782
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.758
+    },
+    {
+      "name": "3 .",
+      "price": "3.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "2_S",
+      "price": "2.00",
+      "confidence": 0.231
+    },
+    {
+      "name": "Item",
+      "price": "9064422.00",
+      "confidence": 0.764
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "K25MM:CA3LE",
+      "price": "25.00",
+      "confidence": 0.174
+    },
+    {
+      "name": "WA",
+      "price": "2.00",
+      "confidence": 0.481
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "2.40",
+      "confidence": 0.167
+    },
+    {
+      "name": "Item",
+      "price": "22.90",
+      "confidence": 0.985
+    },
+    {
+      "name": "Item",
+      "price": "9553114461966.00",
+      "confidence": 0.829
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "RH",
+      "price": "27.10",
+      "confidence": 0.872
+    },
+    {
+      "name": "GSTe6s",
+      "price": "6.00",
+      "confidence": 0.428
+    },
+    {
+      "name": "RM",
+      "price": "50.00",
+      "confidence": 0.559
+    },
+    {
+      "name": "12 .",
+      "price": "12.00",
+      "confidence": 0.906
+    },
+    {
+      "name": "1o",
+      "price": "1.00",
+      "confidence": 0.292
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "35,00)",
+      "price": "35.00",
+      "confidence": 0.32
+    },
+    {
+      "name": "se6x",
+      "price": "6.00",
+      "confidence": 0.532
+    },
+    {
+      "name": "G",
+      "price": "51.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "R20o4",
+      "price": "20.00",
+      "confidence": 0.625
+    },
+    {
+      "name": "14-03- 18 21:49 SHo3e",
+      "price": "14.00",
+      "confidence": 0.133
+    },
+    {
+      "name": "SAAK81.A",
+      "price": "81.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361946.jpg",
+    "raw_line_count": 78
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

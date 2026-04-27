@@ -1,0 +1,196 @@
+{
+  "store_name": {
+    "value": "Rs k <",
+    "confidence": 0.346
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 0.531
+  },
+  "items": [
+    {
+      "name": "1227036;",
+      "price": "1227036.00",
+      "confidence": 0.79
+    },
+    {
+      "name": "75_",
+      "price": "75.00",
+      "confidence": 0.897
+    },
+    {
+      "name": "JALAN SS 22/19, DAMANSARA JAYA, 47400 PJ_",
+      "price": "22.00",
+      "confidence": 0.479
+    },
+    {
+      "name": "03-7731",
+      "price": "3.00",
+      "confidence": 0.886
+    },
+    {
+      "name": "6;",
+      "price": "6.00",
+      "confidence": 0.331
+    },
+    {
+      "name": "ID :",
+      "price": "2046390272.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "S",
+      "price": "22185.00",
+      "confidence": 0.82
+    },
+    {
+      "name": "A",
+      "price": "10.00",
+      "confidence": 0.491
+    },
+    {
+      "name": "08/03/",
+      "price": "8.00",
+      "confidence": 0.802
+    },
+    {
+      "name": "12.",
+      "price": "12.06",
+      "confidence": 0.476
+    },
+    {
+      "name": "(T02) BRAISED PORK",
+      "price": "2.00",
+      "confidence": 0.79
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 0.738
+    },
+    {
+      "name": "Item",
+      "price": "14.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "L4a",
+      "price": "4.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.832
+    },
+    {
+      "name": "(Vo2) SOUR & SpICY",
+      "price": "2.00",
+      "confidence": 0.327
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "12",
+      "price": "12.00",
+      "confidence": 0.955
+    },
+    {
+      "name": "(B03) JASMINE GREEN",
+      "price": "3.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "2.",
+      "price": "2.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "Item",
+      "price": "2.30",
+      "confidence": 0.584
+    },
+    {
+      "name": "Item",
+      "price": "4.60",
+      "confidence": 0.91
+    },
+    {
+      "name": "1.",
+      "price": "1.00",
+      "confidence": 0.751
+    },
+    {
+      "name": "Item",
+      "price": "11.90",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "11.90",
+      "confidence": 1.0
+    },
+    {
+      "name": "51742\"",
+      "price": "51742.00",
+      "confidence": 0.278
+    },
+    {
+      "name": "Item",
+      "price": "51.42",
+      "confidence": 0.97
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.915
+    },
+    {
+      "name": "Item",
+      "price": "3.08",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "64.5ot1J",
+      "price": "64.00",
+      "confidence": 0.271
+    }
+  ],
+  "total_amount": {
+    "value": "64.00",
+    "confidence": 0.321
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005337872.jpg",
+    "raw_line_count": 62
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

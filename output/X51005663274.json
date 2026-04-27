@@ -1,0 +1,139 @@
+{
+  "store_name": {
+    "value": "LIm SENG THO HARDWARE TRADING",
+    "confidence": 0.834
+  },
+  "date": {
+    "value": "2026-04-07",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "3 18 02",
+      "price": "3.00",
+      "confidence": 0.831
+    },
+    {
+      "name": "No",
+      "price": "7.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Jalan Ipoh Batu 5, 51200 Kuala Lumpur.",
+      "price": "5.00",
+      "confidence": 0.596
+    },
+    {
+      "name": "Tel & Fax No : 03-6258",
+      "price": "3.00",
+      "confidence": 0.767
+    },
+    {
+      "name": "03-6258",
+      "price": "3.00",
+      "confidence": 0.76
+    },
+    {
+      "name": "Company Reg No. :(002231061-T)",
+      "price": "2231061.00",
+      "confidence": 0.549
+    },
+    {
+      "name": "GST Reg No. '",
+      "price": "1269075968.00",
+      "confidence": 0.823
+    },
+    {
+      "name": "CS",
+      "price": "24358.00",
+      "confidence": 0.7
+    },
+    {
+      "name": "08/02/2018",
+      "price": "8.00",
+      "confidence": 0.847
+    },
+    {
+      "name": "15.00 NOS",
+      "price": "15.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "Item",
+      "price": "0.70",
+      "confidence": 0.762
+    },
+    {
+      "name": "Item",
+      "price": "10.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "10.50",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "10.50",
+      "confidence": 0.625
+    },
+    {
+      "name": "Item",
+      "price": "10.50",
+      "confidence": 0.671
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.596
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.738
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "0.59 _",
+      "price": "0.59",
+      "confidence": 0.898
+    },
+    {
+      "name": "Item",
+      "price": "9.91",
+      "confidence": 0.68
+    },
+    {
+      "name": "0^64nr",
+      "price": "0.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "#6r*a",
+      "price": "6.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "404 #",
+      "price": "404.00",
+      "confidence": 0.131
+    }
+  ],
+  "total_amount": {
+    "value": "404.00",
+    "confidence": 0.181
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663274.jpg",
+    "raw_line_count": 49
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

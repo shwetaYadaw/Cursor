@@ -1,0 +1,160 @@
+{
+  "store_name": {
+    "value": "tan woon",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-07",
+    "confidence": 0.478
+  },
+  "items": [
+    {
+      "name": "(KiC) 177.6)",
+      "price": "177.00",
+      "confidence": 0.061
+    },
+    {
+      "name": "110.132,124,JALAN UEOAP 1J",
+      "price": "110.13",
+      "confidence": 0.246
+    },
+    {
+      "name": "81150 JOHQR EAHRU",
+      "price": "81150.00",
+      "confidence": 0.582
+    },
+    {
+      "name": "IEL : 07.",
+      "price": "7.35",
+      "confidence": 0.278
+    },
+    {
+      "name": "CsT ID : 00C84981,",
+      "price": "0.00",
+      "confidence": 0.311
+    },
+    {
+      "name": "Cscoo31CCS",
+      "price": "31.00",
+      "confidence": 0.072
+    },
+    {
+      "name": "Date;  25/120.",
+      "price": "25.00",
+      "confidence": 0.191
+    },
+    {
+      "name": "12.",
+      "price": "12.31",
+      "confidence": 0.741
+    },
+    {
+      "name": "Saka4rson",
+      "price": "4.00",
+      "confidence": 0.122
+    },
+    {
+      "name": "Item",
+      "price": "30.91",
+      "confidence": 0.999
+    },
+    {
+      "name": "[b3is",
+      "price": "3.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "Item",
+      "price": "80.91",
+      "confidence": 0.999
+    },
+    {
+      "name": "ELECRNT SCti TR BAG",
+      "price": "15.00",
+      "confidence": 0.118
+    },
+    {
+      "name": "\"B0",
+      "price": "0.00",
+      "confidence": 0.345
+    },
+    {
+      "name": "60",
+      "price": "60.00",
+      "confidence": 0.826
+    },
+    {
+      "name": "Item",
+      "price": "230.00",
+      "confidence": 0.19
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "80,S",
+      "price": "80.00",
+      "confidence": 0.513
+    },
+    {
+      "name": "Item",
+      "price": "100.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "Item",
+      "price": "19.10",
+      "confidence": 0.985
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.876
+    },
+    {
+      "name": "80",
+      "price": "80.00",
+      "confidence": 0.792
+    },
+    {
+      "name": "0 Co",
+      "price": "0.00",
+      "confidence": 0.372
+    },
+    {
+      "name": "Item",
+      "price": "80.91",
+      "confidence": 0.981
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.968
+    },
+    {
+      "name": "Coc5 S[OARL #OT REF(IiDAELE_",
+      "price": "5.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "(84\"67[",
+      "price": "84.00",
+      "confidence": 0.004
+    }
+  ],
+  "total_amount": {
+    "value": "84.00",
+    "confidence": 0.054
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469622.jpg",
+    "raw_line_count": 60
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

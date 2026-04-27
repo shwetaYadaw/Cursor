@@ -1,0 +1,205 @@
+{
+  "store_name": {
+    "value": "TED HENG STATHNERV & Bopks",
+    "confidence": 0.213
+  },
+  "date": {
+    "value": "3271-03-26",
+    "confidence": 0.645
+  },
+  "items": [
+    {
+      "name": "\"(021451.637-m",
+      "price": "21451.63",
+      "confidence": 0.182
+    },
+    {
+      "name": "No:.53,JALAN PESAR: 456C0 @ATANG DERJUNTAi",
+      "price": "53.00",
+      "confidence": 0.294
+    },
+    {
+      "name": "{Tfl: 03-3271,9012;",
+      "price": "3.00",
+      "confidence": 0.135
+    },
+    {
+      "name": "FAX{03-3271 94i",
+      "price": "3.00",
+      "confidence": 0.445
+    },
+    {
+      "name": "\"GSI No; ;000689913856:",
+      "price": "689913856.00",
+      "confidence": 0.513
+    },
+    {
+      "name": "23/0.1/2018:",
+      "price": "23.00",
+      "confidence": 0.852
+    },
+    {
+      "name": "'CS",
+      "price": "1801127037.00",
+      "confidence": 0.561
+    },
+    {
+      "name": "'",
+      "price": "5.00",
+      "confidence": 0.19
+    },
+    {
+      "name": "O,00;",
+      "price": "0.00",
+      "confidence": 0.394
+    },
+    {
+      "name": "'",
+      "price": "6.60",
+      "confidence": 0.923
+    },
+    {
+      "name": "Item",
+      "price": "1.32",
+      "confidence": 0.734
+    },
+    {
+      "name": "TP-24:",
+      "price": "24.00",
+      "confidence": 0.835
+    },
+    {
+      "name": "'DOUBLE SIDED TISSUE TAPE 1BMM",
+      "price": "1.00",
+      "confidence": 0.533
+    },
+    {
+      "name": "'0,00,.",
+      "price": "0.00",
+      "confidence": 0.199
+    },
+    {
+      "name": "'",
+      "price": "10.38",
+      "confidence": 0.5
+    },
+    {
+      "name": "2,08:",
+      "price": "2.08",
+      "confidence": 0.61
+    },
+    {
+      "name": "\"",
+      "price": "5.00",
+      "confidence": 0.808
+    },
+    {
+      "name": ":",
+      "price": "9557546631393.00",
+      "confidence": 0.578
+    },
+    {
+      "name": "G SOFT 6MLQuicKDRY CORRECTIQN PEN'",
+      "price": "6.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "Item",
+      "price": "16.98",
+      "confidence": 0.75
+    },
+    {
+      "name": "Item",
+      "price": "71.00",
+      "confidence": 0.585
+    },
+    {
+      "name": "Item",
+      "price": "16.98",
+      "confidence": 0.977
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.967
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.179
+    },
+    {
+      "name": "Item",
+      "price": "1.02",
+      "confidence": 0.582
+    },
+    {
+      "name": "0.00;",
+      "price": "0.00",
+      "confidence": 0.3
+    },
+    {
+      "name": "2dia.",
+      "price": "2.00",
+      "confidence": 0.439
+    },
+    {
+      "name": "'Je,00:",
+      "price": "0.00",
+      "confidence": 0.399
+    },
+    {
+      "name": "Item",
+      "price": "118.00",
+      "confidence": 0.454
+    },
+    {
+      "name": "'",
+      "price": "0.00",
+      "confidence": 0.727
+    },
+    {
+      "name": "Item",
+      "price": "41.02",
+      "confidence": 0.674
+    },
+    {
+      "name": "Item",
+      "price": "16.98",
+      "confidence": 0.771
+    },
+    {
+      "name": "'",
+      "price": "6.00",
+      "confidence": 0.624
+    },
+    {
+      "name": "Item",
+      "price": "1.02",
+      "confidence": 0.905
+    },
+    {
+      "name": "Item",
+      "price": "16.98",
+      "confidence": 0.666
+    },
+    {
+      "name": "Note: (0) Indicated The Item Sold Has; Been Related:",
+      "price": "0.00",
+      "confidence": 0.543
+    }
+  ],
+  "total_amount": {
+    "value": "16.98",
+    "confidence": 0.716
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361900.jpg",
+    "raw_line_count": 69
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "store_name": {
+    "value": "tan woon yann",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0185-04-26",
+    "confidence": 0.634
+  },
+  "items": [
+    {
+      "name": "KR 0..Y",
+      "price": "0.00",
+      "confidence": 0.232
+    },
+    {
+      "name": "933109-X)",
+      "price": "933109.00",
+      "confidence": 0.959
+    },
+    {
+      "name": "185 |-A",
+      "price": "185.00",
+      "confidence": 0.434
+    },
+    {
+      "name": "1851-8 _",
+      "price": "1851.00",
+      "confidence": 0.972
+    },
+    {
+      "name": "JalAH KP",
+      "price": "3.00",
+      "confidence": 0.323
+    },
+    {
+      "name": "43300 SERI KEKBANGAH_",
+      "price": "43300.00",
+      "confidence": 0.323
+    },
+    {
+      "name": "CHCFPIRG EOARO 35.5x25,sc4 803h",
+      "price": "35.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "Item",
+      "price": "24.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "8970669.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "X",
+      "price": "19.00",
+      "confidence": 0.3
+    },
+    {
+      "name": "Item",
+      "price": "19.00",
+      "confidence": 0.959
+    },
+    {
+      "name": "AIR PrESSURE SPRAYER SX-575-",
+      "price": "575.00",
+      "confidence": 0.399
+    },
+    {
+      "name": "1,SL",
+      "price": "1.00",
+      "confidence": 0.229
+    },
+    {
+      "name": "Hc03-",
+      "price": "3.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "9066468.00",
+      "confidence": 0.588
+    },
+    {
+      "name": "8 , 02 ,",
+      "price": "8.00",
+      "confidence": 0.346
+    },
+    {
+      "name": "Item",
+      "price": "9.02",
+      "confidence": 0.953
+    },
+    {
+      "name": "CLEANER-|2ohL:",
+      "price": "2.00",
+      "confidence": 0.174
+    },
+    {
+      "name": "Ha14-",
+      "price": "14.00",
+      "confidence": 0.712
+    },
+    {
+      "name": "Item",
+      "price": "48.00",
+      "confidence": 0.661
+    },
+    {
+      "name": "Item",
+      "price": "955703.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "100236.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2.02",
+      "confidence": 0.897
+    },
+    {
+      "name": "Item",
+      "price": "3.02",
+      "confidence": 0.919
+    },
+    {
+      "name": "4EHX'10ok CLEAR",
+      "price": "4.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "Fl-0:",
+      "price": "0.00",
+      "confidence": 0.262
+    },
+    {
+      "name": "Item",
+      "price": "36.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "3.88,",
+      "price": "3.88",
+      "confidence": 0.957
+    },
+    {
+      "name": "Item",
+      "price": "6935818350846.00",
+      "confidence": 0.818
+    },
+    {
+      "name": "3,",
+      "price": "3.00",
+      "confidence": 0.336
+    },
+    {
+      "name": "Rh",
+      "price": "33.92",
+      "confidence": 0.425
+    },
+    {
+      "name": "~RH",
+      "price": "0.02",
+      "confidence": 0.732
+    },
+    {
+      "name": "RH",
+      "price": "33.90",
+      "confidence": 0.697
+    },
+    {
+      "name": "33.fv",
+      "price": "33.00",
+      "confidence": 0.568
+    },
+    {
+      "name": "RH",
+      "price": "50.00",
+      "confidence": 0.768
+    },
+    {
+      "name": "16,",
+      "price": "16.00",
+      "confidence": 0.632
+    },
+    {
+      "name": "13 SHO1 ZKog",
+      "price": "13.00",
+      "confidence": 0.235
+    },
+    {
+      "name": "12-01-19",
+      "price": "12.00",
+      "confidence": 0.737
+    },
+    {
+      "name": "Ro",
+      "price": "27830.00",
+      "confidence": 0.318
+    }
+  ],
+  "total_amount": {
+    "value": "27830.00",
+    "confidence": 0.368
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469620.jpg",
+    "raw_line_count": 66
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": "i? Joi",
+    "confidence": 0.173
+  },
+  "date": {
+    "value": "2026-04-26",
+    "confidence": 0.205
+  },
+  "items": [
+    {
+      "name": "Fi0zsi?",
+      "price": "0.00",
+      "confidence": 0.252
+    },
+    {
+      "name": "Glxi K MZA A;1:8) E",
+      "price": "1.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "Item",
+      "price": "24.00",
+      "confidence": 0.116
+    },
+    {
+      "name": "C;wu%,213i",
+      "price": "213.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "i04713\"{",
+      "price": "4713.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "PF4am",
+      "price": "4.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "\"30726,",
+      "price": "30726.61",
+      "confidence": 0.012
+    },
+    {
+      "name": "3 %",
+      "price": "3.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "58",
+      "price": "58.00",
+      "confidence": 0.077
+    },
+    {
+      "name": "J2&",
+      "price": "2.00",
+      "confidence": 0.061
+    },
+    {
+      "name": "4:7J",
+      "price": "4.00",
+      "confidence": 0.377
+    },
+    {
+      "name": "{",
+      "price": "0.00",
+      "confidence": 0.132
+    },
+    {
+      "name": "1n",
+      "price": "1.00",
+      "confidence": 0.152
+    },
+    {
+      "name": "Item",
+      "price": "63.00",
+      "confidence": 0.226
+    },
+    {
+      "name": "62*%",
+      "price": "62.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "Km T3 0ac",
+      "price": "3.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "3a3i",
+      "price": "3.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "9A-WR",
+      "price": "9.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "05;RG5o1s: ssl",
+      "price": "5.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "Item",
+      "price": "644.00",
+      "confidence": 0.223
+    },
+    {
+      "name": "13\"",
+      "price": "13.00",
+      "confidence": 0.216
+    }
+  ],
+  "total_amount": {
+    "value": "13.00",
+    "confidence": 0.266
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005433492.jpg",
+    "raw_line_count": 48
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "store_name": {
+    "value": "UANHING STATKONERY SDN BHID",
+    "confidence": 0.772
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "3180303.00",
+      "confidence": 0.943
+    },
+    {
+      "name": "162761-M)",
+      "price": "162761.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "NO,32 & JJ,JALAN SR 1i9, SEKSYEr+ 9.",
+      "price": "32.00",
+      "confidence": 0.429
+    },
+    {
+      "name": "43300 SERI XEMBANGAL SELANGOR",
+      "price": "43300.00",
+      "confidence": 0.714
+    },
+    {
+      "name": "Item",
+      "price": "2139201536.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "2124032018.00",
+      "confidence": 0.494
+    },
+    {
+      "name": "CS.",
+      "price": "20242.00",
+      "confidence": 0.485
+    },
+    {
+      "name": "FICastall 187057-75 Tnck-t",
+      "price": "187057.00",
+      "confidence": 0.496
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.984
+    },
+    {
+      "name": "Whito (nori) (@ 5.",
+      "price": "5.66",
+      "confidence": 0.597
+    },
+    {
+      "name": "759-",
+      "price": "759.00",
+      "confidence": 0.74
+    },
+    {
+      "name": "Item",
+      "price": "1200.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "TotslAntt Ind GST 06%",
+      "price": "6.00",
+      "confidence": 0.211
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "68.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "32.00",
+      "confidence": 0.585
+    },
+    {
+      "name": "Item",
+      "price": "68.00",
+      "confidence": 1.0
+    }
+  ],
+  "total_amount": {
+    "value": "68.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005453804.jpg",
+    "raw_line_count": 44
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

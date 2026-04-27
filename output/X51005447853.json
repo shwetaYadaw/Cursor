@@ -1,0 +1,131 @@
+{
+  "store_name": {
+    "value": "TAMAN BERKELEY",
+    "confidence": 0.476
+  },
+  "date": {
+    "value": "2814-04-26",
+    "confidence": 0.277
+  },
+  "items": [
+    {
+      "name": "39 STEED MART S/B\" 4519537.Xf",
+      "price": "39.00",
+      "confidence": 0.134
+    },
+    {
+      "name": "LcT PT, 2814, JALAH ANsSA,",
+      "price": "2814.00",
+      "confidence": 0.077
+    },
+    {
+      "name": "44150. KlaHg; . SELANGCR",
+      "price": "44150.00",
+      "confidence": 0.134
+    },
+    {
+      "name": "1317 TRILLIUH Sc BESI",
+      "price": "1317.00",
+      "confidence": 0.267
+    },
+    {
+      "name": "000101747712,",
+      "price": "101747712.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "18298/182/",
+      "price": "18298.00",
+      "confidence": 0.445
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "05 42-",
+      "price": "5.00",
+      "confidence": 0.228
+    },
+    {
+      "name": "Sua",
+      "price": "37.00",
+      "confidence": 0.226
+    },
+    {
+      "name": "01;34;",
+      "price": "1.00",
+      "confidence": 0.166
+    },
+    {
+      "name": "RH6z,58\"",
+      "price": "6.00",
+      "confidence": 0.145
+    },
+    {
+      "name": "3506 YOXCCHUN {OKAM. HNDRH '$",
+      "price": "3506.00",
+      "confidence": 0.051
+    },
+    {
+      "name": "e5 X RM; 12,5C",
+      "price": "5.00",
+      "confidence": 0.103
+    },
+    {
+      "name": "RK79. D9 `",
+      "price": "79.00",
+      "confidence": 0.119
+    },
+    {
+      "name": "2508 YCKGcHu' Lakak KIXDRN #",
+      "price": "2508.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "@5 XRX 15.80'",
+      "price": "5.00",
+      "confidence": 0.117
+    },
+    {
+      "name": "Item",
+      "price": "41356.00",
+      "confidence": 0.448
+    },
+    {
+      "name": "159*",
+      "price": "159.00",
+      "confidence": 0.352
+    },
+    {
+      "name": "8,50\"",
+      "price": "8.50",
+      "confidence": 0.158
+    },
+    {
+      "name": "6ST Summary",
+      "price": "6.00",
+      "confidence": 0.781
+    },
+    {
+      "name": "44%,S",
+      "price": "44.00",
+      "confidence": 0.059
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447853.jpg",
+    "raw_line_count": 35
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

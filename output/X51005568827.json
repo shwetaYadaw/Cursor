@@ -1,0 +1,164 @@
+{
+  "store_name": {
+    "value": "Banh Mi CafE",
+    "confidence": 0.848
+  },
+  "date": {
+    "value": "2026-07-01",
+    "confidence": 0.878
+  },
+  "items": [
+    {
+      "name": "banh Ii cafe sdn bhd 1110644-W:",
+      "price": "1110644.00",
+      "confidence": 0.691
+    },
+    {
+      "name": "JJalan Puteri 7/1o:",
+      "price": "7.00",
+      "confidence": 0.678
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.435
+    },
+    {
+      "name": "Bandar Puteri , 47100 Puchong",
+      "price": "47100.00",
+      "confidence": 0.627
+    },
+    {
+      "name": "000308700288 )",
+      "price": "308700288.00",
+      "confidence": 0.669
+    },
+    {
+      "name": "Item",
+      "price": "153887.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Pax(s) :",
+      "price": "2.00",
+      "confidence": 0.649
+    },
+    {
+      "name": "29-10-2017  18;",
+      "price": "29.00",
+      "confidence": 0.26
+    },
+    {
+      "name": "205  SUONG 'WON RAM CHUA",
+      "price": "205.00",
+      "confidence": 0.26
+    },
+    {
+      "name": "Item",
+      "price": "9.90",
+      "confidence": 0.972
+    },
+    {
+      "name": "205  Sweet #Stur Pork Ribs",
+      "price": "205.00",
+      "confidence": 0.476
+    },
+    {
+      "name": "217 Tal Hu Uon} Thit Chi",
+      "price": "217.00",
+      "confidence": 0.541
+    },
+    {
+      "name": "9,90:",
+      "price": "9.90",
+      "confidence": 0.332
+    },
+    {
+      "name": "217 Stuff 'Meat Tau Fu",
+      "price": "217.00",
+      "confidence": 0.501
+    },
+    {
+      "name": "605   TRA ' DA",
+      "price": "605.00",
+      "confidence": 0.555
+    },
+    {
+      "name": "Item",
+      "price": "1.50",
+      "confidence": 0.979
+    },
+    {
+      "name": "605 Vietnamiese Iced Ted",
+      "price": "605.00",
+      "confidence": 0.44
+    },
+    {
+      "name": "Item",
+      "price": "21.30",
+      "confidence": 0.587
+    },
+    {
+      "name": "Serv . Charge (3K):",
+      "price": "3.00",
+      "confidence": 0.389
+    },
+    {
+      "name": "Item",
+      "price": "0.65",
+      "confidence": 0.834
+    },
+    {
+      "name": "Item",
+      "price": "1.31",
+      "confidence": 0.794
+    },
+    {
+      "name": "GST   payable (63);",
+      "price": "63.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "Item",
+      "price": "23.26",
+      "confidence": 0.91
+    },
+    {
+      "name": "~",
+      "price": "0.01",
+      "confidence": 0.881
+    },
+    {
+      "name": "Item",
+      "price": "23.25",
+      "confidence": 0.959
+    },
+    {
+      "name": "29-10-",
+      "price": "29.00",
+      "confidence": 0.84
+    },
+    {
+      "name": "'Inqur ies: ' 012-",
+      "price": "12.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "Ema j",
+      "price": "1.00",
+      "confidence": 0.306
+    }
+  ],
+  "total_amount": {
+    "value": "12.00",
+    "confidence": 0.624
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568827.jpg",
+    "raw_line_count": 66
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

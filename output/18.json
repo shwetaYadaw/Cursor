@@ -1,0 +1,226 @@
+{
+  "store_name": {
+    "value": "{cpak",
+    "confidence": 0.236
+  },
+  "date": {
+    "value": "2026-04-01",
+    "confidence": 0.55
+  },
+  "items": [
+    {
+      "name": "Glvo i",
+      "price": "1.00",
+      "confidence": 0.35
+    },
+    {
+      "name": "*Ka5nona'",
+      "price": "5.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "81540",
+      "price": "81540.00",
+      "confidence": 0.024
+    },
+    {
+      "name": "{W 0w{ 45qeS",
+      "price": "0.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "001874 !L; 9TR 5i",
+      "price": "1874.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "8724.00",
+      "confidence": 0.419
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.503
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.308
+    },
+    {
+      "name": "00181420872)",
+      "price": "181420872.00",
+      "confidence": 0.114
+    },
+    {
+      "name": "0078147nJ",
+      "price": "78147.00",
+      "confidence": 0.169
+    },
+    {
+      "name": "Item",
+      "price": "370007027.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "037toiggyh",
+      "price": "37.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "00787472iac",
+      "price": "787472.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "Item",
+      "price": "5027.00",
+      "confidence": 0.162
+    },
+    {
+      "name": "S",
+      "price": "3.00",
+      "confidence": 0.298
+    },
+    {
+      "name": "ono1eu}",
+      "price": "1.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "0041ke",
+      "price": "41.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "IESILEG Fn {337373757i-",
+      "price": "337373757.00",
+      "confidence": 0.038
+    },
+    {
+      "name": "0+n9731521H",
+      "price": "0.00",
+      "confidence": 0.094
+    },
+    {
+      "name": "Item",
+      "price": "11280051783.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "CV 302 NiNI",
+      "price": "302.00",
+      "confidence": 0.141
+    },
+    {
+      "name": "M78747i3913_",
+      "price": "78747.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "{CrS+8813;31.8873792131G",
+      "price": "8813.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "R8ioin_",
+      "price": "8.00",
+      "confidence": 0.125
+    },
+    {
+      "name": "A",
+      "price": "0.00",
+      "confidence": 0.341
+    },
+    {
+      "name": "Geld;",
+      "price": "106.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "06o.",
+      "price": "6.00",
+      "confidence": 0.111
+    },
+    {
+      "name": "0T: (EBcf;h2:",
+      "price": "0.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "Item",
+      "price": "85.35",
+      "confidence": 0.459
+    },
+    {
+      "name": "IFTFIIHIIAI) 0BI -",
+      "price": "0.00",
+      "confidence": 0.26
+    },
+    {
+      "name": "IKn18n,f21-",
+      "price": "18.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "0076 Nptni ccI_C017a",
+      "price": "76.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "4:",
+      "price": "4.00",
+      "confidence": 0.582
+    },
+    {
+      "name": "MAC 'NFfNFSOF 0074N",
+      "price": "74.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "SC0I[IS",
+      "price": "0.00",
+      "confidence": 0.222
+    },
+    {
+      "name": "1031n1 XAQ;C;",
+      "price": "1031.00",
+      "confidence": 0.08
+    },
+    {
+      "name": "Il6rS SLD",
+      "price": "6.00",
+      "confidence": 0.126
+    },
+    {
+      "name": "ICI T53 1671 73 0 En",
+      "price": "53.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "Jjo;u3;",
+      "price": "3.00",
+      "confidence": 0.147
+    },
+    {
+      "name": "10/31/",
+      "price": "10.00",
+      "confidence": 0.269
+    }
+  ],
+  "total_amount": {
+    "value": "10.00",
+    "confidence": 0.319
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\18.jpg",
+    "raw_line_count": 88
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

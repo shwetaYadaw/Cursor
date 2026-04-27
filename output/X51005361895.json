@@ -1,0 +1,140 @@
+{
+  "store_name": {
+    "value": "Fuvi MINIMARKET'",
+    "confidence": 0.534
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "195932.00",
+      "confidence": 0.899
+    },
+    {
+      "name": "43-45 €",
+      "price": "43.00",
+      "confidence": 0.109
+    },
+    {
+      "name": "476_",
+      "price": "476.00",
+      "confidence": 0.62
+    },
+    {
+      "name": "~jjoK 45600 BEZYARYAN",
+      "price": "45600.00",
+      "confidence": 0.307
+    },
+    {
+      "name": "'03 32791851_",
+      "price": "3.00",
+      "confidence": 0.455
+    },
+    {
+      "name": "00160.3,10720,",
+      "price": "160.00",
+      "confidence": 0.337
+    },
+    {
+      "name": "Item",
+      "price": "62.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "25/01./2018 1;22.56PM",
+      "price": "25.00",
+      "confidence": 0.196
+    },
+    {
+      "name": "TRN; 1CRO576494.",
+      "price": "1.00",
+      "confidence": 0.817
+    },
+    {
+      "name": "'COUNTER",
+      "price": "1.00",
+      "confidence": 0.573
+    },
+    {
+      "name": "'9fy Uem:",
+      "price": "9.00",
+      "confidence": 0.072
+    },
+    {
+      "name": "'013,SUMMER CUR 4BX230ML\"",
+      "price": "13.00",
+      "confidence": 0.66
+    },
+    {
+      "name": "8.49'",
+      "price": "8.49",
+      "confidence": 0.828
+    },
+    {
+      "name": "'9,40'",
+      "price": "9.40",
+      "confidence": 0.278
+    },
+    {
+      "name": "KoTA}",
+      "price": "8.49",
+      "confidence": 0.298
+    },
+    {
+      "name": "'GST 6% +'",
+      "price": "6.00",
+      "confidence": 0.592
+    },
+    {
+      "name": "Item",
+      "price": "0.51",
+      "confidence": 0.998
+    },
+    {
+      "name": "9,00.",
+      "price": "9.00",
+      "confidence": 0.371
+    },
+    {
+      "name": "0o",
+      "price": "0.00",
+      "confidence": 0.611
+    },
+    {
+      "name": "50.00;",
+      "price": "50.00",
+      "confidence": 0.606
+    },
+    {
+      "name": "Item",
+      "price": "41.00",
+      "confidence": 0.812
+    },
+    {
+      "name": "Item",
+      "price": "0.51",
+      "confidence": 0.888
+    },
+    {
+      "name": "8,49'",
+      "price": "8.49",
+      "confidence": 0.438
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361895.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

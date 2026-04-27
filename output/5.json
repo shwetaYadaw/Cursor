@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "WIFHQILJE TO",
+    "confidence": 0.249
+  },
+  "date": {
+    "value": "0150-04-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.675
+    },
+    {
+      "name": "Sunnyvale SVL' 408-419-",
+      "price": "408.00",
+      "confidence": 0.695
+    },
+    {
+      "name": "150 E Mc Kinley Ave",
+      "price": "150.00",
+      "confidence": 0.826
+    },
+    {
+      "name": "CA",
+      "price": "94086.00",
+      "confidence": 0.675
+    },
+    {
+      "name": "81.29 F",
+      "price": "81.29",
+      "confidence": 0.524
+    },
+    {
+      "name": "$6.99 F",
+      "price": "6.99",
+      "confidence": 0.471
+    },
+    {
+      "name": "CHEF PLATE MEAL $10,",
+      "price": "10.00",
+      "confidence": 0.645
+    },
+    {
+      "name": "820. 00 F",
+      "price": "820.00",
+      "confidence": 0.775
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "$10.00;",
+      "price": "10.00",
+      "confidence": 0.512
+    },
+    {
+      "name": "828.",
+      "price": "828.00",
+      "confidence": 0.817
+    },
+    {
+      "name": "Item",
+      "price": "828.28",
+      "confidence": 0.528
+    },
+    {
+      "name": "Item",
+      "price": "828.28",
+      "confidence": 0.654
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Ezl",
+      "price": "2.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "1l:",
+      "price": "1.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "Item",
+      "price": "13.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "or after 9/15/",
+      "price": "9.00",
+      "confidence": 0.888
+    },
+    {
+      "name": "purchased after: 90 days",
+      "price": "90.00",
+      "confidence": 0.846
+    },
+    {
+      "name": "Earn 52 'Back at Hhole Foods Market",
+      "price": "52.00",
+      "confidence": 0.362
+    },
+    {
+      "name": "Learn more at amazon. com1/aillazonvisa",
+      "price": "1.00",
+      "confidence": 0.184
+    },
+    {
+      "name": "908 638702/10/2021 07.10 PM",
+      "price": "908.00",
+      "confidence": 0.648
+    },
+    {
+      "name": "Item",
+      "price": "63011070790806391085858816.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "6KTFIQN6ZZD",
+      "price": "6.00",
+      "confidence": 0.42
+    },
+    {
+      "name": "4honin",
+      "price": "4.00",
+      "confidence": 0.485
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.535
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\5.jpg",
+    "raw_line_count": 69
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "store_name": {
+    "value": "LNI;EAKKA INTERMATKMIALSIN CHL",
+    "confidence": 0.162
+  },
+  "date": {
+    "value": "0693-04-26",
+    "confidence": 0.496
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "693.00",
+      "confidence": 0.296
+    },
+    {
+      "name": "{66738 ')",
+      "price": "66738.00",
+      "confidence": 0.059
+    },
+    {
+      "name": "12 JMc Tuvori7AsmtmanPtnlul-t",
+      "price": "12.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "Tonr-l6'3c ktcr BuI Jshx",
+      "price": "6.00",
+      "confidence": 0.059
+    },
+    {
+      "name": "#pei ,OMi CCz1.C47:",
+      "price": "1.00",
+      "confidence": 0.025
+    },
+    {
+      "name": "SR\" ic1tezeoou1, sVey;",
+      "price": "1.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "Item",
+      "price": "919.00",
+      "confidence": 0.028
+    },
+    {
+      "name": "06.",
+      "price": "6.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "TaMA;nurt 5e6)",
+      "price": "5.00",
+      "confidence": 0.048
+    },
+    {
+      "name": "Gst @ex:' IC",
+      "price": "37.00",
+      "confidence": 0.042
+    },
+    {
+      "name": "dd, 5w",
+      "price": "5.00",
+      "confidence": 0.123
+    },
+    {
+      "name": "2As",
+      "price": "2.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "{o5)",
+      "price": "5.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "Cnr",
+      "price": "50.00",
+      "confidence": 0.321
+    },
+    {
+      "name": "0Steulan",
+      "price": "0.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.052
+    },
+    {
+      "name": "GS7 REG iCCo3sd %ssi",
+      "price": "7.00",
+      "confidence": 0.011
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442382.jpg",
+    "raw_line_count": 36
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

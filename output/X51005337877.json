@@ -1,0 +1,144 @@
+{
+  "store_name": {
+    "value": "ZcvS.",
+    "confidence": 0.346
+  },
+  "date": {
+    "value": "2026-04-17",
+    "confidence": 0.862
+  },
+  "items": [
+    {
+      "name": "224-1, JALAN 17/54,",
+      "price": "224.00",
+      "confidence": 0.7
+    },
+    {
+      "name": "SECTION 17,",
+      "price": "17.00",
+      "confidence": 0.662
+    },
+    {
+      "name": "46400 PETALING JAYA,",
+      "price": "46400.00",
+      "confidence": 0.803
+    },
+    {
+      "name": "03-7932 1023/",
+      "price": "3.00",
+      "confidence": 0.939
+    },
+    {
+      "name": "GST Reg No;",
+      "price": "1126838272.00",
+      "confidence": 0.758
+    },
+    {
+      "name": "01H-",
+      "price": "1.00",
+      "confidence": 0.913
+    },
+    {
+      "name": "20/03/2018 6*41;02 PM",
+      "price": "20.00",
+      "confidence": 0.461
+    },
+    {
+      "name": "S",
+      "price": "9.00",
+      "confidence": 0.661
+    },
+    {
+      "name": "24.00 SR",
+      "price": "24.00",
+      "confidence": 0.84
+    },
+    {
+      "name": "Item",
+      "price": "24.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.735
+    },
+    {
+      "name": "1.00 SR",
+      "price": "1.00",
+      "confidence": 0.549
+    },
+    {
+      "name": "Item",
+      "price": "15.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "15.00 SR",
+      "price": "15.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "6.00 SR",
+      "price": "6.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "46.00",
+      "confidence": 0.814
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "10.",
+      "price": "10.00",
+      "confidence": 0.627
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "53.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "53.00",
+      "confidence": 0.779
+    },
+    {
+      "name": "Item",
+      "price": "50.00",
+      "confidence": 0.836
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.973
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.847
+    }
+  ],
+  "total_amount": {
+    "value": "50.00",
+    "confidence": 0.886
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005337877.jpg",
+    "raw_line_count": 53
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

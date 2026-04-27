@@ -1,0 +1,181 @@
+{
+  "store_name": {
+    "value": "SHEET ,FOREST \"CAFE",
+    "confidence": 0.651
+  },
+  "date": {
+    "value": "2026-04-21",
+    "confidence": 0.452
+  },
+  "items": [
+    {
+      "name": "21,8*",
+      "price": "21.00",
+      "confidence": 0.536
+    },
+    {
+      "name": "NQ:21,JLM BUNGA  KANTAN:",
+      "price": "21.00",
+      "confidence": 0.252
+    },
+    {
+      "name": ".53000: KUALA: LUMPUR:",
+      "price": "53000.00",
+      "confidence": 0.285
+    },
+    {
+      "name": "008465809408);",
+      "price": "8465809408.00",
+      "confidence": 0.537
+    },
+    {
+      "name": "Table",
+      "price": "15.00",
+      "confidence": 0.931
+    },
+    {
+      "name": "INV No; :'59310j",
+      "price": "59310.00",
+      "confidence": 0.179
+    },
+    {
+      "name": "14202-2018' 13;02.42;",
+      "price": "14202.00",
+      "confidence": 0.391
+    },
+    {
+      "name": "12.50:",
+      "price": "12.50",
+      "confidence": 0.404
+    },
+    {
+      "name": "12.50' . SR",
+      "price": "12.50",
+      "confidence": 0.522
+    },
+    {
+      "name": "3,,",
+      "price": "3.00",
+      "confidence": 0.277
+    },
+    {
+      "name": "1*",
+      "price": "1.00",
+      "confidence": 0.395
+    },
+    {
+      "name": "3,00=",
+      "price": "3.00",
+      "confidence": 0.183
+    },
+    {
+      "name": "'",
+      "price": "4.90",
+      "confidence": 0.346
+    },
+    {
+      "name": "4;",
+      "price": "4.00",
+      "confidence": 0.817
+    },
+    {
+      "name": "Item",
+      "price": "90.00",
+      "confidence": 0.968
+    },
+    {
+      "name": "9.90 . SR: \"",
+      "price": "9.90",
+      "confidence": 0.217
+    },
+    {
+      "name": "28.58'",
+      "price": "28.58",
+      "confidence": 0.671
+    },
+    {
+      "name": "GST payable (63) =",
+      "price": "63.00",
+      "confidence": 0.29
+    },
+    {
+      "name": "Item",
+      "price": "72.00",
+      "confidence": 0.984
+    },
+    {
+      "name": "30;",
+      "price": "30.00",
+      "confidence": 0.823
+    },
+    {
+      "name": "30..",
+      "price": "30.00",
+      "confidence": 0.796
+    },
+    {
+      "name": "Closed;; 001_",
+      "price": "1.00",
+      "confidence": 0.483
+    },
+    {
+      "name": "14-62-2018:",
+      "price": "14.00",
+      "confidence": 0.325
+    },
+    {
+      "name": "13;50:58:",
+      "price": "13.00",
+      "confidence": 0.367
+    },
+    {
+      "name": "I4l.lia",
+      "price": "4.00",
+      "confidence": 0.118
+    },
+    {
+      "name": "50;.00 -",
+      "price": "50.00",
+      "confidence": 0.288
+    },
+    {
+      "name": "119.70_",
+      "price": "119.70",
+      "confidence": 0.409
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "(8*63),",
+      "price": "8.00",
+      "confidence": 0.456
+    },
+    {
+      "name": "28.58;",
+      "price": "28.58",
+      "confidence": 0.937
+    },
+    {
+      "name": "A72,",
+      "price": "72.00",
+      "confidence": 0.254
+    }
+  ],
+  "total_amount": {
+    "value": "72.00",
+    "confidence": 0.304
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005663293.jpg",
+    "raw_line_count": 68
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

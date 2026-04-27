@@ -1,0 +1,124 @@
+{
+  "store_name": {
+    "value": "chay yee",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "0840-04-26",
+    "confidence": 0.776
+  },
+  "items": [
+    {
+      "name": "SOX, 840,",
+      "price": "840.00",
+      "confidence": 0.576
+    },
+    {
+      "name": "81586- [",
+      "price": "81586.00",
+      "confidence": 0.34
+    },
+    {
+      "name": "Ho , 343,",
+      "price": "343.00",
+      "confidence": 0.333
+    },
+    {
+      "name": "91620 Pengerang, Jotor _",
+      "price": "91620.00",
+      "confidence": 0.561
+    },
+    {
+      "name": "Tel: 07-2263234 Fax",
+      "price": "7.00",
+      "confidence": 0.418
+    },
+    {
+      "name": "07-",
+      "price": "7.00",
+      "confidence": 0.426
+    },
+    {
+      "name": "I4wJICE",
+      "price": "4.00",
+      "confidence": 0.242
+    },
+    {
+      "name": "Item",
+      "price": "20.01",
+      "confidence": 0.64
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.955
+    },
+    {
+      "name": "Item",
+      "price": "4132.00",
+      "confidence": 0.564
+    },
+    {
+      "name": "CCCS 28OX",
+      "price": "28.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "Item",
+      "price": "20.40",
+      "confidence": 0.662
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.354
+    },
+    {
+      "name": "60.J TOTAi",
+      "price": "60.00",
+      "confidence": 0.132
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.388
+    },
+    {
+      "name": "Item",
+      "price": "20.01",
+      "confidence": 0.498
+    },
+    {
+      "name": "Item",
+      "price": "0.63",
+      "confidence": 0.343
+    },
+    {
+      "name": "23-01-20i5 .13.14:15 FX_",
+      "price": "23.00",
+      "confidence": 0.315
+    },
+    {
+      "name": "TCEX kO: 0, STATIOW IO: #1_",
+      "price": "0.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "[hvoICE #J:",
+      "price": "22497.00",
+      "confidence": 0.145
+    }
+  ],
+  "total_amount": {
+    "value": "22497.00",
+    "confidence": 0.195
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469676.jpg",
+    "raw_line_count": 37
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

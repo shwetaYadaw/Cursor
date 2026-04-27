@@ -1,0 +1,171 @@
+{
+  "store_name": {
+    "value": "Ste",
+    "confidence": 0.631
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.223
+  },
+  "items": [
+    {
+      "name": "3ntidbot",
+      "price": "3.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "t0 uln",
+      "price": "0.00",
+      "confidence": 0.402
+    },
+    {
+      "name": "7S { nSvvinois",
+      "price": "7.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "{E",
+      "price": "8.00",
+      "confidence": 0.008
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.189
+    },
+    {
+      "name": "#",
+      "price": "205.00",
+      "confidence": 0.313
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.274
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.138
+    },
+    {
+      "name": "Ear5Wds",
+      "price": "5.00",
+      "confidence": 0.109
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.154
+    },
+    {
+      "name": "C",
+      "price": "22455.00",
+      "confidence": 0.07
+    },
+    {
+      "name": "A7r0IRCo",
+      "price": "7.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "272.00",
+      "confidence": 0.192
+    },
+    {
+      "name": "Item",
+      "price": "9410.00",
+      "confidence": 0.965
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.038
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.41
+    },
+    {
+      "name": "A12 WeRD",
+      "price": "12.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "075 Crr_JloY",
+      "price": "75.00",
+      "confidence": 0.042
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.473
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.186
+    },
+    {
+      "name": "Item",
+      "price": "1.64",
+      "confidence": 0.831
+    },
+    {
+      "name": "A",
+      "price": "8.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "Item",
+      "price": "57873.00",
+      "confidence": 0.085
+    },
+    {
+      "name": "Sv H7 ga4S",
+      "price": "7.00",
+      "confidence": 0.048
+    },
+    {
+      "name": "1J9_",
+      "price": "1.00",
+      "confidence": 0.2
+    },
+    {
+      "name": "Ie.",
+      "price": "8.00",
+      "confidence": 0.061
+    },
+    {
+      "name": "Item",
+      "price": "634.00",
+      "confidence": 0.06
+    },
+    {
+      "name": "163;\"",
+      "price": "163.00",
+      "confidence": 0.204
+    },
+    {
+      "name": "QPr '#",
+      "price": "0.00",
+      "confidence": 0.17
+    }
+  ],
+  "total_amount": {
+    "value": "163.00",
+    "confidence": 0.254
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\3.jpg",
+    "raw_line_count": 70
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

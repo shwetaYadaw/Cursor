@@ -1,0 +1,293 @@
+{
+  "store_name": {
+    "value": "Desa Pandan; Off kampong Pandan,",
+    "confidence": 0.7
+  },
+  "date": {
+    "value": "2026-04-04",
+    "confidence": 0.976
+  },
+  "items": [
+    {
+      "name": "STAR GROCER SDN BHD (1171881-W)",
+      "price": "1171881.00",
+      "confidence": 0.932
+    },
+    {
+      "name": "No 4_",
+      "price": "4.00",
+      "confidence": 0.776
+    },
+    {
+      "name": "55100 Kuala Lumpur",
+      "price": "55100.00",
+      "confidence": 0.758
+    },
+    {
+      "name": "(GST REG NO; 000915943424)",
+      "price": "915943424.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "DSPO52O",
+      "price": "52.00",
+      "confidence": 0.763
+    },
+    {
+      "name": "25/03/",
+      "price": "25.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "13.",
+      "price": "13.43",
+      "confidence": 0.94
+    },
+    {
+      "name": "Item",
+      "price": "1800001501.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "1.59*",
+      "price": "1.59",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "12.72",
+      "confidence": 0.983
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.988
+    },
+    {
+      "name": "Item",
+      "price": "200033100148002144.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "6.92*0.",
+      "price": "6.92",
+      "confidence": 0.444
+    },
+    {
+      "name": "Item",
+      "price": "1.48",
+      "confidence": 0.668
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.967
+    },
+    {
+      "name": "Item",
+      "price": "200010800259005280.00",
+      "confidence": 0.963
+    },
+    {
+      "name": "4,91*0.",
+      "price": "4.91",
+      "confidence": 0.953
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.521
+    },
+    {
+      "name": "Item",
+      "price": "2.59",
+      "confidence": 1.0
+    },
+    {
+      "name": "PINEAPPLE LOCAL",
+      "price": "15.00",
+      "confidence": 0.884
+    },
+    {
+      "name": "Item",
+      "price": "1810064501.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.53
+    },
+    {
+      "name": "8,60*",
+      "price": "8.60",
+      "confidence": 0.92
+    },
+    {
+      "name": "Item",
+      "price": "17.20",
+      "confidence": 0.945
+    },
+    {
+      "name": "Item",
+      "price": "200017100108008352.00",
+      "confidence": 0.978
+    },
+    {
+      "name": "Item",
+      "price": "1.08",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "1.29*0.",
+      "price": "1.29",
+      "confidence": 0.676
+    },
+    {
+      "name": "US GREEN APPLE (175)",
+      "price": "175.00",
+      "confidence": 0.76
+    },
+    {
+      "name": "Item",
+      "price": "1810078202.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "7:50*",
+      "price": "7.00",
+      "confidence": 0.902
+    },
+    {
+      "name": "Item",
+      "price": "7.50",
+      "confidence": 0.842
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.902
+    },
+    {
+      "name": "VALENCIA SA (105)",
+      "price": "105.00",
+      "confidence": 0.945
+    },
+    {
+      "name": "1810061602.",
+      "price": "1810061602.00",
+      "confidence": 0.638
+    },
+    {
+      "name": "5.90*",
+      "price": "5.90",
+      "confidence": 0.978
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.946
+    },
+    {
+      "name": "Item",
+      "price": "23.60",
+      "confidence": 1.0
+    },
+    {
+      "name": "6%",
+      "price": "6.00",
+      "confidence": 0.293
+    },
+    {
+      "name": "Item",
+      "price": "7.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "66.17",
+      "confidence": 0.904
+    },
+    {
+      "name": "Item",
+      "price": "18.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "-",
+      "price": "0.02",
+      "confidence": 0.677
+    },
+    {
+      "name": "o,",
+      "price": "0.00",
+      "confidence": 0.428
+    },
+    {
+      "name": "Item",
+      "price": "66.15",
+      "confidence": 0.959
+    },
+    {
+      "name": "Item",
+      "price": "67.00",
+      "confidence": 0.878
+    },
+    {
+      "name": "Item",
+      "price": "0.85",
+      "confidence": 0.978
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.439
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.571
+    },
+    {
+      "name": "S = 6\"f",
+      "price": "6.00",
+      "confidence": 0.549
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.308
+    },
+    {
+      "name": "Item",
+      "price": "66.17",
+      "confidence": 0.964
+    },
+    {
+      "name": "0o",
+      "price": "0.00",
+      "confidence": 0.556
+    },
+    {
+      "name": "Consider PTS:",
+      "price": "66.00",
+      "confidence": 0.755
+    }
+  ],
+  "total_amount": {
+    "value": "66.17",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005444046.jpg",
+    "raw_line_count": 76
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

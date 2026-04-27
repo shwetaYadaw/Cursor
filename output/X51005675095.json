@@ -1,0 +1,150 @@
+{
+  "store_name": {
+    "value": "OIAHS",
+    "confidence": 0.324
+  },
+  "date": {
+    "value": "2026-04-01",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.86
+    },
+    {
+      "name": "(N;.19573-M)-",
+      "price": "19573.00",
+      "confidence": 0.198
+    },
+    {
+      "name": "level: 62 Blak DT,",
+      "price": "62.00",
+      "confidence": 0.264
+    },
+    {
+      "name": "N: ]; Jaalan Dutamas; 1,",
+      "price": "1.00",
+      "confidence": 0.112
+    },
+    {
+      "name": "50480;Kala Luipur",
+      "price": "50480.00",
+      "confidence": 0.435
+    },
+    {
+      "name": "GST: :[D'N;000377700352):",
+      "price": "377700352.00",
+      "confidence": 0.093
+    },
+    {
+      "name": "11.03*",
+      "price": "11.03",
+      "confidence": 0.199
+    },
+    {
+      "name": "IN-N;02071401,",
+      "price": "2071401.18",
+      "confidence": 0.543
+    },
+    {
+      "name": "PIs j0z",
+      "price": "0.00",
+      "confidence": 0.092
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.965
+    },
+    {
+      "name": "Jicec Nb: 028165:",
+      "price": "28165.00",
+      "confidence": 0.282
+    },
+    {
+      "name": "Entry; Tilne: . 14/01/2018 '(an)412;08'",
+      "price": "14.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "14/01/2018: (an)); 13;",
+      "price": "14.00",
+      "confidence": 0.356
+    },
+    {
+      "name": "45:",
+      "price": "45.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "\"l",
+      "price": "8.00",
+      "confidence": 0.253
+    },
+    {
+      "name": "Ry3:",
+      "price": "3.00",
+      "confidence": 0.147
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "8:00: %",
+      "price": "8.00",
+      "confidence": 0.626
+    },
+    {
+      "name": "64_",
+      "price": "64.00",
+      "confidence": 0.441
+    },
+    {
+      "name": "0,",
+      "price": "0.00",
+      "confidence": 0.945
+    },
+    {
+      "name": "4 od",
+      "price": "4.00",
+      "confidence": 0.236
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Fw4; -",
+      "price": "4.00",
+      "confidence": 0.131
+    },
+    {
+      "name": "Inclisive:6 GT.",
+      "price": "6.00",
+      "confidence": 0.402
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.452
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005675095.jpg",
+    "raw_line_count": 45
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "total_amount",
+    "metadata"
+  ]
+}

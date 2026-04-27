@@ -1,0 +1,96 @@
+{
+  "store_name": {
+    "value": "PZRNIAGAAN ZHENG Hui",
+    "confidence": 0.519
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.364
+  },
+  "items": [
+    {
+      "name": "64\"",
+      "price": "64.00",
+      "confidence": 0.248
+    },
+    {
+      "name": "{441i<",
+      "price": "441.00",
+      "confidence": 0.182
+    },
+    {
+      "name": ":",
+      "price": "3.00",
+      "confidence": 0.164
+    },
+    {
+      "name": "'1I'l",
+      "price": "1.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "9,",
+      "price": "9.00",
+      "confidence": 0.264
+    },
+    {
+      "name": "7R\"",
+      "price": "7.00",
+      "confidence": 0.061
+    },
+    {
+      "name": "4Va",
+      "price": "4.00",
+      "confidence": 0.103
+    },
+    {
+      "name": "0",
+      "price": "0.00",
+      "confidence": 0.596
+    },
+    {
+      "name": "112.",
+      "price": "112.44",
+      "confidence": 0.244
+    },
+    {
+      "name": "112.AE",
+      "price": "112.00",
+      "confidence": 0.267
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.968
+    },
+    {
+      "name": "6 J?",
+      "price": "6.00",
+      "confidence": 0.492
+    },
+    {
+      "name": "#4f",
+      "price": "4.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "3i",
+      "price": "3.00",
+      "confidence": 0.181
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.542
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005200938.jpg",
+    "raw_line_count": 36
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

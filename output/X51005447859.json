@@ -1,0 +1,108 @@
+{
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2018-02-14",
+    "confidence": 0.929
+  },
+  "items": [
+    {
+      "name": "BR No:: (124525-H)",
+      "price": "124525.00",
+      "confidence": 0.792
+    },
+    {
+      "name": "NO 19-G819-1819-2 JALAN TASIK UTAMA",
+      "price": "19.00",
+      "confidence": 0.728
+    },
+    {
+      "name": "016-5498845,",
+      "price": "16.00",
+      "confidence": 0.582
+    },
+    {
+      "name": "14/02/2018 5.37.44PM",
+      "price": "14.00",
+      "confidence": 0.729
+    },
+    {
+      "name": "TRN: CROO",
+      "price": "5140.00",
+      "confidence": 0.627
+    },
+    {
+      "name": "COUNTER",
+      "price": "4.00",
+      "confidence": 0.705
+    },
+    {
+      "name": "1OOPLUS LIME: 325ML",
+      "price": "1.00",
+      "confidence": 0.551
+    },
+    {
+      "name": "Item",
+      "price": "1.45",
+      "confidence": 0.98
+    },
+    {
+      "name": "Item",
+      "price": "1.45",
+      "confidence": 0.914
+    },
+    {
+      "name": "Item",
+      "price": "1.45",
+      "confidence": 0.971
+    },
+    {
+      "name": "Item",
+      "price": "1.45",
+      "confidence": 0.945
+    },
+    {
+      "name": "Item",
+      "price": "1.45",
+      "confidence": 0.615
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.656
+    },
+    {
+      "name": "Item",
+      "price": "8.55",
+      "confidence": 0.998
+    },
+    {
+      "name": "ZRL= 0 %",
+      "price": "0.00",
+      "confidence": 0.911
+    },
+    {
+      "name": "Item",
+      "price": "1.45",
+      "confidence": 0.828
+    },
+    {
+      "name": "O.",
+      "price": "0.00",
+      "confidence": 0.578
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.9
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447859.jpg",
+    "raw_line_count": 41
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

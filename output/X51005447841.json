@@ -1,0 +1,169 @@
+{
+  "store_name": {
+    "value": "PASARAYA BORONG PINTAR:",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2018-09-03",
+    "confidence": 0.533
+  },
+  "items": [
+    {
+      "name": "BR No:; (124525-H):",
+      "price": "124525.00",
+      "confidence": 0.518
+    },
+    {
+      "name": "NO 19-G819-1819-2 JALAN TASIK UTAMA",
+      "price": "19.00",
+      "confidence": 0.597
+    },
+    {
+      "name": "016-5498845,",
+      "price": "16.00",
+      "confidence": 0.792
+    },
+    {
+      "name": "09/03/2018 `4.21.23PM",
+      "price": "9.00",
+      "confidence": 0.333
+    },
+    {
+      "name": "TRN: CR",
+      "price": "8252.00",
+      "confidence": 0.598
+    },
+    {
+      "name": "COUNTER",
+      "price": "3.00",
+      "confidence": 0.885
+    },
+    {
+      "name": "A&M SARSAP 330ML",
+      "price": "330.00",
+      "confidence": 0.509
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.951
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.825
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.596
+    },
+    {
+      "name": "1OOPLUS REGULAR 500ML",
+      "price": "1.00",
+      "confidence": 0.534
+    },
+    {
+      "name": "Item",
+      "price": "1.90",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "1.90",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "1.90",
+      "confidence": 0.936
+    },
+    {
+      "name": "Loacker wafer milk 45g",
+      "price": "45.00",
+      "confidence": 0.806
+    },
+    {
+      "name": "Item",
+      "price": "2.70",
+      "confidence": 0.729
+    },
+    {
+      "name": "Item",
+      "price": "2.70",
+      "confidence": 0.958
+    },
+    {
+      "name": "Item",
+      "price": "2.70",
+      "confidence": 1.0
+    },
+    {
+      "name": "flshermans,f s/free lemon 25g",
+      "price": "25.00",
+      "confidence": 0.895
+    },
+    {
+      "name": "Item",
+      "price": "4.60",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "4.60",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "4.60",
+      "confidence": 0.644
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.993
+    },
+    {
+      "name": "Item",
+      "price": "10.50",
+      "confidence": 0.976
+    },
+    {
+      "name": "Item",
+      "price": "0.10",
+      "confidence": 0.56
+    },
+    {
+      "name": "ZRL = 0 %",
+      "price": "0.00",
+      "confidence": 0.679
+    },
+    {
+      "name": "Item",
+      "price": "10.40",
+      "confidence": 0.968
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.981
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.836
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447841.jpg",
+    "raw_line_count": 61
+  },
+  "low_confidence_fields": [
+    "date",
+    "metadata"
+  ]
+}

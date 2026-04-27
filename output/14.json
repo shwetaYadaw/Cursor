@@ -1,0 +1,189 @@
+{
+  "store_name": {
+    "value": "chaince",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-04-07",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "to;0in S",
+      "price": "0.00",
+      "confidence": 0.187
+    },
+    {
+      "name": "7LORXAKIPJX",
+      "price": "7.00",
+      "confidence": 0.912
+    },
+    {
+      "name": "Item",
+      "price": "2800.00",
+      "confidence": 1.0
+    },
+    {
+      "name": ")",
+      "price": "644.00",
+      "confidence": 0.679
+    },
+    {
+      "name": "Item",
+      "price": "937.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "556 colehans CROSSTNG BLVI",
+      "price": "556.00",
+      "confidence": 0.177
+    },
+    {
+      "name": "'Harystcte30HE1 83OtR# o",
+      "price": "30.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "ST# 01695 @F4`007573 TEcz(",
+      "price": "1695.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "Item",
+      "price": "3.88",
+      "confidence": 0.907
+    },
+    {
+      "name": "Equaie LINER 934473694543 F",
+      "price": "934473694543.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "Item",
+      "price": "7.48",
+      "confidence": 0.752
+    },
+    {
+      "name": "Item",
+      "price": "97.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "8837988733.00",
+      "confidence": 0.045
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "Bov0 SkGtAPE",
+      "price": "0.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "Ex Raezer",
+      "price": "8837733148.00",
+      "confidence": 0.031
+    },
+    {
+      "name": "7.00o %",
+      "price": "7.00",
+      "confidence": 0.495
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "0;",
+      "price": "0.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "26 ,",
+      "price": "26.00",
+      "confidence": 0.786
+    },
+    {
+      "name": "#xne*  {1371#S",
+      "price": "1371.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "#3i# #%x*;",
+      "price": "3.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "K 780038697@Ppr CODE",
+      "price": "780038697.00",
+      "confidence": 0.055
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.658
+    },
+    {
+      "name": "SC",
+      "price": "10087.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "19;54:",
+      "price": "19.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "05/04/",
+      "price": "5.00",
+      "confidence": 0.871
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "368.00",
+      "confidence": 0.518
+    },
+    {
+      "name": "Ic# 7635 0623.",
+      "price": "7635.00",
+      "confidence": 0.058
+    },
+    {
+      "name": "9:64;",
+      "price": "9.00",
+      "confidence": 0.511
+    },
+    {
+      "name": "Item",
+      "price": "5709017.00",
+      "confidence": 0.575
+    },
+    {
+      "name": "09_",
+      "price": "9.00",
+      "confidence": 0.755
+    }
+  ],
+  "total_amount": {
+    "value": "5709017.00",
+    "confidence": 0.625
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\14.jpg",
+    "raw_line_count": 62
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

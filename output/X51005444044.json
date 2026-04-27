@@ -1,0 +1,116 @@
+{
+  "store_name": {
+    "value": "TAMAN  BEPKELEY",
+    "confidence": 0.555
+  },
+  "date": {
+    "value": "2811-04-26",
+    "confidence": 0.502
+  },
+  "items": [
+    {
+      "name": "99 SPEED Mart S/8 (519537-X)",
+      "price": "99.00",
+      "confidence": 0.433
+    },
+    {
+      "name": "Lot PaT, 2811, JALAN ANGSA,",
+      "price": "2811.00",
+      "confidence": 0.302
+    },
+    {
+      "name": "41150 KLANG, SELANGOR",
+      "price": "41150.00",
+      "confidence": 0.72
+    },
+    {
+      "name": "1572-TN BKT  PANDAN",
+      "price": "1572.00",
+      "confidence": 0.442
+    },
+    {
+      "name": "Item",
+      "price": "181747712.00",
+      "confidence": 0.514
+    },
+    {
+      "name": "18332/103/T01S",
+      "price": "18332.00",
+      "confidence": 0.508
+    },
+    {
+      "name": "Item",
+      "price": "570285.00",
+      "confidence": 0.541
+    },
+    {
+      "name": "10-03-",
+      "price": "10.00",
+      "confidence": 0.481
+    },
+    {
+      "name": "02:27PH",
+      "price": "2.00",
+      "confidence": 0.616
+    },
+    {
+      "name": "104 SUNQUICK OREH  33OKL",
+      "price": "104.00",
+      "confidence": 0.189
+    },
+    {
+      "name": "RMS.",
+      "price": "35.00",
+      "confidence": 0.641
+    },
+    {
+      "name": "Item",
+      "price": "5.35",
+      "confidence": 0.988
+    },
+    {
+      "name": "6.",
+      "price": "6.00",
+      "confidence": 0.825
+    },
+    {
+      "name": "Item",
+      "price": "65.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "5.",
+      "price": "5.00",
+      "confidence": 0.739
+    },
+    {
+      "name": "Item",
+      "price": "30.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "67.00",
+      "confidence": 0.533
+    },
+    {
+      "name": "A4a",
+      "price": "4.00",
+      "confidence": 0.041
+    }
+  ],
+  "total_amount": {
+    "value": "4.00",
+    "confidence": 0.091
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005444044.jpg",
+    "raw_line_count": 38
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

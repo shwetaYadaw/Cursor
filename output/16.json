@@ -1,0 +1,196 @@
+{
+  "store_name": {
+    "value": "Soo back of",
+    "confidence": 0.541
+  },
+  "date": {
+    "value": "2009-07-02",
+    "confidence": 0.529
+  },
+  "items": [
+    {
+      "name": "t0 win S1OOO",
+      "price": "0.00",
+      "confidence": 0.523
+    },
+    {
+      "name": "7L2T9NJZ+",
+      "price": "7.00",
+      "confidence": 0.329
+    },
+    {
+      "name": "3066\"",
+      "price": "3066.00",
+      "confidence": 0.541
+    },
+    {
+      "name": "Item",
+      "price": "701.00",
+      "confidence": 0.88
+    },
+    {
+      "name": "Item",
+      "price": "23.00",
+      "confidence": 0.841
+    },
+    {
+      "name": "2717 Rocx ISLlw A",
+      "price": "2717.00",
+      "confidence": 0.105
+    },
+    {
+      "name": "BISHARCK N",
+      "price": "58504.00",
+      "confidence": 0.708
+    },
+    {
+      "name": "ST# 01534 CP#. 0G048 TEH 48, IR# . 0445s",
+      "price": "1534.00",
+      "confidence": 0.09
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "6 WING FLATE:",
+      "price": "6.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "4_",
+      "price": "4.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "ASST '",
+      "price": "27.00",
+      "confidence": 0.431
+    },
+    {
+      "name": "Item",
+      "price": "63099656595.00",
+      "confidence": 0.865
+    },
+    {
+      "name": "063099656644 -",
+      "price": "63099656644.00",
+      "confidence": 0.654
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.409
+    },
+    {
+      "name": "21_",
+      "price": "21.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.183
+    },
+    {
+      "name": "6,",
+      "price": "6.50",
+      "confidence": 0.595
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.549
+    },
+    {
+      "name": "Item",
+      "price": "23.19",
+      "confidence": 0.819
+    },
+    {
+      "name": "Item",
+      "price": "2696.00",
+      "confidence": 0.992
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "0",
+      "price": "0.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "0081, APPI ' CODE",
+      "price": "81.00",
+      "confidence": 0.23
+    },
+    {
+      "name": "Item",
+      "price": "40000000980840.00",
+      "confidence": 0.117
+    },
+    {
+      "name": "Tc:",
+      "price": "5897723904583844.00",
+      "confidence": 0.372
+    },
+    {
+      "name": "TERHINAL # SCO",
+      "price": "11090.00",
+      "confidence": 0.344
+    },
+    {
+      "name": "i4713/",
+      "price": "4713.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "12;",
+      "price": "12.00",
+      "confidence": 0.408
+    },
+    {
+      "name": "# ITEHS SOLD",
+      "price": "3.00",
+      "confidence": 0.641
+    },
+    {
+      "name": "ICH 2188 7274 6444' 1567",
+      "price": "2188.00",
+      "confidence": 0.566
+    },
+    {
+      "name": "14/13/",
+      "price": "14.00",
+      "confidence": 0.814
+    },
+    {
+      "name": "12:34:",
+      "price": "12.00",
+      "confidence": 0.518
+    }
+  ],
+  "total_amount": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\16.jpg",
+    "raw_line_count": 73
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "store_name": {
+    "value": "RESTAIJRANT",
+    "confidence": 0.752
+  },
+  "date": {
+    "value": "2048-04-26",
+    "confidence": 0.253
+  },
+  "items": [
+    {
+      "name": "0o}",
+      "price": "0.00",
+      "confidence": 0.053
+    },
+    {
+      "name": "Zhy7 [0n: 5 KICH i[EXW C",
+      "price": "7.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "4609 i4Cay",
+      "price": "4609.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "Xom%N",
+      "price": "634.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "21j0 K4; #4J",
+      "price": "21.00",
+      "confidence": 0.02
+    },
+    {
+      "name": "#isne; Artcnjiei,Cc7!",
+      "price": "7.00",
+      "confidence": 0.005
+    },
+    {
+      "name": "61 !\"[C74391S",
+      "price": "61.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "1c14 XlIy",
+      "price": "1.00",
+      "confidence": 0.253
+    },
+    {
+      "name": "Item",
+      "price": "36591.00",
+      "confidence": 0.275
+    },
+    {
+      "name": "\"7 IS (6:16,",
+      "price": "7.00",
+      "confidence": 0.095
+    },
+    {
+      "name": "TBL",
+      "price": "43.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "62+67 $",
+      "price": "62.00",
+      "confidence": 0.197
+    },
+    {
+      "name": "47 S",
+      "price": "47.00",
+      "confidence": 0.174
+    },
+    {
+      "name": "EV%",
+      "price": "248.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "2L6\"",
+      "price": "2.00",
+      "confidence": 0.085
+    },
+    {
+      "name": "66<",
+      "price": "66.00",
+      "confidence": 0.163
+    },
+    {
+      "name": "M; 37I?",
+      "price": "37.00",
+      "confidence": 0.204
+    },
+    {
+      "name": "F6 \"C'SED %",
+      "price": "6.00",
+      "confidence": 0.017
+    },
+    {
+      "name": "(c1:",
+      "price": "1.00",
+      "confidence": 0.141
+    },
+    {
+      "name": "6/.63.$",
+      "price": "6.00",
+      "confidence": 0.182
+    },
+    {
+      "name": "FF 'KxSl3",
+      "price": "3.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "L;",
+      "price": "3.00",
+      "confidence": 0.026
+    },
+    {
+      "name": "{f3.",
+      "price": "3.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "i",
+      "price": "6.00",
+      "confidence": 0.258
+    },
+    {
+      "name": "Item",
+      "price": "23.10",
+      "confidence": 0.395
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.774
+    },
+    {
+      "name": "QC",
+      "price": "6.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "Item",
+      "price": "269.40",
+      "confidence": 0.976
+    },
+    {
+      "name": "0X70 0:F F1 $ WEcy % FKx 50 @e.",
+      "price": "0.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "9':YE #ET Vibi7 IQ Jcwi E%'&",
+      "price": "9.00",
+      "confidence": 0.007
+    },
+    {
+      "name": "I [837R o",
+      "price": "837.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "021P",
+      "price": "21.00",
+      "confidence": 0.167
+    },
+    {
+      "name": "3:",
+      "price": "3.00",
+      "confidence": 0.434
+    },
+    {
+      "name": "8\"",
+      "price": "8.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "#il? \"2l3iJi6; Cui: Is",
+      "price": "2.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "M7ei:",
+      "price": "7.00",
+      "confidence": 0.098
+    },
+    {
+      "name": "\"i1i:9\"im",
+      "price": "1.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "Cc2te hk  0.fet Gutip_",
+      "price": "2.00",
+      "confidence": 0.004
+    },
+    {
+      "name": "GST @6 Irkk fn_mt:",
+      "price": "6.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "'\"5i#i",
+      "price": "5.00",
+      "confidence": 0.157
+    },
+    {
+      "name": "430X=",
+      "price": "430.00",
+      "confidence": 0.167
+    },
+    {
+      "name": "Item",
+      "price": "0.53",
+      "confidence": 0.514
+    },
+    {
+      "name": "9C}",
+      "price": "9.00",
+      "confidence": 0.119
+    }
+  ],
+  "total_amount": {
+    "value": "430.00",
+    "confidence": 0.217
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442322.jpg",
+    "raw_line_count": 74
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

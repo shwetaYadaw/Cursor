@@ -1,0 +1,124 @@
+{
+  "store_name": {
+    "value": "chay",
+    "confidence": 1.0
+  },
+  "date": {
+    "value": "2026-08-04",
+    "confidence": 0.739
+  },
+  "items": [
+    {
+      "name": "ROC No: 538158-H",
+      "price": "538158.00",
+      "confidence": 0.402
+    },
+    {
+      "name": "JALAri 8AYU",
+      "price": "8.00",
+      "confidence": 0.539
+    },
+    {
+      "name": "MO 2 & 4_",
+      "price": "2.00",
+      "confidence": 0.308
+    },
+    {
+      "name": "81750 MASAI; JohcR",
+      "price": "81750.00",
+      "confidence": 0.574
+    },
+    {
+      "name": "Tel:07.388 2218 Fax;0?-3e8",
+      "price": "7.38",
+      "confidence": 0.501
+    },
+    {
+      "name": "peGiv-j",
+      "price": "35531.00",
+      "confidence": 0.394
+    },
+    {
+      "name": "02/01/2019 2.47.14 ?M",
+      "price": "2.00",
+      "confidence": 0.681
+    },
+    {
+      "name": "\"",
+      "price": "7170.25",
+      "confidence": 0.29
+    },
+    {
+      "name": "jjo3iii",
+      "price": "3.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "Item",
+      "price": "17065.00",
+      "confidence": 0.499
+    },
+    {
+      "name": "Pc",
+      "price": "4.00",
+      "confidence": 0.067
+    },
+    {
+      "name": "siroes XtiD",
+      "price": "25.00",
+      "confidence": 0.039
+    },
+    {
+      "name": "\"7055;",
+      "price": "7055.00",
+      "confidence": 0.072
+    },
+    {
+      "name": "17.",
+      "price": "17.00",
+      "confidence": 0.902
+    },
+    {
+      "name": "0.",
+      "price": "0.00",
+      "confidence": 0.459
+    },
+    {
+      "name": "Item",
+      "price": "170.00",
+      "confidence": 0.786
+    },
+    {
+      "name": "'",
+      "price": "170.05",
+      "confidence": 0.288
+    },
+    {
+      "name": "TIIRIIIIKIIX4J",
+      "price": "4.00",
+      "confidence": 0.135
+    },
+    {
+      "name": "Ap cul Coe.",
+      "price": "123.00",
+      "confidence": 0.125
+    },
+    {
+      "name": "Goods Sol $6 Hic: Ratutat:c & Rcfucdatle",
+      "price": "6.00",
+      "confidence": 0.063
+    }
+  ],
+  "total_amount": {
+    "value": "123.00",
+    "confidence": 0.175
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X00016469671.jpg",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

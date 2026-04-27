@@ -1,0 +1,140 @@
+{
+  "store_name": {
+    "value": "PETRODELI  ENZERPRISE",
+    "confidence": 0.674
+  },
+  "date": {
+    "value": "2398-03-26",
+    "confidence": 0.238
+  },
+  "items": [
+    {
+      "name": "Sa0127959- D",
+      "price": "127959.00",
+      "confidence": 0.546
+    },
+    {
+      "name": "Gone3n",
+      "price": "3.00",
+      "confidence": 0.038
+    },
+    {
+      "name": "Lot",
+      "price": "485.00",
+      "confidence": 0.694
+    },
+    {
+      "name": "54200 KuaLa LunPur",
+      "price": "54200.00",
+      "confidence": 0.184
+    },
+    {
+      "name": "03\"",
+      "price": "3.00",
+      "confidence": 0.746
+    },
+    {
+      "name": "'Pbon8o",
+      "price": "8.00",
+      "confidence": 0.212
+    },
+    {
+      "name": "Item",
+      "price": "60000152273.00",
+      "confidence": 0.995
+    },
+    {
+      "name": "39 .",
+      "price": "39.00",
+      "confidence": 0.597
+    },
+    {
+      "name": "Item",
+      "price": "9.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Fuel Save",
+      "price": "95.00",
+      "confidence": 0.794
+    },
+    {
+      "name": "85 .",
+      "price": "85.00",
+      "confidence": 0.894
+    },
+    {
+      "name": "2.",
+      "price": "2.17",
+      "confidence": 1.0
+    },
+    {
+      "name": "85 .",
+      "price": "85.00",
+      "confidence": 0.893
+    },
+    {
+      "name": "85 .",
+      "price": "85.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "0:",
+      "price": "0.00",
+      "confidence": 0.876
+    },
+    {
+      "name": "85.",
+      "price": "85.00",
+      "confidence": 0.619
+    },
+    {
+      "name": "88488834 4y",
+      "price": "88488834.00",
+      "confidence": 0.231
+    },
+    {
+      "name": "601 =",
+      "price": "601.00",
+      "confidence": 0.307
+    },
+    {
+      "name": "Item",
+      "price": "39.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "26/02/18 08: 28 10886",
+      "price": "26.00",
+      "confidence": 0.57
+    },
+    {
+      "name": "Petrol RoN",
+      "price": "95.00",
+      "confidence": 0.641
+    },
+    {
+      "name": "88v83)",
+      "price": "88.00",
+      "confidence": 0.121
+    },
+    {
+      "name": "GST Act",
+      "price": "2014.00",
+      "confidence": 0.937
+    }
+  ],
+  "total_amount": {
+    "value": "2014.00",
+    "confidence": 0.987
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447832.jpg",
+    "raw_line_count": 62
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

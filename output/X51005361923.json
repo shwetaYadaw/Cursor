@@ -1,0 +1,131 @@
+{
+  "store_name": {
+    "value": "SWQ BNTERFRISE SDNBAD",
+    "confidence": 0.333
+  },
+  "date": {
+    "value": "2026-04-18",
+    "confidence": 0.468
+  },
+  "items": [
+    {
+      "name": "661583Q-1)",
+      "price": "661583.00",
+      "confidence": 0.077
+    },
+    {
+      "name": "B",
+      "price": "18.00",
+      "confidence": 0.268
+    },
+    {
+      "name": "4860n Ijokx Selangor",
+      "price": "4860.00",
+      "confidence": 0.141
+    },
+    {
+      "name": "1,",
+      "price": "1.00",
+      "confidence": 0.637
+    },
+    {
+      "name": "{02017eQ83E4 j",
+      "price": "2017.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.277
+    },
+    {
+      "name": "02/01,2Q",
+      "price": "2.00",
+      "confidence": 0.333
+    },
+    {
+      "name": "Item",
+      "price": "523.00",
+      "confidence": 0.467
+    },
+    {
+      "name": "1-",
+      "price": "1.00",
+      "confidence": 0.182
+    },
+    {
+      "name": "Nur61l0u08bz6z",
+      "price": "61.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "sxe SQ0E ]IXEQ}",
+      "price": "0.00",
+      "confidence": 0.04
+    },
+    {
+      "name": "sxe !5Q0G",
+      "price": "5.00",
+      "confidence": 0.048
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.633
+    },
+    {
+      "name": "'4,20;",
+      "price": "4.20",
+      "confidence": 0.185
+    },
+    {
+      "name": "4,E",
+      "price": "4.00",
+      "confidence": 0.22
+    },
+    {
+      "name": "1QTiLAHGF",
+      "price": "1.00",
+      "confidence": 0.059
+    },
+    {
+      "name": "46Q",
+      "price": "46.00",
+      "confidence": 0.084
+    },
+    {
+      "name": "Item",
+      "price": "50.20",
+      "confidence": 0.777
+    },
+    {
+      "name": "46.QQ",
+      "price": "46.00",
+      "confidence": 0.159
+    },
+    {
+      "name": "Item",
+      "price": "2.24",
+      "confidence": 0.23
+    },
+    {
+      "name": "1i47ot #",
+      "price": "1.00",
+      "confidence": 0.004
+    }
+  ],
+  "total_amount": {
+    "value": "1.00",
+    "confidence": 0.054
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361923.jpg",
+    "raw_line_count": 47
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "store_name": {
+    "value": "'SAM",
+    "confidence": 0.917
+  },
+  "date": {
+    "value": "0997-04-26",
+    "confidence": 0.358
+  },
+  "items": [
+    {
+      "name": "(742016-W):",
+      "price": "742016.00",
+      "confidence": 0.762
+    },
+    {
+      "name": "\"67,JLN 'MENAK 25/63 TNN BRI MudA;",
+      "price": "67.00",
+      "confidence": 0.137
+    },
+    {
+      "name": "40400 sHAH  ALAH;",
+      "price": "40400.00",
+      "confidence": 0.332
+    },
+    {
+      "name": "03-",
+      "price": "3.00",
+      "confidence": 0.98
+    },
+    {
+      "name": "6ST HO; :",
+      "price": "6.00",
+      "confidence": 0.305
+    },
+    {
+      "name": "HE Eog.UNICORN TWIN  SUPER  GLUE USG-",
+      "price": "997.00",
+      "confidence": 0.158
+    },
+    {
+      "name": "9557368063017:",
+      "price": "9557368063017.00",
+      "confidence": 0.612
+    },
+    {
+      "name": "5.20;",
+      "price": "5.20",
+      "confidence": 0.332
+    },
+    {
+      "name": "5.20.",
+      "price": "5.20",
+      "confidence": 0.385
+    },
+    {
+      "name": "SS EZL 44:CYBER MIX COLOR-PAPER: 100*S",
+      "price": "44.00",
+      "confidence": 0.322
+    },
+    {
+      "name": "27rw",
+      "price": "27.00",
+      "confidence": 0.064
+    },
+    {
+      "name": "8.90-",
+      "price": "8.90",
+      "confidence": 0.728
+    },
+    {
+      "name": "8.90",
+      "price": "8.90",
+      "confidence": 0.322
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "RM 13.z0:",
+      "price": "13.00",
+      "confidence": 0.266
+    },
+    {
+      "name": "GST ~62 ,",
+      "price": "62.00",
+      "confidence": 0.262
+    },
+    {
+      "name": "Ri",
+      "price": "0.80",
+      "confidence": 0.076
+    },
+    {
+      "name": "Item",
+      "price": "2.00",
+      "confidence": 0.745
+    },
+    {
+      "name": "RH:0;Op:",
+      "price": "0.00",
+      "confidence": 0.067
+    },
+    {
+      "name": "GST-: 07:",
+      "price": "7.00",
+      "confidence": 0.146
+    },
+    {
+      "name": "Ri;O; 0o:",
+      "price": "0.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "EXC 'GST. 67:",
+      "price": "67.00",
+      "confidence": 0.291
+    },
+    {
+      "name": "RM: 0R0D;",
+      "price": "0.00",
+      "confidence": 0.218
+    },
+    {
+      "name": "Item",
+      "price": "43.00",
+      "confidence": 0.757
+    },
+    {
+      "name": "Item",
+      "price": "10.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "RM 20 J",
+      "price": "20.00",
+      "confidence": 0.154
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.823
+    },
+    {
+      "name": "Item",
+      "price": "90.00",
+      "confidence": 0.989
+    },
+    {
+      "name": "Go0d5' SoLD: ARE NOT RETURNARLE",
+      "price": "0.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "29-12-",
+      "price": "29.00",
+      "confidence": 0.613
+    },
+    {
+      "name": "Item",
+      "price": "20347.00",
+      "confidence": 0.624
+    },
+    {
+      "name": "Nc5;",
+      "price": "5.00",
+      "confidence": 0.335
+    },
+    {
+      "name": "SwH; : 0J:",
+      "price": "0.00",
+      "confidence": 0.105
+    },
+    {
+      "name": "InvaRod",
+      "price": "721136.00",
+      "confidence": 0.542
+    }
+  ],
+  "total_amount": {
+    "value": "721136.00",
+    "confidence": 0.592
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005255805.jpg",
+    "raw_line_count": 58
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

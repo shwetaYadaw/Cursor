@@ -1,0 +1,109 @@
+{
+  "store_name": {
+    "value": "CROSS CHANNEL NETWORK SDN: BHD::",
+    "confidence": 0.668
+  },
+  "date": {
+    "value": "2047-01-03",
+    "confidence": 0.747
+  },
+  "items": [
+    {
+      "name": "47,JALAN MERANTT 1, SEK  3,",
+      "price": "47.00",
+      "confidence": 0.547
+    },
+    {
+      "name": "44300 BATANG KALI, SELANGOR",
+      "price": "44300.00",
+      "confidence": 0.793
+    },
+    {
+      "name": "03-6057",
+      "price": "3.00",
+      "confidence": 0.726
+    },
+    {
+      "name": "03-6057",
+      "price": "3.00",
+      "confidence": 0.966
+    },
+    {
+      "name": "GST ID :",
+      "price": "1161600288.00",
+      "confidence": 0.566
+    },
+    {
+      "name": "BTG-",
+      "price": "52332.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "SCHNEDER E15R 134 SWITCH",
+      "price": "15.00",
+      "confidence": 0.61
+    },
+    {
+      "name": "6.36 ` SR",
+      "price": "6.36",
+      "confidence": 0.549
+    },
+    {
+      "name": "6.",
+      "price": "6.00",
+      "confidence": 0.455
+    },
+    {
+      "name": "Item",
+      "price": "6.36",
+      "confidence": 0.995
+    },
+    {
+      "name": "Item",
+      "price": "44402.00",
+      "confidence": 0.129
+    },
+    {
+      "name": "Jt",
+      "price": "4.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Item",
+      "price": "0.36",
+      "confidence": 0.969
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.317
+    },
+    {
+      "name": "Item",
+      "price": "6.00",
+      "confidence": 0.537
+    },
+    {
+      "name": "gaa9s88@gmallcom",
+      "price": "9.00",
+      "confidence": 0.692
+    },
+    {
+      "name": "29/01/2018 440*40.PM",
+      "price": "29.00",
+      "confidence": 0.464
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.705
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230648.jpg",
+    "raw_line_count": 45
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "metadata"
+  ]
+}

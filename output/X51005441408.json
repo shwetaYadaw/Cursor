@@ -1,0 +1,159 @@
+{
+  "store_name": {
+    "value": "BISTRO own by CNU TPADING",
+    "confidence": 0.754
+  },
+  "date": {
+    "value": "2032-04-26",
+    "confidence": 1.0
+  },
+  "items": [
+    {
+      "name": "32 PUB",
+      "price": "32.00",
+      "confidence": 0.814
+    },
+    {
+      "name": "786,",
+      "price": "786.00",
+      "confidence": 0.884
+    },
+    {
+      "name": "JALAN SS21/62 ,",
+      "price": "21.00",
+      "confidence": 0.788
+    },
+    {
+      "name": "47400 PETALING JAYA:",
+      "price": "47400.00",
+      "confidence": 0.784
+    },
+    {
+      "name": "0004 16321536)",
+      "price": "4.00",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "504233.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "10-03-2018 23:03:",
+      "price": "10.00",
+      "confidence": 0.853
+    },
+    {
+      "name": "HIEINEKEN (5 BTL)",
+      "price": "5.00",
+      "confidence": 0.72
+    },
+    {
+      "name": "95.",
+      "price": "95.00",
+      "confidence": 0.348
+    },
+    {
+      "name": "2 X",
+      "price": "2.00",
+      "confidence": 0.759
+    },
+    {
+      "name": "190.",
+      "price": "190.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "Item",
+      "price": "174.35",
+      "confidence": 0.662
+    },
+    {
+      "name": "10.",
+      "price": "10.00",
+      "confidence": 0.86
+    },
+    {
+      "name": "190",
+      "price": "190.00",
+      "confidence": 0.92
+    },
+    {
+      "name": "190. 00'",
+      "price": "190.00",
+      "confidence": 0.979
+    },
+    {
+      "name": "Closed:",
+      "price": "32.00",
+      "confidence": 0.777
+    },
+    {
+      "name": "11-03-",
+      "price": "11.00",
+      "confidence": 0.821
+    },
+    {
+      "name": "00:32:",
+      "price": "0.00",
+      "confidence": 0.93
+    },
+    {
+      "name": "200.",
+      "price": "200.00",
+      "confidence": 0.866
+    },
+    {
+      "name": "10.",
+      "price": "10.00",
+      "confidence": 0.7
+    },
+    {
+      "name": "(@ 6%)",
+      "price": "6.00",
+      "confidence": 0.412
+    },
+    {
+      "name": "60.7s;",
+      "price": "60.00",
+      "confidence": 0.456
+    },
+    {
+      "name": "71,2s:",
+      "price": "71.00",
+      "confidence": 0.333
+    },
+    {
+      "name": "0i^",
+      "price": "0.00",
+      "confidence": 0.096
+    },
+    {
+      "name": "1c^",
+      "price": "1.00",
+      "confidence": 0.308
+    }
+  ],
+  "total_amount": {
+    "value": "71.00",
+    "confidence": 0.383
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005441408.jpg",
+    "raw_line_count": 61
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

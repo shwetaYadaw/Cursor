@@ -1,0 +1,223 @@
+{
+  "store_name": {
+    "value": "LIAN CHI PU TIAN VEGETARIAN",
+    "confidence": 0.989
+  },
+  "date": {
+    "value": "2026-04-08",
+    "confidence": 0.978
+  },
+  "items": [
+    {
+      "name": "(1095514-X)",
+      "price": "1095514.00",
+      "confidence": 0.988
+    },
+    {
+      "name": "(GST ID No : 001147416576)",
+      "price": "1147416576.00",
+      "confidence": 0.877
+    },
+    {
+      "name": "54,JALAN SS23/11,",
+      "price": "54.00",
+      "confidence": 0.896
+    },
+    {
+      "name": "TAMAN SEA,",
+      "price": "47400.00",
+      "confidence": 0.812
+    },
+    {
+      "name": "Tcl: 03-7805 7889,016-3020",
+      "price": "3.00",
+      "confidence": 0.708
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.778
+    },
+    {
+      "name": "06/01/",
+      "price": "6.00",
+      "confidence": 0.974
+    },
+    {
+      "name": "12.17.26 PM",
+      "price": "12.17",
+      "confidence": 0.986
+    },
+    {
+      "name": "Item",
+      "price": "15.90",
+      "confidence": 0.996
+    },
+    {
+      "name": "Item",
+      "price": "515.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "16.85",
+      "confidence": 1.0
+    },
+    {
+      "name": "16",
+      "price": "16.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "Item",
+      "price": "13.90",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "517.00",
+      "confidence": 0.954
+    },
+    {
+      "name": "Item",
+      "price": "14.73",
+      "confidence": 0.833
+    },
+    {
+      "name": "Item",
+      "price": "14.73",
+      "confidence": 0.747
+    },
+    {
+      "name": "Item",
+      "price": "12.00",
+      "confidence": 0.625
+    },
+    {
+      "name": "(12 PCS)",
+      "price": "12.00",
+      "confidence": 0.905
+    },
+    {
+      "name": "Item",
+      "price": "410.00",
+      "confidence": 0.994
+    },
+    {
+      "name": "Item",
+      "price": "12.72",
+      "confidence": 0.951
+    },
+    {
+      "name": "Item",
+      "price": "12.72",
+      "confidence": 0.48
+    },
+    {
+      "name": "@",
+      "price": "3.00",
+      "confidence": 0.715
+    },
+    {
+      "name": "Item",
+      "price": "822.00",
+      "confidence": 0.817
+    },
+    {
+      "name": "Item",
+      "price": "3.18",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "3.18",
+      "confidence": 0.971
+    },
+    {
+      "name": "Item",
+      "price": "1.50",
+      "confidence": 0.677
+    },
+    {
+      "name": "Item",
+      "price": "922.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "1.59",
+      "confidence": 0.947
+    },
+    {
+      "name": "Item",
+      "price": "3.18",
+      "confidence": 0.912
+    },
+    {
+      "name": "Item",
+      "price": "47.80",
+      "confidence": 0.987
+    },
+    {
+      "name": "Item",
+      "price": "2.87",
+      "confidence": 0.997
+    },
+    {
+      "name": "Item",
+      "price": "2.86",
+      "confidence": 1.0
+    },
+    {
+      "name": "GST (6%) :",
+      "price": "6.00",
+      "confidence": 0.401
+    },
+    {
+      "name": "Item",
+      "price": "53.55",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "96.00",
+      "confidence": 0.198
+    },
+    {
+      "name": "Item",
+      "price": "2.87",
+      "confidence": 0.894
+    },
+    {
+      "name": "0.0)",
+      "price": "0.00",
+      "confidence": 0.898
+    },
+    {
+      "name": "Item",
+      "price": "69.00",
+      "confidence": 0.977
+    },
+    {
+      "name": "Item",
+      "price": "47.80",
+      "confidence": 0.824
+    },
+    {
+      "name": "Item",
+      "price": "2.86",
+      "confidence": 0.999
+    }
+  ],
+  "total_amount": {
+    "value": "69.00",
+    "confidence": 1.0
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005447848.jpg",
+    "raw_line_count": 72
+  },
+  "low_confidence_fields": [
+    "metadata"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "store_name": {
+    "value": "w.vivopac.com:",
+    "confidence": 0.714
+  },
+  "date": {
+    "value": "2017-05-30",
+    "confidence": 0.849
+  },
+  "items": [
+    {
+      "name": "VWVOPAC MARKETING SDN BHD (1070687-M):",
+      "price": "1070687.00",
+      "confidence": 0.575
+    },
+    {
+      "name": "44 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+      "price": "44.00",
+      "confidence": 0.818
+    },
+    {
+      "name": "TEL; 03-",
+      "price": "3.00",
+      "confidence": 0.741
+    },
+    {
+      "name": "FAX: 03-",
+      "price": "3.00",
+      "confidence": 0.963
+    },
+    {
+      "name": "GST REG;",
+      "price": "565805056.00",
+      "confidence": 0.895
+    },
+    {
+      "name": "CS",
+      "price": "21539777.00",
+      "confidence": 0.99
+    },
+    {
+      "name": "30/05/2017 10;18*02 AM",
+      "price": "30.00",
+      "confidence": 0.649
+    },
+    {
+      "name": "To",
+      "price": "2.00",
+      "confidence": 0.715
+    },
+    {
+      "name": "kx13(10A)",
+      "price": "13.00",
+      "confidence": 0.407
+    },
+    {
+      "name": "1.00 PKT",
+      "price": "1.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "0.",
+      "price": "0.75",
+      "confidence": 0.577
+    },
+    {
+      "name": "Item",
+      "price": "0.75",
+      "confidence": 0.967
+    },
+    {
+      "name": "26 %",
+      "price": "26.00",
+      "confidence": 0.349
+    },
+    {
+      "name": "(8SHT) Red \"",
+      "price": "8.00",
+      "confidence": 0.556
+    },
+    {
+      "name": "8.0o",
+      "price": "8.00",
+      "confidence": 0.392
+    },
+    {
+      "name": "1.00 PKT_",
+      "price": "1.00",
+      "confidence": 0.978
+    },
+    {
+      "name": "Item",
+      "price": "8.00",
+      "confidence": 0.668
+    },
+    {
+      "name": "24 x28 (75HT) Red",
+      "price": "24.00",
+      "confidence": 0.725
+    },
+    {
+      "name": "1.00 PKT _",
+      "price": "1.00",
+      "confidence": 0.421
+    },
+    {
+      "name": "6,",
+      "price": "6.00",
+      "confidence": 0.552
+    },
+    {
+      "name": "6.00:",
+      "price": "6.00",
+      "confidence": 0.993
+    },
+    {
+      "name": "2.00.Roil",
+      "price": "2.00",
+      "confidence": 0.829
+    },
+    {
+      "name": "1.",
+      "price": "1.50",
+      "confidence": 0.981
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.999
+    },
+    {
+      "name": "Item",
+      "price": "5.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "17.75",
+      "confidence": 0.993
+    },
+    {
+      "name": "GST 6%",
+      "price": "6.00",
+      "confidence": 0.991
+    },
+    {
+      "name": "Item",
+      "price": "1.07",
+      "confidence": 0.872
+    },
+    {
+      "name": "-",
+      "price": "0.02",
+      "confidence": 0.919
+    },
+    {
+      "name": "Item",
+      "price": "18.80",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "20.00",
+      "confidence": 0.998
+    },
+    {
+      "name": "Item",
+      "price": "1.20",
+      "confidence": 0.999
+    },
+    {
+      "name": "6 %",
+      "price": "6.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "17.75",
+      "confidence": 0.995
+    },
+    {
+      "name": "'",
+      "price": "1.07",
+      "confidence": 0.896
+    },
+    {
+      "name": "1, The original receipt must be presented",
+      "price": "1.00",
+      "confidence": 0.763
+    },
+    {
+      "name": "2. Exchannge Is done within 7 days from date of recelpt.",
+      "price": "2.00",
+      "confidence": 0.373
+    },
+    {
+      "name": "2. Inn good condltion and In It's origlnal pakcing",
+      "price": "2.00",
+      "confidence": 0.269
+    }
+  ],
+  "total_amount": {
+    "value": "2.00",
+    "confidence": 0.423
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568898.jpg",
+    "raw_line_count": 72
+  },
+  "low_confidence_fields": [
+    "total_amount",
+    "metadata"
+  ]
+}

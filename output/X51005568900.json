@@ -1,0 +1,130 @@
+{
+  "store_name": {
+    "value": "D,I;YNSDN.BHD",
+    "confidence": 0.545
+  },
+  "date": {
+    "value": "",
+    "confidence": 0.0
+  },
+  "items": [
+    {
+      "name": "(CO , REG , :704427-T",
+      "price": "704427.00",
+      "confidence": 0.438
+    },
+    {
+      "name": "Lot `1851-A: & 1851-8,",
+      "price": "1851.00",
+      "confidence": 0.245
+    },
+    {
+      "name": "43300 SERI:  KEMBANGAN",
+      "price": "43300.00",
+      "confidence": 0.328
+    },
+    {
+      "name": ":001092886528 )",
+      "price": "1092886528.00",
+      "confidence": 0.75
+    },
+    {
+      "name": "PAdiock . sT-P6150 , 5OMM",
+      "price": "6150.00",
+      "confidence": 0.312
+    },
+    {
+      "name": "0z",
+      "price": "0.00",
+      "confidence": 0.571
+    },
+    {
+      "name": "12/",
+      "price": "12.00",
+      "confidence": 0.997
+    },
+    {
+      "name": "'9.90-",
+      "price": "9.90",
+      "confidence": 0.478
+    },
+    {
+      "name": "694213156",
+      "price": "694213156.00",
+      "confidence": 0.878
+    },
+    {
+      "name": "9,",
+      "price": "9.00",
+      "confidence": 0.68
+    },
+    {
+      "name": "GST@6X_",
+      "price": "6.00",
+      "confidence": 0.591
+    },
+    {
+      "name": "RM .9 , 90:",
+      "price": "9.00",
+      "confidence": 0.843
+    },
+    {
+      "name": "RM .",
+      "price": "10.00",
+      "confidence": 0.815
+    },
+    {
+      "name": "Item",
+      "price": "0.10",
+      "confidence": 0.939
+    },
+    {
+      "name": "GST  S@",
+      "price": "69.00",
+      "confidence": 0.448
+    },
+    {
+      "name": "9,",
+      "price": "9.00",
+      "confidence": 0.55
+    },
+    {
+      "name": "0 ,",
+      "price": "0.00",
+      "confidence": 0.635
+    },
+    {
+      "name": "18 :52 : SHO",
+      "price": "18.00",
+      "confidence": 0.505
+    },
+    {
+      "name": "28-12-",
+      "price": "28.00",
+      "confidence": 0.686
+    },
+    {
+      "name": "T1: Ro",
+      "price": "1.00",
+      "confidence": 0.478
+    },
+    {
+      "name": "7  DAYS .HITH RECEIPT",
+      "price": "7.00",
+      "confidence": 0.443
+    }
+  ],
+  "total_amount": {
+    "value": "28.00",
+    "confidence": 0.736
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005568900.jpg",
+    "raw_line_count": 45
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "metadata"
+  ]
+}

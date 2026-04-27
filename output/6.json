@@ -1,0 +1,100 @@
+{
+  "store_name": {
+    "value": "MOMI",
+    "confidence": 0.985
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 0.623
+  },
+  "items": [
+    {
+      "name": "Kemans",
+      "price": "6.00",
+      "confidence": 0.423
+    },
+    {
+      "name": "'7388+8?",
+      "price": "7388.00",
+      "confidence": 0.095
+    },
+    {
+      "name": "Pax:",
+      "price": "1.00",
+      "confidence": 0.744
+    },
+    {
+      "name": "Rcpt#::A",
+      "price": "16000001363.00",
+      "confidence": 0.733
+    },
+    {
+      "name": "26/01/2015 16:.",
+      "price": "26.00",
+      "confidence": 0.763
+    },
+    {
+      "name": "74,",
+      "price": "74.00",
+      "confidence": 0.975
+    },
+    {
+      "name": "38,",
+      "price": "38.00",
+      "confidence": 0.759
+    },
+    {
+      "name": "Item",
+      "price": "0.00",
+      "confidence": 0.972
+    },
+    {
+      "name": "2,",
+      "price": "2.00",
+      "confidence": 0.988
+    },
+    {
+      "name": "175,",
+      "price": "175.00",
+      "confidence": 0.598
+    },
+    {
+      "name": "175;",
+      "price": "175.00",
+      "confidence": 0.584
+    },
+    {
+      "name": "200, O",
+      "price": "200.00",
+      "confidence": 0.488
+    },
+    {
+      "name": "25,000:",
+      "price": "25.00",
+      "confidence": 0.774
+    },
+    {
+      "name": "~26/01/2015' 16:14-",
+      "price": "26.00",
+      "confidence": 0.304
+    },
+    {
+      "name": "1i",
+      "price": "1.00",
+      "confidence": 0.16
+    }
+  ],
+  "total_amount": {
+    "value": "26.00",
+    "confidence": 0.354
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\6.JPG",
+    "raw_line_count": 46
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

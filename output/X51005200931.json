@@ -1,0 +1,115 @@
+{
+  "store_name": {
+    "value": "PERNIAGAAN ZHENG HUI",
+    "confidence": 0.983
+  },
+  "date": {
+    "value": "2026-04-08",
+    "confidence": 0.275
+  },
+  "items": [
+    {
+      "name": "8JS",
+      "price": "8.00",
+      "confidence": 0.075
+    },
+    {
+      "name": "64'xnfnRl ?rqu",
+      "price": "64.00",
+      "confidence": 0.07
+    },
+    {
+      "name": "Item",
+      "price": "4.00",
+      "confidence": 0.264
+    },
+    {
+      "name": "Item",
+      "price": "701.00",
+      "confidence": 0.347
+    },
+    {
+      "name": "6cX3:",
+      "price": "6.00",
+      "confidence": 0.018
+    },
+    {
+      "name": "JJ4'",
+      "price": "4.00",
+      "confidence": 0.198
+    },
+    {
+      "name": "7rt",
+      "price": "7.00",
+      "confidence": 0.095
+    },
+    {
+      "name": "t",
+      "price": "4.00",
+      "confidence": 0.373
+    },
+    {
+      "name": "Item",
+      "price": "760.00",
+      "confidence": 0.088
+    },
+    {
+      "name": "7.",
+      "price": "7.00",
+      "confidence": 0.615
+    },
+    {
+      "name": "10ximi",
+      "price": "10.00",
+      "confidence": 0.036
+    },
+    {
+      "name": "09i",
+      "price": "9.00",
+      "confidence": 0.109
+    },
+    {
+      "name": "0 0i",
+      "price": "0.00",
+      "confidence": 0.936
+    },
+    {
+      "name": "Item",
+      "price": "430.30",
+      "confidence": 0.426
+    },
+    {
+      "name": "436",
+      "price": "436.00",
+      "confidence": 0.754
+    },
+    {
+      "name": "14x Ccjc",
+      "price": "14.00",
+      "confidence": 0.112
+    },
+    {
+      "name": "24 $S",
+      "price": "24.00",
+      "confidence": 0.473
+    },
+    {
+      "name": "'",
+      "price": "444.00",
+      "confidence": 0.516
+    }
+  ],
+  "total_amount": {
+    "value": "444.00",
+    "confidence": 0.566
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005200931.jpg",
+    "raw_line_count": 44
+  },
+  "low_confidence_fields": [
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

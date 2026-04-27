@@ -1,0 +1,126 @@
+{
+  "store_name": {
+    "value": "UNMAKKA INTERNATKONA; SCN OHD",
+    "confidence": 0.471
+  },
+  "date": {
+    "value": "2018-02-08",
+    "confidence": 0.21
+  },
+  "items": [
+    {
+      "name": "00312&",
+      "price": "312.00",
+      "confidence": 0.732
+    },
+    {
+      "name": "2W# ZCi8",
+      "price": "2.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "(te7jje-1n)",
+      "price": "7.00",
+      "confidence": 0.05
+    },
+    {
+      "name": "2 JemTr Tal 1MKentan Prikukmn",
+      "price": "2.00",
+      "confidence": 0.014
+    },
+    {
+      "name": "Tanpcltlxoc ft#8r7Jor",
+      "price": "8.00",
+      "confidence": 0.012
+    },
+    {
+      "name": "'mtid, ; 03;4C378C2 : 7C]",
+      "price": "3.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "W77,",
+      "price": "77.00",
+      "confidence": 0.047
+    },
+    {
+      "name": "Item",
+      "price": "54.00",
+      "confidence": 0.178
+    },
+    {
+      "name": "67,+",
+      "price": "67.00",
+      "confidence": 0.46
+    },
+    {
+      "name": "Item",
+      "price": "17.13",
+      "confidence": 0.721
+    },
+    {
+      "name": "6R 'Ico1fcccoo;s Vtjaritt",
+      "price": "6.00",
+      "confidence": 0.027
+    },
+    {
+      "name": "Item",
+      "price": "81.90",
+      "confidence": 0.325
+    },
+    {
+      "name": "Tcty Amtout; 54.",
+      "price": "54.00",
+      "confidence": 0.079
+    },
+    {
+      "name": "GST &6* 0n",
+      "price": "6.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "NkTc4#",
+      "price": "4.00",
+      "confidence": 0.205
+    },
+    {
+      "name": "C",
+      "price": "454.00",
+      "confidence": 0.144
+    },
+    {
+      "name": "52C",
+      "price": "52.00",
+      "confidence": 0.043
+    },
+    {
+      "name": "{",
+      "price": "5.00",
+      "confidence": 0.082
+    },
+    {
+      "name": "#0'(s1eGL",
+      "price": "0.00",
+      "confidence": 0.016
+    },
+    {
+      "name": "2mo IJPorn-liafett",
+      "price": "2.00",
+      "confidence": 0.014
+    }
+  ],
+  "total_amount": {
+    "value": "2.00",
+    "confidence": 0.064
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442334.jpg",
+    "raw_line_count": 40
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

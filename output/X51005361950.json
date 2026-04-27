@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": ")A",
+    "confidence": 0.332
+  },
+  "date": {
+    "value": "2026-04-06",
+    "confidence": 0.288
+  },
+  "items": [
+    {
+      "name": "s8",
+      "price": "8.00",
+      "confidence": 0.088
+    },
+    {
+      "name": "99 SPEED HART",
+      "price": "99.00",
+      "confidence": 0.31
+    },
+    {
+      "name": "'Lot pI 2811,",
+      "price": "2811.00",
+      "confidence": 0.226
+    },
+    {
+      "name": "Item",
+      "price": "1.00",
+      "confidence": 0.56
+    },
+    {
+      "name": "41150'KLANG",
+      "price": "41150.00",
+      "confidence": 0.863
+    },
+    {
+      "name": "Q07s-Ijo",
+      "price": "7.00",
+      "confidence": 0.091
+    },
+    {
+      "name": "Item",
+      "price": "181747712.00",
+      "confidence": 0.902
+    },
+    {
+      "name": "18297 /1Q2FT004?",
+      "price": "18297.00",
+      "confidence": 0.18
+    },
+    {
+      "name": "10: 43A1:",
+      "price": "10.00",
+      "confidence": 0.137
+    },
+    {
+      "name": "Item",
+      "price": "568582.00",
+      "confidence": 0.942
+    },
+    {
+      "name": "24-01-",
+      "price": "24.00",
+      "confidence": 0.957
+    },
+    {
+      "name": "72i",
+      "price": "72.00",
+      "confidence": 0.102
+    },
+    {
+      "name": "1973 GARBAGE BAG (BLUE) 74c",
+      "price": "1973.00",
+      "confidence": 0.508
+    },
+    {
+      "name": "RHi, 25; $",
+      "price": "25.00",
+      "confidence": 0.27
+    },
+    {
+      "name": "1974 'GARBACE BAG ' (CREEN); 74_",
+      "price": "1974.00",
+      "confidence": 0.514
+    },
+    {
+      "name": "'RMI_ 25 $",
+      "price": "25.00",
+      "confidence": 0.179
+    },
+    {
+      "name": "Item",
+      "price": "2350.00",
+      "confidence": 0.318
+    },
+    {
+      "name": "5,00):",
+      "price": "5.00",
+      "confidence": 0.392
+    },
+    {
+      "name": "'2.S0'",
+      "price": "2.00",
+      "confidence": 0.174
+    },
+    {
+      "name": "=67.",
+      "price": "67.00",
+      "confidence": 0.565
+    },
+    {
+      "name": "Item",
+      "price": "2.36",
+      "confidence": 0.611
+    },
+    {
+      "name": "Item",
+      "price": "14.00",
+      "confidence": 0.726
+    }
+  ],
+  "total_amount": {
+    "value": "67.00",
+    "confidence": 0.615
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005361950.jpg",
+    "raw_line_count": 40
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

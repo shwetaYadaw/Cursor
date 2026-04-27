@@ -1,0 +1,136 @@
+{
+  "store_name": {
+    "value": "TEZ NATENSe ?",
+    "confidence": 0.119
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.321
+  },
+  "items": [
+    {
+      "name": "En3al?",
+      "price": "3.00",
+      "confidence": 0.121
+    },
+    {
+      "name": "X0jv1210?",
+      "price": "0.00",
+      "confidence": 0.011
+    },
+    {
+      "name": "{057701'Jj",
+      "price": "57701.00",
+      "confidence": 0.137
+    },
+    {
+      "name": "K138  J370(5mn\"#r;",
+      "price": "138.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "Lvr:t#:04'bjjnh?X",
+      "price": "4.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "5#",
+      "price": "5.00",
+      "confidence": 0.054
+    },
+    {
+      "name": "Item",
+      "price": "40.00",
+      "confidence": 0.4
+    },
+    {
+      "name": "Item",
+      "price": "99.00",
+      "confidence": 0.329
+    },
+    {
+      "name": "S7  J nCry;M4Ardr",
+      "price": "7.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "Ji2:",
+      "price": "2.00",
+      "confidence": 0.063
+    },
+    {
+      "name": "33 m",
+      "price": "33.00",
+      "confidence": 0.185
+    },
+    {
+      "name": "0j Rct",
+      "price": "0.00",
+      "confidence": 0.019
+    },
+    {
+      "name": "cti: #4cc",
+      "price": "4.00",
+      "confidence": 0.023
+    },
+    {
+      "name": "IJ",
+      "price": "62.00",
+      "confidence": 0.155
+    },
+    {
+      "name": "#",
+      "price": "0.00",
+      "confidence": 0.021
+    },
+    {
+      "name": "Item",
+      "price": "14.00",
+      "confidence": 0.092
+    },
+    {
+      "name": "051Wt+J",
+      "price": "51.00",
+      "confidence": 0.01
+    },
+    {
+      "name": "5/",
+      "price": "5.00",
+      "confidence": 0.32
+    },
+    {
+      "name": "437Ar3i00M 03}*",
+      "price": "437.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "6A0 #40Ri2e+PrhrasZarA",
+      "price": "6.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "{0aY:iCtAAjc;",
+      "price": "0.00",
+      "confidence": 0.003
+    },
+    {
+      "name": "F3.m3lcnSttii",
+      "price": "3.00",
+      "confidence": 0.002
+    }
+  ],
+  "total_amount": {
+    "value": "6.00",
+    "confidence": 0.051
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442327.jpg",
+    "raw_line_count": 40
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

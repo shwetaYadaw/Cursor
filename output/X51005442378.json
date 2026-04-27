@@ -1,0 +1,131 @@
+{
+  "store_name": {
+    "value": "WMfcRs- ?pimd #Fh iind",
+    "confidence": 0.104
+  },
+  "date": {
+    "value": "2026-04-03",
+    "confidence": 0.363
+  },
+  "items": [
+    {
+      "name": "Ao3als\"",
+      "price": "3.00",
+      "confidence": 0.163
+    },
+    {
+      "name": "[01A:.Xmsf{It € HAMTTini;ARiIfaa",
+      "price": "1.00",
+      "confidence": 0.002
+    },
+    {
+      "name": "{ip7aYAlPATPi#CiIfr lRS*#UjakA SI!A #K,_",
+      "price": "7.00",
+      "confidence": 0.0
+    },
+    {
+      "name": "18083 : 21'",
+      "price": "18083.00",
+      "confidence": 0.061
+    },
+    {
+      "name": "XINEX WTN: Su{7y $ t;fAs3lsostOri;.{",
+      "price": "7.00",
+      "confidence": 0.006
+    },
+    {
+      "name": "TArfiJc3P1nin94n1s+",
+      "price": "3.00",
+      "confidence": 0.001
+    },
+    {
+      "name": "G1Y",
+      "price": "1.00",
+      "confidence": 0.332
+    },
+    {
+      "name": "{6wfaM",
+      "price": "6.00",
+      "confidence": 0.022
+    },
+    {
+      "name": "1*",
+      "price": "1.00",
+      "confidence": 0.736
+    },
+    {
+      "name": "Item",
+      "price": "409.00",
+      "confidence": 0.151
+    },
+    {
+      "name": "'",
+      "price": "9.41",
+      "confidence": 0.267
+    },
+    {
+      "name": "Sic TO1A",
+      "price": "1.00",
+      "confidence": 0.069
+    },
+    {
+      "name": "46",
+      "price": "46.00",
+      "confidence": 0.056
+    },
+    {
+      "name": "{01A .",
+      "price": "1.00",
+      "confidence": 0.052
+    },
+    {
+      "name": "3cco",
+      "price": "3.00",
+      "confidence": 0.477
+    },
+    {
+      "name": "Item",
+      "price": "70.00",
+      "confidence": 0.584
+    },
+    {
+      "name": "1J",
+      "price": "1.00",
+      "confidence": 0.068
+    },
+    {
+      "name": "3U;u(q",
+      "price": "3.00",
+      "confidence": 0.212
+    },
+    {
+      "name": "24:78 GX3:1JQ",
+      "price": "24.00",
+      "confidence": 0.013
+    },
+    {
+      "name": "3308/20.+9x}2 404M",
+      "price": "3308.00",
+      "confidence": 0.015
+    },
+    {
+      "name": "1846550-335.*J",
+      "price": "1846550.00",
+      "confidence": 0.013
+    }
+  ],
+  "total_amount": {
+    "value": "1846550.00",
+    "confidence": 0.063
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005442378.jpg",
+    "raw_line_count": 37
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}

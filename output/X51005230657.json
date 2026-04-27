@@ -1,0 +1,171 @@
+{
+  "store_name": {
+    "value": "CROSS CHANNEL NEIWORK SDN: BKD:",
+    "confidence": 0.621
+  },
+  "date": {
+    "value": "2047-01-03",
+    "confidence": 0.615
+  },
+  "items": [
+    {
+      "name": "47,JALAN MERAIITI 1, SEK. 3.",
+      "price": "47.00",
+      "confidence": 0.415
+    },
+    {
+      "name": "44300 BATANG KALI, SELANGOR:",
+      "price": "44300.00",
+      "confidence": 0.803
+    },
+    {
+      "name": "03-6057",
+      "price": "3.00",
+      "confidence": 0.704
+    },
+    {
+      "name": "03-6057",
+      "price": "3.00",
+      "confidence": 0.896
+    },
+    {
+      "name": "Item",
+      "price": "1151500286.00",
+      "confidence": 0.514
+    },
+    {
+      "name": "BTO-",
+      "price": "50038.00",
+      "confidence": 0.311
+    },
+    {
+      "name": "1.80`-",
+      "price": "1.80",
+      "confidence": 0.366
+    },
+    {
+      "name": "Item",
+      "price": "7000.00",
+      "confidence": 0.713
+    },
+    {
+      "name": "1.",
+      "price": "1.80",
+      "confidence": 0.954
+    },
+    {
+      "name": "154 PVCCONNECTOR",
+      "price": "154.00",
+      "confidence": 0.785
+    },
+    {
+      "name": "Item",
+      "price": "1.91",
+      "confidence": 0.742
+    },
+    {
+      "name": "R'e B-CICUP 8MMX 1OOPCS",
+      "price": "8.00",
+      "confidence": 0.501
+    },
+    {
+      "name": "3.",
+      "price": "3.00",
+      "confidence": 0.962
+    },
+    {
+      "name": "CABLECUPS @",
+      "price": "35000.00",
+      "confidence": 0.524
+    },
+    {
+      "name": "3*X3\"2862A1PVC NUT BOX",
+      "price": "3.00",
+      "confidence": 0.878
+    },
+    {
+      "name": "Item",
+      "price": "0.53",
+      "confidence": 0.487
+    },
+    {
+      "name": "0.",
+      "price": "0.50",
+      "confidence": 0.969
+    },
+    {
+      "name": "Tolal Amt Incl GST @ 6%",
+      "price": "6.00",
+      "confidence": 0.737
+    },
+    {
+      "name": "Item",
+      "price": "7.95",
+      "confidence": 0.965
+    },
+    {
+      "name": "Item",
+      "price": "795.00",
+      "confidence": 1.0
+    },
+    {
+      "name": "1989_",
+      "price": "1989.00",
+      "confidence": 0.504
+    },
+    {
+      "name": "Item",
+      "price": "3.00",
+      "confidence": 0.232
+    },
+    {
+      "name": "40Q_",
+      "price": "40.00",
+      "confidence": 0.414
+    },
+    {
+      "name": "Item",
+      "price": "7.50",
+      "confidence": 1.0
+    },
+    {
+      "name": "Item",
+      "price": "0.45",
+      "confidence": 0.998
+    },
+    {
+      "name": "59.",
+      "price": "59.00",
+      "confidence": 0.527
+    },
+    {
+      "name": "Item",
+      "price": "935.00",
+      "confidence": 0.294
+    },
+    {
+      "name": "gowage88@gnailcom",
+      "price": "88.00",
+      "confidence": 0.476
+    },
+    {
+      "name": "31/12/2017 10333.59 AM",
+      "price": "31.00",
+      "confidence": 0.566
+    }
+  ],
+  "total_amount": {
+    "value": "935.00",
+    "confidence": 0.344
+  },
+  "metadata": {
+    "source_path": "AI-OCR dataset\\X51005230657.jpg",
+    "raw_line_count": 56
+  },
+  "low_confidence_fields": [
+    "store_name",
+    "date",
+    "total_amount",
+    "metadata"
+  ]
+}
